@@ -3,61 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MAISON VIVIAMOURE | Haute Cristallerie Paris &amp; London</title>
+  <title>MAISON VIVIAMOURE | Demi-Fine Crystal Joaillerie &amp; Rituals · London</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            porcelain: '#ffffff',
-            rococowhite: '#fffcfd',
-            macaronpink: '#fdf2f8',
-            macaronlilac: '#f5f0ff',
-            champagnegold: '#fef9ec',
-            aubergine: '#28112b',
-            plumvelvet: '#593a61',
-            rosemajesty: '#db2777',
-            rosepetal: '#f472b6',
-            royalviolet: '#8b5cf6',
-            holoamethyst: '#9333ea',
-            giltgold: '#a67617',
-            boomgold: '#d4af37',
+            porcelain: '#FFFFFF',
+            ivorysilk: '#FCF9FB',
+            blushmist: '#F7EDF2',
+            lavendermist: '#F1ECF7',
+            sagemist: '#EDF4F0',
+            aubergine: '#241822',
+            plumvelvet: '#5C4A58',
+            rosegold: '#B57284',
+            rosepetal: '#CFA0AE',
+            smokedlavender: '#7B6894',
+            botanicalsage: '#446D5B',
+            champagnegold: '#A88A52',
+            antiquegold: '#8C703C',
           },
           fontFamily: {
             display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
             sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
           },
           animation: {
-            'float-slow': 'float 6s ease-in-out infinite',
-            'float-delayed': 'float 7.2s ease-in-out 1.6s infinite',
-            'pulse-glow': 'pulseGlow 5s ease-in-out infinite',
-            'spin-slow': 'spin 44s linear infinite',
-            'spin-reverse-slow': 'spinReverse 58s linear infinite',
-            'shimmer-sweep': 'shimmerSweep 3.2s infinite',
+            'pulse-soft': 'pulseSoft 7s ease-in-out infinite',
+            'shimmer-sweep': 'shimmerSweep 3.8s infinite',
           },
           keyframes: {
-            float: {
-              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
-              '50%': { transform: 'translateY(-10px) rotate(1.2deg)' },
-            },
-            pulseGlow: {
-              '0%, 100%': { opacity: '0.68', transform: 'scale(1)' },
-              '50%': { opacity: '0.96', transform: 'scale(1.04)' },
-            },
-            spinReverse: {
-              '0%': { transform: 'rotate(360deg)' },
-              '100%': { transform: 'rotate(0deg)' },
+            pulseSoft: {
+              '0%, 100%': { opacity: '0.55', transform: 'scale(1)' },
+              '50%': { opacity: '0.85', transform: 'scale(1.03)' },
             },
             shimmerSweep: {
-              '0%': { transform: 'translateX(-130%) skewX(-22deg)' },
-              '55%, 100%': { transform: 'translateX(240%) skewX(-22deg)' },
+              '0%': { transform: 'translateX(-140%) skewX(-20deg)' },
+              '55%, 100%': { transform: 'translateX(250%) skewX(-20deg)' },
             }
           }
         }
@@ -66,125 +54,125 @@
   </script>
 
   <style>
-    /* Luminous Porcelain-White, Rose-Pink, Lavender-Violet & Champagne Gold Canvas */
+    /* Tactile Cotton Paper & 35mm Film Grain + Crisp Porcelain White Canvas */
     body {
-      background-color: #fffcfd;
-      color: #28112b;
+      background-color: #FCF9FB;
+      color: #241822;
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
 
-    .rococo-versailles-bg {
-      background-color: #fffcfd;
-      background-image:
-        radial-gradient(circle at 12% 8%, rgba(252, 231, 243, 0.92) 0%, transparent 42%),
-        radial-gradient(circle at 88% 10%, rgba(243, 232, 255, 0.92) 0%, transparent 44%),
-        radial-gradient(circle at 50% 24%, rgba(254, 243, 199, 0.72) 0%, transparent 46%),
-        radial-gradient(circle at 85% 58%, rgba(244, 114, 182, 0.14) 0%, transparent 44%),
-        radial-gradient(circle at 16% 78%, rgba(168, 85, 247, 0.13) 0%, transparent 46%);
+    /* Subtle 35mm Film & Cotton Paper Micro-Grain Layer */
+    .film-grain-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0.036;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
     }
 
-    /* Gilded 24K Champagne Gold, Rose-Pink & Lavender Filigree Card */
-    .rococo-gilt-card {
+    /* Airy Porcelain White Canvas with Rose-Gold, Smoked Lavender & Botanical Sage Washes */
+    .parisian-gallery-bg {
+      background-color: #FCF9FB;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(247, 237, 242, 0.92) 0%, transparent 44%),
+        radial-gradient(circle at 88% 12%, rgba(241, 236, 247, 0.9) 0%, transparent 44%),
+        radial-gradient(circle at 52% 28%, rgba(237, 244, 240, 0.72) 0%, transparent 46%),
+        radial-gradient(circle at 16% 74%, rgba(247, 237, 242, 0.85) 0%, transparent 46%),
+        radial-gradient(circle at 84% 78%, rgba(241, 236, 247, 0.82) 0%, transparent 46%);
+    }
+
+    /* Double-Hairline Rose-Gold & 18K Champagne Gold Filigree Gallery Card */
+    .atelier-card {
       position: relative;
-      background: rgba(255, 255, 255, 0.97);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(168, 138, 82, 0.42);
       box-shadow:
-        0 14px 36px -8px rgba(219, 39, 119, 0.12),
-        0 6px 20px -4px rgba(147, 51, 234, 0.09),
-        inset 0 0 0 4px #ffffff,
-        inset 0 0 0 5px rgba(212, 175, 55, 0.24);
+        0 12px 32px -10px rgba(181, 114, 132, 0.12),
+        0 4px 16px -4px rgba(123, 104, 148, 0.08),
+        inset 0 0 0 4px #FFFFFF,
+        inset 0 0 0 5px rgba(181, 114, 132, 0.24);
       transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .rococo-gilt-card:hover {
-      background: #ffffff;
-      border-color: #d4af37;
-      transform: translateY(-4px);
+    .atelier-card:hover {
+      background: #FFFFFF;
+      border-color: #B57284;
+      transform: translateY(-3px);
       box-shadow:
-        0 24px 52px -8px rgba(219, 39, 119, 0.22),
-        0 10px 30px -4px rgba(147, 51, 234, 0.18),
-        inset 0 0 0 4px #ffffff,
-        inset 0 0 0 5px rgba(219, 39, 119, 0.34);
+        0 20px 44px -10px rgba(181, 114, 132, 0.2),
+        0 8px 24px -4px rgba(123, 104, 148, 0.14),
+        inset 0 0 0 4px #FFFFFF,
+        inset 0 0 0 5px rgba(168, 138, 82, 0.45);
     }
 
-    /* Floating Porcelain & Gilded Header */
-    .rococo-nav {
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(22px);
-      -webkit-backdrop-filter: blur(22px);
-      border-bottom: 1.5px solid rgba(212, 175, 55, 0.45);
-      box-shadow: 0 6px 28px rgba(219, 39, 119, 0.07);
+    /* Floating Porcelain-White Navigation Bar */
+    .atelier-nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(181, 114, 132, 0.28);
     }
 
-    /* Rose-Magenta x Royal Lavender x 24K Antique Gold Headline Gradient */
-    .text-rococo-prism {
-      background: linear-gradient(125deg, #db2777 0%, #9333ea 48%, #b47b18 100%);
+    /* Dusty Rose-Gold x Smoked Lavender x Brushed 18K Gold Headline Accent */
+    .text-rose-lavender-gold {
+      background: linear-gradient(125deg, #B57284 0%, #7B6894 52%, #A88A52 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
-    /* Luminous Rose-Pink, Lavender & Champagne Gold Primary CTA Button */
-    .btn-liquid-gold {
+    /* Primary CTA Button: Deep Aubergine with Brushed Champagne Gold & Rose Foil */
+    .btn-atelier-primary {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(135deg, #fde68a 0%, #fbcfe8 46%, #e9d5ff 100%);
-      color: #28112b;
-      border: 1.5px solid rgba(212, 175, 55, 0.72);
-      box-shadow:
-        0 10px 26px rgba(219, 39, 119, 0.22),
-        0 4px 14px rgba(212, 175, 55, 0.25),
-        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      background: linear-gradient(135deg, #2D1D2A 0%, #3E283A 55%, #241822 100%);
+      color: #F7ECE2;
+      border: 1px solid rgba(181, 114, 132, 0.65);
+      box-shadow: 0 10px 24px -6px rgba(36, 24, 34, 0.28);
       transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .btn-liquid-gold:hover:not(:disabled) {
-      transform: translateY(-2px);
-      background: linear-gradient(135deg, #fcd34d 0%, #f9a8d4 50%, #d8b4fe 100%);
-      border-color: #b47b18;
-      box-shadow:
-        0 14px 34px rgba(219, 39, 119, 0.32),
-        0 0 22px rgba(212, 175, 55, 0.36);
+    .btn-atelier-primary:hover:not(:disabled) {
+      transform: translateY(-1.5px);
+      background: linear-gradient(135deg, #8F5366 0%, #6A5682 55%, #8C703C 100%);
+      color: #FFFFFF;
+      border-color: #A88A52;
+      box-shadow: 0 14px 30px -6px rgba(181, 114, 132, 0.34);
     }
-    .btn-liquid-gold::after {
+    .btn-atelier-primary::after {
       content: '';
       position: absolute;
       top: 0;
       left: 0;
-      width: 45%;
+      width: 40%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.88), transparent);
-      animation: shimmerSweep 3.2s infinite;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+      animation: shimmerSweep 4s infinite;
     }
 
-    /* Gilded Porcelain Secondary Button */
-    .btn-porcelain-gold {
-      background: rgba(255, 255, 255, 0.97);
-      border: 1.5px solid rgba(212, 175, 55, 0.6);
-      color: #28112b;
-      box-shadow: 0 4px 14px rgba(219, 39, 119, 0.06);
+    /* Secondary CTA Button: Crisp Porcelain White with Rose-Gold Hairline */
+    .btn-atelier-secondary {
+      background: #FFFFFF;
+      border: 1px solid rgba(181, 114, 132, 0.45);
+      color: #241822;
       transition: all 0.25s ease;
     }
-    .btn-porcelain-gold:hover {
-      background: #fff9fc;
-      border-color: #db2777;
-      color: #db2777;
-      box-shadow: 0 8px 22px rgba(219, 39, 119, 0.16), 0 0 14px rgba(212, 175, 55, 0.2);
-      transform: translateY(-1px);
+    .btn-atelier-secondary:hover {
+      background: #F7EDF2;
+      border-color: #B57284;
+      color: #8F5366;
     }
 
-    /* Ornate 24K Gold-Leaf & Rose-Lavender Marie Antoinette Cameo Dome */
-    .cameo-dome-frame {
-      border-radius: 9999px;
-      background: radial-gradient(circle at 38% 26%, #ffffff 0%, #ffffff 54%, #fdf2f8 74%, #f5f0ff 89%, #fef9ec 100%);
-      border: 2.5px solid #d4af37;
+    /* Parisian Gallery Arch Frame */
+    .arch-niche {
+      border-radius: 9999px 9999px 18px 18px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FCF9FB 62%, #F7EDF2 100%);
+      border: 1px solid rgba(168, 138, 82, 0.55);
       box-shadow:
-        0 28px 64px -10px rgba(219, 39, 119, 0.24),
-        0 14px 36px -6px rgba(212, 175, 55, 0.25),
-        inset 0 0 0 8px #ffffff,
-        inset 0 0 0 10px rgba(212, 175, 55, 0.55);
+        0 24px 54px -14px rgba(181, 114, 132, 0.22),
+        inset 0 0 0 7px #FFFFFF,
+        inset 0 0 0 8px rgba(181, 114, 132, 0.28);
     }
 
     /* 3D Tarot Card Flip */
@@ -207,87 +195,86 @@
       width: 6px;
     }
     ::-webkit-scrollbar-track {
-      background: #fffcfd;
+      background: #FCF9FB;
     }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #f472b6, #9333ea, #d4af37);
+      background: linear-gradient(180deg, #CFA0AE, #7B6894, #A88A52);
       border-radius: 9999px;
     }
   </style>
 </head>
-<body class="rococo-versailles-bg min-h-screen relative selection:bg-rosemajesty selection:text-white">
+<body class="parisian-gallery-bg min-h-screen relative selection:bg-rosegold selection:text-white">
 
-  <!-- Ambient Rose-Gold, Blush-Pink & Lavender Shimmer Particles Canvas -->
-  <canvas id="stardust-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+  <!-- Tactile 35mm Film & Cotton Paper Micro-Grain Overlay -->
+  <div class="film-grain-overlay"></div>
 
-  <!-- Luminous Rose-Pink, Pastel Lavender & Champagne Gold Aurora Halos -->
-  <div class="fixed top-[-6%] left-[-5%] w-[540px] h-[540px] rounded-full bg-pink-200/45 blur-[140px] pointer-events-none animate-pulse-glow z-0"></div>
-  <div class="fixed top-[16%] right-[-7%] w-[520px] h-[520px] rounded-full bg-amber-100/55 blur-[145px] pointer-events-none animate-pulse-glow z-0"></div>
-  <div class="fixed bottom-[-10%] left-[25%] w-[560px] h-[560px] rounded-full bg-purple-200/50 blur-[145px] pointer-events-none animate-pulse-glow z-0"></div>
+  <!-- Soft Rose-Gold, Smoked Lavender & Botanical Sage Aurora Halos -->
+  <div class="fixed top-[-8%] left-[-6%] w-[520px] h-[520px] rounded-full bg-[#F7EDF2] blur-[130px] pointer-events-none animate-pulse-soft z-0"></div>
+  <div class="fixed top-[18%] right-[-8%] w-[500px] h-[500px] rounded-full bg-[#F1ECF7] blur-[135px] pointer-events-none animate-pulse-soft z-0"></div>
+  <div class="fixed bottom-[-10%] left-[26%] w-[540px] h-[540px] rounded-full bg-[#EDF4F0]/80 blur-[140px] pointer-events-none animate-pulse-soft z-0"></div>
 
   <!-- Toast Notification Container -->
   <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 pointer-events-none"></div>
 
   <!-- ==================== 1. TOP ROSE-GOLD & LAVENDER ANNOUNCEMENT BAR ==================== -->
-  <div class="fixed top-0 inset-x-0 z-50 bg-gradient-to-r from-[#fdf2f8] via-[#fef9ec] to-[#f5f0ff] border-b border-boomgold/45 text-aubergine py-2 px-4 text-center shadow-2xs">
-    <p class="text-[11px] sm:text-xs font-semibold tracking-wide text-aubergine truncate">
-      Complimentary UK Tracked Delivery &amp; Velvet Coffret on Orders Over £120 · Code:
-      <span class="text-rosemajesty font-bold bg-white px-2.5 py-0.5 rounded-full border border-boomgold/70 shadow-2xs mx-1">VIVIAMOURE15</span>
-      for 15% Off · Dispatched from Mayfair, London
+  <div class="fixed top-0 inset-x-0 z-50 bg-gradient-to-r from-[#F7EDF2] via-[#FFFFFF] to-[#F1ECF7] border-b border-rosegold/25 text-aubergine py-2 px-4 text-center">
+    <p class="text-[11px] sm:text-xs font-medium tracking-wide text-aubergine truncate">
+      Complimentary UK Tracked Delivery &amp; Velvet Coffret on Orders Over £65 · Code:
+      <span class="text-rosegold font-bold bg-white px-2.5 py-0.5 rounded-full border border-champagnegold/50 mx-1">VIVIAMOURE15</span>
+      for 15% Off · Dispatched from London, UK
     </p>
   </div>
 
-  <!-- ==================== 2. FLOATING PORCELAIN & 24K GILDED HEADER ==================== -->
-  <header class="fixed top-[34px] inset-x-0 z-40 rococo-nav transition-all duration-300">
+  <!-- ==================== 2. FLOATING PORCELAIN & ROSE-GOLD HEADER ==================== -->
+  <header class="fixed top-[33px] inset-x-0 z-40 atelier-nav transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
       <!-- Brand Emblem: MAISON VIVIAMOURE -->
       <a href="#" class="flex items-center gap-3.5 group">
-        <div class="w-11 h-11 rounded-full bg-gradient-to-br from-white via-[#fdf2f8] to-[#fef9ec] border-2 border-boomgold flex items-center justify-center relative shadow-[0_6px_20px_rgba(219,39,119,0.2)] group-hover:border-rosemajesty group-hover:scale-105 transition-all">
-          <div class="absolute -inset-1 rounded-full border border-holoamethyst/45 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+        <div class="w-11 h-11 rounded-full bg-gradient-to-br from-white via-[#F7EDF2] to-[#F1ECF7] border border-champagnegold/75 flex items-center justify-center relative shadow-xs group-hover:border-rosegold transition-all">
           <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none">
-            <path d="M7 22L5 11L11.5 16L16 8L20.5 16L27 11L25 22H7Z" fill="url(#viviamoureGoldEmblem)" stroke="#a67617" stroke-width="1.2" stroke-linejoin="round"/>
-            <rect x="7" y="24" width="18" height="2.4" rx="1.2" fill="#db2777"/>
-            <circle cx="16" cy="5.2" r="1.8" fill="#9333ea"/>
+            <path d="M7 22L5 11L11.5 16L16 8L20.5 16L27 11L25 22H7Z" fill="url(#viviamoureRoseGoldCrown)" stroke="#8C703C" stroke-width="1.1" stroke-linejoin="round"/>
+            <rect x="7" y="24" width="18" height="2" rx="1" fill="#B57284"/>
+            <circle cx="16" cy="5.2" r="1.6" fill="#7B6894"/>
             <defs>
-              <linearGradient id="viviamoureGoldEmblem" x1="5" y1="8" x2="27" y2="22" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#fef3c7"/>
-                <stop offset="50%" stop-color="#f9a8d4"/>
-                <stop offset="100%" stop-color="#d4af37"/>
+              <linearGradient id="viviamoureRoseGoldCrown" x1="5" y1="8" x2="27" y2="22" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F7EDF2"/>
+                <stop offset="50%" stop-color="#CFA0AE"/>
+                <stop offset="100%" stop-color="#D6BE8A"/>
               </linearGradient>
             </defs>
           </svg>
         </div>
         <div>
-          <span class="font-display text-xl sm:text-2xl tracking-wide font-bold text-aubergine leading-none block">
+          <span class="font-display text-xl sm:text-2xl tracking-[0.06em] font-semibold text-aubergine leading-none block">
             MAISON VIVIAMOURE
           </span>
-          <span class="text-[10px] tracking-[0.18em] text-giltgold font-bold uppercase block mt-1">
-            Haute Cristallerie · Paris &amp; London
+          <span class="text-[10px] tracking-[0.2em] text-rosegold font-semibold uppercase block mt-1">
+            Demi-Fine Crystal Joaillerie · Paris &amp; London
           </span>
         </div>
       </a>
 
       <!-- Navigation Links -->
-      <nav class="hidden lg:flex items-center gap-8 text-sm text-plumvelvet font-semibold">
-        <a href="#collection" class="hover:text-rosemajesty transition-colors py-2">La Collection Royale</a>
-        <a href="#oracle" class="hover:text-holoamethyst transition-colors py-2">L’Oracle des Cristaux</a>
-        <a href="#provenance" class="hover:text-giltgold transition-colors py-2">Savoir-Faire &amp; Care</a>
+      <nav class="hidden lg:flex items-center gap-9 text-xs tracking-[0.12em] uppercase text-plumvelvet font-semibold">
+        <a href="#collection" class="hover:text-rosegold transition-colors py-2">La Collection</a>
+        <a href="#oracle" class="hover:text-smokedlavender transition-colors py-2">L’Oracle des Cristaux</a>
+        <a href="#provenance" class="hover:text-botanicalsage transition-colors py-2">Savoir-Faire</a>
       </nav>
 
       <!-- Interactive Le Coffret Bag Button -->
       <div class="flex items-center gap-3">
-        <button onclick="openCheckoutDrawer(1)" class="btn-liquid-gold relative flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold cursor-pointer" aria-label="Open Le Coffret Bag">
-          <svg class="w-4 h-4 text-aubergine" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <button onclick="openCheckoutDrawer(1)" class="btn-atelier-primary relative flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase cursor-pointer" aria-label="Open Le Coffret Bag">
+          <svg class="w-4 h-4 text-rosepetal" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z" />
           </svg>
-          <span>Le Coffret Bag</span>
-          <span id="cart-badge" class="min-w-[22px] h-5 px-1.5 rounded-full bg-aubergine text-amber-200 text-xs font-bold flex items-center justify-center">
+          <span>Le Coffret</span>
+          <span id="cart-badge" class="min-w-[20px] h-5 px-1.5 rounded-full bg-rosegold text-white text-[11px] font-bold flex items-center justify-center">
             0
           </span>
         </button>
 
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-full btn-porcelain-gold text-rosemajesty" aria-label="Toggle Menu">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-full btn-atelier-secondary text-rosegold" aria-label="Toggle Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
           </svg>
         </button>
@@ -295,195 +282,94 @@
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden lg:hidden px-6 pb-5 pt-3 border-t border-boomgold/35 bg-white/95 backdrop-blur-xl space-y-3 text-sm font-semibold">
-      <a href="#collection" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-rosemajesty">La Collection Royale</a>
-      <a href="#oracle" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-holoamethyst">L’Oracle des Cristaux</a>
-      <a href="#provenance" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-giltgold">Savoir-Faire &amp; Care</a>
+    <div id="mobile-menu" class="hidden lg:hidden px-6 pb-5 pt-3 border-t border-rosegold/20 bg-white/98 backdrop-blur-xl space-y-3 text-xs tracking-wider uppercase font-semibold">
+      <a href="#collection" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-rosegold">La Collection</a>
+      <a href="#oracle" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-smokedlavender">L’Oracle des Cristaux</a>
+      <a href="#provenance" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-botanicalsage">Savoir-Faire</a>
     </div>
   </header>
 
-  <!-- ==================== 3. OPULENT HERO SECTION ("VERSAILLES ROSE, LAVENDER & 24K GOLD") ==================== -->
+  <!-- ==================== 3. EDITORIAL HERO SECTION (PORCELAIN WHITE, ROSE-GOLD, LAVENDER & SAGE) ==================== -->
   <section class="relative pt-36 pb-20 sm:pt-44 sm:pb-24 px-4 sm:px-8 max-w-7xl mx-auto z-10">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
       
-      <!-- Left Column: Royal Salon Pill, Grand Headline, Subcopy, Dual CTAs & 3 Prestige Metrics -->
+      <!-- Left Column: Editorial Story & CTAs -->
       <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-        <!-- Gilded Salon Pill -->
-        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full rococo-gilt-card">
-          <span class="w-2 h-2 rounded-full bg-rosemajesty animate-ping"></span>
-          <span class="text-[11px] text-giltgold font-bold tracking-[0.14em] uppercase">
-            Maison Viviamoure · Haute Cristallerie Paris &amp; London
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-rosegold/40 shadow-2xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-rosegold"></span>
+          <span class="text-[11px] text-plumvelvet font-semibold tracking-[0.18em] uppercase">
+            Parisian Atelier · Curated &amp; Dispatched in London
           </span>
         </div>
 
-        <h1 class="font-display text-4xl sm:text-6xl lg:text-[66px] font-bold leading-[1.06] tracking-tight text-aubergine">
-          Where Parisian Rococo Meets <span class="text-rococo-prism">Rose &amp; Lavender Gold</span>
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-[64px] font-semibold leading-[1.08] tracking-tight text-aubergine">
+          Tactile Crystal Talismans in <span class="italic font-normal text-rose-lavender-gold">Rose, Lavender &amp; 18K Gold</span>
         </h1>
 
-        <p class="text-sm sm:text-base text-plumvelvet max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-          Inspired by the gilded salons of Versailles and curated in our London Mayfair atelier. Each rare rose quartz, lavender amethyst, and pastel beryl specimen is hand-burnished with 24K champagne gold leaf to awaken magnetic allure, serenity, and sovereign abundance.
+        <p class="text-sm sm:text-base text-plumvelvet max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
+          Hand-strung Ethiopian opal bracelets, crackle rose quartz, 14K gold wire-wrapped raw quartz points, and astrological divination dice—curated for quiet daily ritual and housed in our signature blush-velvet London coffret.
         </p>
 
         <!-- Dual CTAs -->
         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-          <a href="#collection" class="btn-liquid-gold w-full sm:w-auto px-8 py-4 rounded-full font-bold text-sm tracking-wide text-center">
-            Explore La Collection Royale
+          <a href="#collection" class="btn-atelier-primary w-full sm:w-auto px-8 py-4 rounded-full font-semibold text-xs tracking-[0.14em] uppercase text-center">
+            Explore La Collection
           </a>
-          <a href="#oracle" class="btn-porcelain-gold w-full sm:w-auto px-8 py-4 rounded-full font-semibold text-sm flex items-center justify-center gap-2">
-            <span class="text-boomgold">✦</span> <span>Draw Your Crystal Tarot</span>
+          <a href="#oracle" class="btn-atelier-secondary w-full sm:w-auto px-8 py-4 rounded-full font-semibold text-xs tracking-[0.14em] uppercase flex items-center justify-center gap-2">
+            <span class="text-rosegold">✦</span> <span>Consult Crystal Oracle</span>
           </a>
         </div>
 
-        <!-- 3 Live Prestige Metrics -->
-        <div class="pt-6 border-t border-boomgold/35 max-w-xl mx-auto lg:mx-0">
-          <div class="grid grid-cols-3 gap-3 sm:gap-5">
-            <div class="rococo-gilt-card rounded-2xl p-3 sm:p-3.5 text-center lg:text-left">
-              <p class="text-xs sm:text-sm font-bold text-aubergine">4.99★ Collector Rating</p>
-              <p class="text-[11px] text-rosemajesty font-semibold mt-0.5">14,800+ UK &amp; Global Patrons</p>
+        <!-- 3 Refined Atelier Pillars -->
+        <div class="pt-7 border-t border-rosegold/25 max-w-xl mx-auto lg:mx-0">
+          <div class="grid grid-cols-3 gap-4">
+            <div class="p-3.5 rounded-xl bg-white/90 border border-rosegold/25 text-center lg:text-left">
+              <p class="font-display text-lg font-bold text-aubergine">14K Gold &amp; Natural</p>
+              <p class="text-[11px] text-rosegold font-medium mt-0.5">Hand-Selected Gem Beads</p>
             </div>
-            <div class="rococo-gilt-card rounded-2xl p-3 sm:p-3.5 text-center lg:text-left">
-              <p class="text-xs sm:text-sm font-bold text-aubergine">24K Gold &amp; Natural</p>
-              <p class="text-[11px] text-holoamethyst font-semibold mt-0.5">GIA-Verified Gem Minerals</p>
+            <div class="p-3.5 rounded-xl bg-white/90 border border-smokedlavender/25 text-center lg:text-left">
+              <p class="font-display text-lg font-bold text-aubergine">Velvet Coffret</p>
+              <p class="text-[11px] text-smokedlavender font-medium mt-0.5">Complimentary Over £65</p>
             </div>
-            <div class="rococo-gilt-card rounded-2xl p-3 sm:p-3.5 text-center lg:text-left">
-              <p class="text-xs sm:text-sm font-bold text-aubergine">Dispatched London, UK</p>
-              <p class="text-[11px] text-giltgold font-semibold mt-0.5">Royal Mail Insured 24H</p>
+            <div class="p-3.5 rounded-xl bg-white/90 border border-botanicalsage/25 text-center lg:text-left">
+              <p class="font-display text-lg font-bold text-aubergine">London Dispatch</p>
+              <p class="text-[11px] text-botanicalsage font-medium mt-0.5">Royal Mail Tracked UK</p>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Right Column: Ornate 24K Gold, Blush-Rose & Lavender Marie Antoinette Cameo Dome -->
+      <!-- Right Column: Parisian Gallery Arch Showcase -->
       <div class="lg:col-span-5 flex items-center justify-center relative">
-        <div class="relative w-[335px] h-[410px] sm:w-[410px] sm:h-[495px] flex items-center justify-center">
+        <div class="relative w-[320px] h-[410px] sm:w-[385px] sm:h-[485px] flex items-center justify-center">
           
-          <!-- Outer 24K Gold & Lavender Orbital Rings -->
-          <div class="absolute -inset-5 rounded-full border-2 border-dashed border-boomgold/70 animate-spin-slow pointer-events-none"></div>
-          <div class="absolute -inset-9 rounded-full border border-rosepetal/55 animate-spin-reverse-slow pointer-events-none"></div>
-
-          <!-- Top-Left Gilded Salon Pill -->
-          <div class="absolute -left-2 sm:-left-7 top-12 z-30 px-3.5 py-2 rounded-2xl rococo-gilt-card bg-white/95 shadow-lg animate-float-delayed">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-rosemajesty"></span>
-              <span class="text-[10px] font-bold text-aubergine tracking-wider uppercase">La Reine Rose Quartz</span>
-            </div>
-            <span class="text-[10px] text-giltgold font-semibold block mt-0.5 pl-4">24K Gold-Leaf Filigree</span>
+          <!-- Top-Left Soft Rose-Gold Pill -->
+          <div class="absolute -left-3 sm:-left-6 top-12 z-30 px-4 py-2 rounded-full bg-white/95 border border-rosegold/45 shadow-sm">
+            <span class="text-[10px] font-semibold text-rosegold tracking-[0.14em] uppercase block">
+              ✦ 14K Gold Vermeil Charms
+            </span>
           </div>
 
-          <!-- Bottom-Right Gilded Salon Pill -->
-          <div class="absolute -right-2 sm:-right-7 bottom-14 z-30 px-3.5 py-2 rounded-2xl rococo-gilt-card bg-white/95 shadow-lg animate-float-slow">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-holoamethyst"></span>
-              <span class="text-[10px] font-bold text-aubergine tracking-wider uppercase">Rose · Lavender · Gold</span>
-            </div>
-            <span class="text-[10px] text-holoamethyst font-semibold block mt-0.5 pl-4">Mayfair London Edition</span>
+          <!-- Bottom-Right Smoked Lavender & Sage Pill -->
+          <div class="absolute -right-3 sm:-right-6 bottom-14 z-30 px-4 py-2 rounded-full bg-white/95 border border-smokedlavender/45 shadow-sm">
+            <span class="text-[10px] font-semibold text-smokedlavender tracking-[0.14em] uppercase block">
+              ◈ Rose · Lavender · Sage · Gold
+            </span>
           </div>
 
-          <!-- Ornate 24K Gold-Leaf & Rose-Lavender Cameo Dome -->
-          <div class="cameo-dome-frame w-full h-full flex flex-col items-center justify-center relative p-8 overflow-visible">
-            
-            <!-- Delicate Gold & Rose Filigree Corner Flourishes -->
-            <svg class="absolute inset-4 w-[calc(100%-32px)] h-[calc(100%-32px)] pointer-events-none opacity-85" viewBox="0 0 300 360" fill="none">
-              <path d="M42 58 H68 M42 58 V84" stroke="#d4af37" stroke-width="1.5"/>
-              <path d="M258 58 H232 M258 58 V84" stroke="#d4af37" stroke-width="1.5"/>
-              <path d="M42 302 H68 M42 302 V276" stroke="#db2777" stroke-width="1.5"/>
-              <path d="M258 302 H232 M258 302 V276" stroke="#9333ea" stroke-width="1.5"/>
-              <circle cx="150" cy="180" r="118" stroke="#d4af37" stroke-width="1" stroke-dasharray="4 6"/>
-            </svg>
-
-            <!-- Top Marie Antoinette 24K Gold Crown Crest -->
-            <div class="absolute -top-6 left-1/2 -translate-x-1/2 z-20 drop-shadow-[0_6px_14px_rgba(212,175,55,0.4)]">
-              <svg class="w-28 h-12" viewBox="0 0 140 60" fill="none">
-                <path d="M18 46C34 46 45 34 70 34C95 34 106 46 122 46" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M46 34L42 18L56 25L70 10L84 25L98 18L94 34H46Z" fill="url(#domeGoldCrown)" stroke="#a67617" stroke-width="1.4" stroke-linejoin="round"/>
-                <circle cx="70" cy="5.5" r="3" fill="#db2777"/>
-                <circle cx="42" cy="14" r="2.2" fill="#9333ea"/>
-                <circle cx="98" cy="14" r="2.2" fill="#d4af37"/>
-                <defs>
-                  <linearGradient id="domeGoldCrown" x1="42" y1="10" x2="98" y2="34" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#fef3c7"/>
-                    <stop offset="50%" stop-color="#f9a8d4"/>
-                    <stop offset="100%" stop-color="#d4af37"/>
-                  </linearGradient>
-                </defs>
-              </svg>
-            </div>
-
-            <!-- Luminous Rose-Pink, Lavender & Champagne Gold Aura Glow -->
-            <div class="absolute w-64 h-64 rounded-full bg-gradient-to-tr from-pink-200/70 via-purple-200/75 to-amber-100/80 blur-2xl animate-pulse-glow"></div>
-
-            <!-- Floating Rose Quartz, Lavender Amethyst & 24K Gold Crystal Cluster -->
-            <div class="relative z-10 animate-float-slow drop-shadow-[0_24px_38px_rgba(219,39,119,0.25)]">
-              <svg class="w-64 h-72 sm:w-72 sm:h-80" viewBox="0 0 320 350" fill="none">
-                <defs>
-                  <linearGradient id="obeliskRoseCore" x1="70" y1="24" x2="250" y2="316" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#ffffff"/>
-                    <stop offset="28%" stop-color="#fce7f3"/>
-                    <stop offset="62%" stop-color="#f472b6"/>
-                    <stop offset="100%" stop-color="#fde68a"/>
-                  </linearGradient>
-                  <linearGradient id="obeliskLavenderSpire" x1="35" y1="90" x2="140" y2="270" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#faf5ff"/>
-                    <stop offset="50%" stop-color="#c084fc"/>
-                    <stop offset="100%" stop-color="#7e22ce"/>
-                  </linearGradient>
-                  <linearGradient id="obeliskChampagneGold" x1="175" y1="75" x2="280" y2="265" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#fffbeb"/>
-                    <stop offset="48%" stop-color="#f9a8d4"/>
-                    <stop offset="100%" stop-color="#d4af37"/>
-                  </linearGradient>
-                  <linearGradient id="goldenSunBeam" x1="15" y1="35" x2="305" y2="295" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#f472b6" stop-opacity="0.38"/>
-                    <stop offset="50%" stop-color="#c084fc" stop-opacity="0.35"/>
-                    <stop offset="100%" stop-color="#fde68a" stop-opacity="0.55"/>
-                  </linearGradient>
-                </defs>
-
-                <!-- Sunlit Rose & Gold Prism Refraction Beams -->
-                <polygon points="160,92 18,48 34,86" fill="url(#goldenSunBeam)"/>
-                <polygon points="160,112 302,64 288,106" fill="url(#goldenSunBeam)"/>
-                <polygon points="160,192 296,252 278,278" fill="url(#goldenSunBeam)"/>
-
-                <!-- 24K Gold & Lavender Orbital Rings -->
-                <ellipse cx="160" cy="175" rx="124" ry="42" transform="rotate(-18 160 175)" stroke="#d4af37" stroke-width="1.8" fill="none"/>
-                <ellipse cx="160" cy="175" rx="116" ry="36" transform="rotate(20 160 175)" stroke="#db2777" stroke-width="1.2" stroke-dasharray="5 4" fill="none"/>
-
-                <!-- Left Lavender-Amethyst Spire -->
-                <g class="animate-float-delayed">
-                  <polygon points="74,116 106,154 98,252 62,240 52,158" fill="url(#obeliskLavenderSpire)" stroke="#ffffff" stroke-width="1.6"/>
-                  <polygon points="74,116 106,154 76,166 52,158" fill="#ffffff" opacity="0.82"/>
-                  <line x1="74" y1="116" x2="78" y2="246" stroke="#fde68a" stroke-width="1.4"/>
-                </g>
-
-                <!-- Right Champagne-Rose Spire -->
-                <g class="animate-float-delayed">
-                  <polygon points="244,104 272,142 260,244 224,234 220,144" fill="url(#obeliskChampagneGold)" stroke="#ffffff" stroke-width="1.6"/>
-                  <polygon points="244,104 272,142 242,154 220,144" fill="#ffffff" opacity="0.85"/>
-                  <line x1="244" y1="104" x2="240" y2="238" stroke="#ffffff" stroke-width="1.2"/>
-                </g>
-
-                <!-- Central Rose-Quartz, Lavender & 24K Gold-Leaf Obelisk -->
-                <polygon points="160,26 226,90 216,266 160,318 104,266 94,90" fill="url(#obeliskRoseCore)" stroke="#d4af37" stroke-width="2.3"/>
-                <polygon points="160,26 226,90 160,118 94,90" fill="#ffffff" opacity="0.94"/>
-                <polygon points="160,118 226,90 216,266 160,235" fill="#fde68a" opacity="0.45"/>
-                <polygon points="160,118 94,90 104,266 160,235" fill="#e9d5ff" opacity="0.5"/>
-                <line x1="160" y1="26" x2="160" y2="318" stroke="#ffffff" stroke-width="2"/>
-                <line x1="94" y1="90" x2="226" y2="90" stroke="#d4af37" stroke-width="1.4" stroke-dasharray="4 3"/>
-                <!-- 24K Gold Kintsugi Vein -->
-                <path d="M112 175 Q145 190 160 172 T208 188" stroke="#d4af37" stroke-width="2" fill="none" opacity="0.95"/>
-
-                <!-- Optical Gold & Rose Starbursts -->
-                <path d="M254 52L257.5 63L268.5 66.5L257.5 70L254 81L250.5 70L239.5 66.5L250.5 63L254 52Z" fill="#d4af37"/>
-                <path d="M64 74L66.5 81L73.5 83.5L66.5 86L64 93L61.5 86L54.5 83.5L61.5 81L64 74Z" fill="#9333ea"/>
-                <circle cx="270" cy="264" r="3.5" fill="#db2777"/>
-                <circle cx="52" cy="272" r="3.5" fill="#d4af37"/>
-              </svg>
-            </div>
-
-            <!-- Bottom Cameo Plinth Caption -->
-            <div class="absolute -bottom-5 left-1/2 -translate-x-1/2 z-20 whitespace-nowrap px-6 py-2.5 rounded-full rococo-gilt-card flex items-center gap-2.5 shadow-lg">
-              <span class="text-boomgold text-sm">✦</span>
-              <span class="text-[11px] font-bold text-aubergine tracking-[0.14em] uppercase">Maison Viviamoure · Mayfair Salon</span>
+          <!-- Parisian Arch Frame -->
+          <div class="arch-niche w-full h-full p-5 flex flex-col items-center justify-between relative overflow-hidden">
+            <div class="w-full h-full rounded-t-full rounded-b-xl overflow-hidden relative bg-white border border-champagnegold/30">
+              <img
+                src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85"
+                alt="Maison Viviamoure Natural Crystal Bracelet & Gold Charms"
+                class="w-full h-full object-cover object-center scale-105 hover:scale-110 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#241822]/45 via-transparent to-[#F7EDF2]/25"></div>
+              <div class="absolute bottom-4 inset-x-4 text-center text-white">
+                <p class="font-display italic text-xl tracking-wide">Edition Printemps · London</p>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-rose-100 mt-0.5">Natural Gemstones &amp; Ritual Objects</p>
+              </div>
             </div>
           </div>
         </div>
@@ -491,49 +377,46 @@
     </div>
   </section>
 
-  <!-- ==================== 24K GOLD X ROSE-PINK & LAVENDER FILIGREE DIVIDER ==================== -->
+  <!-- ==================== ROSE-GOLD, LAVENDER & SAGE HAIRLINE DIVIDER ==================== -->
   <div class="max-w-5xl mx-auto px-6 py-2 flex items-center justify-center gap-4 relative z-10">
-    <div class="h-[1.5px] flex-1 bg-gradient-to-r from-transparent via-rosepetal to-boomgold"></div>
-    <span class="text-xs tracking-[0.2em] text-giltgold font-bold uppercase px-4 py-1 rounded-full bg-white border border-boomgold/60 shadow-2xs">
-      ✦ La Collection Royale ✦
+    <div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-rosegold/55 to-champagnegold/70"></div>
+    <span class="text-[11px] tracking-[0.22em] text-rosegold font-semibold uppercase px-4 py-1 rounded-full bg-white border border-rosegold/35">
+      ✦ La Collection Demi-Fine ✦
     </span>
-    <div class="h-[1.5px] flex-1 bg-gradient-to-l from-transparent via-holoamethyst/60 to-boomgold"></div>
+    <div class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-smokedlavender/55 to-botanicalsage/60"></div>
   </div>
 
-  <!-- ==================== 4. CURATED COLLECTION ("LA COLLECTION ROYALE") ==================== -->
+  <!-- ==================== 4. CURATED COLLECTION (YOUR SOURCED LINEUP) ==================== -->
   <section id="collection" class="relative py-16 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto z-10">
     <div class="text-center max-w-2xl mx-auto space-y-3 mb-12">
-      <p class="text-xs tracking-[0.2em] text-giltgold uppercase font-bold">
-        La Collection Royale · Paris &amp; London Salon
+      <p class="text-[11px] tracking-[0.22em] text-rosegold uppercase font-semibold">
+        Curated Selection · Dispatched from London, UK
       </p>
-      <h2 class="font-display text-3xl sm:text-5xl font-bold text-aubergine">
-        Gilded Specimens &amp; <span class="text-rococo-prism">Macaron Talismans</span>
+      <h2 class="font-display text-3xl sm:text-5xl font-semibold text-aubergine">
+        Crystal Bracelets, Pendants &amp; <span class="italic font-normal text-rose-lavender-gold">Ritual Objects</span>
       </h2>
       <p class="text-sm text-plumvelvet">
-        Each investment-grade mineral is hand-selected, 24K gold-leaf filigree mounted, and dispatched from London inside a silk-lined velvet coffret via Royal Mail Insured Express.
+        Each piece is cleansed, paired with a cotton-vellum meaning card, and presented in a blush-velvet pouch. Spend £65 or more for complimentary UK tracked delivery &amp; our keepsake gift coffret.
       </p>
     </div>
 
-    <!-- Category / Energy Filter Pills -->
+    <!-- Category Filter Pills -->
     <div id="filter-bar" class="flex flex-wrap items-center justify-center gap-3 mb-12">
-      <button onclick="filterCrystals('all')" data-filter="all" class="filter-btn active px-6 py-2.5 rounded-full text-xs font-bold transition-all cursor-pointer btn-liquid-gold">
-        All Creations
+      <button onclick="filterCrystals('all')" data-filter="all" class="filter-btn active px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer btn-atelier-primary">
+        All Pieces (6)
       </button>
-      <button onclick="filterCrystals('love')" data-filter="love" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer btn-porcelain-gold hover:text-rosemajesty">
-        Love &amp; Magnetism
+      <button onclick="filterCrystals('bracelets')" data-filter="bracelets" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer btn-atelier-secondary">
+        Crystal Bracelets
       </button>
-      <button onclick="filterCrystals('abundance')" data-filter="abundance" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer btn-porcelain-gold hover:text-giltgold">
-        Abundance &amp; Prosperity
+      <button onclick="filterCrystals('pendants')" data-filter="pendants" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer btn-atelier-secondary">
+        14K Gold Pendants
       </button>
-      <button onclick="filterCrystals('intuition')" data-filter="intuition" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer btn-porcelain-gold hover:text-holoamethyst">
-        Intuition &amp; Serenity
-      </button>
-      <button onclick="filterCrystals('shield')" data-filter="shield" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer btn-porcelain-gold hover:text-royalviolet">
-        Aura Shield
+      <button onclick="filterCrystals('ritual')" data-filter="ritual" class="filter-btn px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer btn-atelier-secondary">
+        Dice &amp; Ritual Candles
       </button>
     </div>
 
-    <!-- 6-Specimen Luxury Crystal Grid -->
+    <!-- 6-Piece Curated Product Grid -->
     <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
       <!-- Populated via JavaScript -->
     </div>
@@ -541,19 +424,19 @@
 
   <!-- ==================== 5. INTERACTIVE "L'ORACLE DES CRISTAUX" ==================== -->
   <section id="oracle" class="relative py-20 px-4 sm:px-8 max-w-6xl mx-auto z-10">
-    <div class="rococo-gilt-card rounded-[2rem] p-8 sm:p-14 relative overflow-hidden bg-white">
-      <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-pink-100/60 blur-3xl pointer-events-none"></div>
-      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-purple-100/65 blur-3xl pointer-events-none"></div>
+    <div class="atelier-card rounded-[2rem] p-8 sm:p-14 relative overflow-hidden bg-white">
+      <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#F7EDF2] blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-[#F1ECF7] blur-3xl pointer-events-none"></div>
 
       <div class="text-center max-w-2xl mx-auto space-y-3 mb-12 relative z-10">
-        <span class="inline-block px-4 py-1 rounded-full bg-gradient-to-r from-[#fdf2f8] via-[#fef9ec] to-[#f5f0ff] border border-boomgold/60 text-[11px] text-giltgold font-bold tracking-[0.16em] uppercase">
-          L’Oracle des Cristaux · Royal Tarot Divination
+        <span class="inline-block px-4 py-1 rounded-full bg-gradient-to-r from-[#F7EDF2] via-white to-[#F1ECF7] border border-rosegold/40 text-[11px] text-rosegold font-semibold tracking-[0.18em] uppercase">
+          L’Oracle des Cristaux · Daily Intention Draw
         </span>
-        <h2 class="font-display text-3xl sm:text-5xl font-bold text-aubergine">
-          Consult The <span class="text-rococo-prism">Gilded Crystal Oracle</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-semibold text-aubergine">
+          Consult The <span class="italic font-normal text-rose-lavender-gold">Atelier Crystal Oracle</span>
         </h2>
         <p class="text-sm text-plumvelvet leading-relaxed">
-          Hold your heart’s intention in mind and select one of the three 24K gold-leaf &amp; rose-lavender arcanas below to reveal today’s aligned crystal talisman and salon blessing.
+          Pause for a breath, hold your current intention in mind, and select one of the three rose-gold &amp; lavender cards below to reveal your aligned daily talisman.
         </p>
       </div>
 
@@ -563,77 +446,77 @@
       </div>
 
       <div class="text-center mt-10 relative z-10">
-        <button onclick="resetOracleCards()" class="px-7 py-2.5 rounded-full btn-porcelain-gold text-xs font-bold cursor-pointer">
-          ↻ Reshuffle Royal Deck
+        <button onclick="resetOracleCards()" class="px-7 py-2.5 rounded-full btn-atelier-secondary text-xs font-semibold tracking-wider uppercase cursor-pointer">
+          ↻ Reshuffle Cards
         </button>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 6. SAVOIR-FAIRE & CARE RITUAL ==================== -->
+  <!-- ==================== 6. SAVOIR-FAIRE & GIFTING EXPERIENCE ==================== -->
   <section id="provenance" class="relative py-16 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto z-10">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
       <!-- Left Editorial Provenance -->
       <div class="lg:col-span-6 space-y-6">
-        <p class="text-xs tracking-[0.2em] text-giltgold uppercase font-bold">
-          Savoir-Faire · Mayfair London Atelier
+        <p class="text-[11px] tracking-[0.22em] text-botanicalsage uppercase font-semibold">
+          Savoir-Faire · London &amp; Paris
         </p>
-        <h2 class="font-display text-3xl sm:text-5xl font-bold text-aubergine leading-tight">
-          Parisian Salon Goldsmithing.<br/><span class="text-rococo-prism">Ethical Gem Provenance.</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-semibold text-aubergine leading-tight">
+          Thoughtful Gemstones.<br/><span class="italic font-normal text-rose-lavender-gold">Elevated Daily Ritual.</span>
         </h2>
         <p class="text-sm text-plumvelvet leading-relaxed">
-          Conceived between Paris and our Mayfair studio, Maison Viviamoure unites the graceful silhouette of 18th-century Versailles haute joaillerie with luminous natural gemstones. Every piece is ethically sourced from single-origin mines, hand-accented in 24K champagne gold leaf, and dispatched from London inside a velvet coffret.
+          Every bracelet, wire-wrapped quartz point, astrological die, and botanical tea-light candle is inspected by hand in our London studio. We pair natural mineral beauty with rose-gold, smoked lavender, and sage-silk presentation so every parcel feels like a personal gift.
         </p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-          <div class="rococo-gilt-card p-5 rounded-2xl space-y-2">
-            <div class="text-xs text-rosemajesty font-bold uppercase tracking-wider flex items-center gap-2">
-              <span>✦</span> <span>24K Champagne Gold Leaf</span>
+          <div class="atelier-card p-5 rounded-2xl space-y-2">
+            <div class="text-xs text-rosegold font-bold uppercase tracking-wider flex items-center gap-2">
+              <span>✦</span> <span>14K Gold &amp; Natural Stone</span>
             </div>
             <p class="text-xs text-plumvelvet leading-relaxed">
-              Hand-applied gold filigree rims and sculpted pedestals crafted by our London jewelry artisans.
+              Selected for natural translucency, chatoyancy, and soothing pastel mineral hues.
             </p>
           </div>
-          <div class="rococo-gilt-card p-5 rounded-2xl space-y-2">
-            <div class="text-xs text-holoamethyst font-bold uppercase tracking-wider flex items-center gap-2">
-              <span>◈</span> <span>London Insured Dispatch</span>
+          <div class="atelier-card p-5 rounded-2xl space-y-2">
+            <div class="text-xs text-botanicalsage font-bold uppercase tracking-wider flex items-center gap-2">
+              <span>◈</span> <span>Gift-Ready Velvet Coffret</span>
             </div>
             <p class="text-xs text-plumvelvet leading-relaxed">
-              Cleansed with botanical incense and dispatched from London via Royal Mail Special Delivery.
+              Includes a cotton-vellum gemstone card, cleansing guide, and Royal Mail tracked UK shipping.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Right Salon Care Ritual -->
-      <div class="lg:col-span-6 rococo-gilt-card rounded-3xl p-8 sm:p-10 space-y-6 bg-white">
-        <div class="flex items-center justify-between border-b border-boomgold/35 pb-4">
-          <h3 class="font-display text-2xl sm:text-3xl text-aubergine font-bold">Salon Care Ritual</h3>
-          <span class="text-xs text-giltgold font-bold bg-[#fef9ec] border border-boomgold/55 px-3.5 py-1 rounded-full">
-            Mayfair Guide
+      <!-- Right Care & Cleansing Guide -->
+      <div class="lg:col-span-6 atelier-card rounded-3xl p-8 sm:p-10 space-y-6 bg-white">
+        <div class="flex items-center justify-between border-b border-rosegold/25 pb-4">
+          <h3 class="font-display text-2xl sm:text-3xl text-aubergine font-semibold">Crystal Care &amp; Ritual</h3>
+          <span class="text-xs text-smokedlavender font-semibold bg-[#F1ECF7] border border-smokedlavender/35 px-3.5 py-1 rounded-full">
+            Atelier Guide
           </span>
         </div>
 
         <ul class="space-y-5 text-sm">
           <li class="flex items-start gap-4">
-            <span class="w-8 h-8 rounded-full bg-[#fdf2f8] border border-rosemajesty/45 text-rosemajesty flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">01</span>
+            <span class="w-8 h-8 rounded-full bg-[#F7EDF2] border border-rosegold/40 text-rosegold flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">01</span>
             <div>
-              <p class="text-aubergine font-bold">Moonlight &amp; Silk Cushion Bath</p>
-              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Rest your Rose Quartz, Lavender Amethyst, and Morganite on porcelain marble under moonlight to restore luminous sheen.</p>
+              <p class="text-aubergine font-bold">Gentle Moonlight &amp; Selenite Cleansing</p>
+              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Rest your opals, rose quartz, and cat’s eye beads beside a windowsill overnight to refresh their natural luminosity.</p>
             </div>
           </li>
           <li class="flex items-start gap-4">
-            <span class="w-8 h-8 rounded-full bg-[#f5f0ff] border border-holoamethyst/45 text-holoamethyst flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">02</span>
+            <span class="w-8 h-8 rounded-full bg-[#F1ECF7] border border-smokedlavender/40 text-smokedlavender flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">02</span>
             <div>
-              <p class="text-aubergine font-bold">Crystal Singing Bowl Resonance</p>
-              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Chime a crystal singing bowl beside your talisman to clear ambient static and harmonize its natural vibration.</p>
+              <p class="text-aubergine font-bold">Preserve 14K Gold Vermeil Detailing</p>
+              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Remove bracelets before bathing or applying perfume, and polish gold charms gently with the included micro-suede cloth.</p>
             </div>
           </li>
           <li class="flex items-start gap-4">
-            <span class="w-8 h-8 rounded-full bg-[#fef9ec] border border-boomgold/65 text-giltgold flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">03</span>
+            <span class="w-8 h-8 rounded-full bg-[#EDF4F0] border border-botanicalsage/40 text-botanicalsage flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">03</span>
             <div>
-              <p class="text-aubergine font-bold">Viviamoure Velvet Coffret Preservation</p>
-              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">House your gilded spires and beryl clusters inside their custom blush-velvet coffret when traveling between salons.</p>
+              <p class="text-aubergine font-bold">Botanical Candle &amp; Zodiac Dice Intention</p>
+              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Light a crystal-infused herb tea light for 20 minutes while rolling your 12-sided zodiac dice for reflective journaling.</p>
             </div>
           </li>
         </ul>
@@ -641,37 +524,37 @@
     </div>
   </section>
 
-  <!-- ==================== 7. PORCELAIN & GILDED FOOTER ==================== -->
-  <footer class="relative border-t border-boomgold/45 bg-white pt-16 pb-12 px-4 sm:px-8 z-10 mt-12">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-boomgold/25">
+  <!-- ==================== 7. PORCELAIN & ROSE-GOLD FOOTER ==================== -->
+  <footer class="relative border-t border-rosegold/30 bg-white pt-16 pb-12 px-4 sm:px-8 z-10 mt-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-rosegold/20">
       <div class="md:col-span-5 space-y-4">
         <div>
-          <span class="font-display text-2xl font-bold text-aubergine block">MAISON VIVIAMOURE</span>
-          <span class="text-[10px] tracking-[0.2em] text-giltgold font-bold uppercase">Haute Cristallerie · Paris &amp; London</span>
+          <span class="font-display text-2xl font-semibold tracking-wide text-aubergine block">MAISON VIVIAMOURE</span>
+          <span class="text-[10px] tracking-[0.2em] text-rosegold font-semibold uppercase">Demi-Fine Crystal Joaillerie · London, UK</span>
         </div>
         <p class="text-xs text-plumvelvet leading-relaxed max-w-sm">
-          Parisian Rococo elegance expressed in rose quartz, lavender amethyst, and 24K champagne gold leaf. Numbered mineral sculptures and velvet coffrets dispatched from London, UK.
+          Tactile crystal bracelets, 14K gold wire-wrapped pendants, astrological dice, and botanical ritual candles curated for modern serenity and thoughtful gifting.
         </p>
         <p class="text-xs text-aubergine font-medium">
-          Privilege Code: <span class="bg-[#fdf2f8] px-2.5 py-0.5 rounded-full border border-boomgold/60 text-rosemajesty font-bold">VIVIAMOURE15</span> (15% Off)
+          Welcome Privilege: <span class="bg-[#F7EDF2] px-2.5 py-0.5 rounded-full border border-rosegold/45 text-rosegold font-bold">VIVIAMOURE15</span> (15% Off)
         </p>
       </div>
 
       <div class="md:col-span-3 space-y-3 text-xs">
-        <p class="text-xs text-giltgold font-bold uppercase tracking-wider">Navigation</p>
+        <p class="text-xs text-smokedlavender font-bold uppercase tracking-wider">Navigation</p>
         <ul class="space-y-2.5 text-plumvelvet font-medium">
-          <li><a href="#collection" class="hover:text-rosemajesty transition-colors">La Collection Royale</a></li>
-          <li><a href="#oracle" class="hover:text-holoamethyst transition-colors">L’Oracle des Cristaux</a></li>
-          <li><a href="#provenance" class="hover:text-giltgold transition-colors">Savoir-Faire &amp; Care</a></li>
+          <li><a href="#collection" class="hover:text-rosegold transition-colors">La Collection Demi-Fine</a></li>
+          <li><a href="#oracle" class="hover:text-smokedlavender transition-colors">L’Oracle des Cristaux</a></li>
+          <li><a href="#provenance" class="hover:text-botanicalsage transition-colors">Savoir-Faire &amp; Care</a></li>
         </ul>
       </div>
 
       <div class="md:col-span-4 space-y-3">
-        <p class="text-xs text-rosemajesty font-bold uppercase tracking-wider">Join Le Cercle Viviamoure</p>
-        <p class="text-xs text-plumvelvet">Receive private invitations to numbered London Vault Drops and 15% off your first acquisition.</p>
+        <p class="text-xs text-rosegold font-bold uppercase tracking-wider">Join Le Cercle Viviamoure</p>
+        <p class="text-xs text-plumvelvet">Receive early access to small-batch London restocks and 15% off your first order.</p>
         <form onsubmit="handleSubscribe(event)" class="flex gap-2 pt-1">
-          <input type="email" id="subscribe-email" required placeholder="Enter your email address..." class="flex-1 px-4 py-2.5 rounded-full bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-rosemajesty" />
-          <button type="submit" class="btn-liquid-gold px-5 py-2.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
+          <input type="email" id="subscribe-email" required placeholder="Enter your email address..." class="flex-1 px-4 py-2.5 rounded-full bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-rosegold" />
+          <button type="submit" class="btn-atelier-primary px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer shrink-0">
             Join
           </button>
         </form>
@@ -679,15 +562,15 @@
     </div>
 
     <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-plumvelvet/80 gap-4">
-      <p>© 2026 MAISON VIVIAMOURE · PARIS &amp; LONDON. ALL RIGHTS RESERVED.</p>
-      <p>GIA-Verified Gem Minerals · 24K Gold Leaf · Dispatched from London, UK</p>
+      <p>© 2026 MAISON VIVIAMOURE · LONDON, UK. ALL RIGHTS RESERVED.</p>
+      <p>Natural Gemstones · 14K Gold Vermeil · Royal Mail Tracked UK Dispatch</p>
     </div>
   </footer>
 
-  <!-- ==================== MODAL 1: SPECIMEN DOSSIER MODAL ("INSPECT DOSSIER") ==================== -->
+  <!-- ==================== MODAL 1: SPECIMEN DOSSIER MODAL ("DETAILS") ==================== -->
   <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-aubergine/35 backdrop-blur-md">
-    <div class="rococo-gilt-card max-w-2xl w-full rounded-[2rem] overflow-hidden relative bg-white shadow-2xl">
-      <button onclick="closeProductModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-boomgold/60 flex items-center justify-center text-aubergine hover:text-rosemajesty font-bold z-20 cursor-pointer" aria-label="Close Dossier Modal">
+    <div class="atelier-card max-w-2xl w-full rounded-[2rem] overflow-hidden relative bg-white shadow-2xl">
+      <button onclick="closeProductModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-rosegold/50 flex items-center justify-center text-aubergine hover:text-rosegold font-bold z-20 cursor-pointer" aria-label="Close Details Modal">
         ✕
       </button>
       <div id="modal-body" class="grid grid-cols-1 md:grid-cols-2">
@@ -698,48 +581,48 @@
 
   <!-- ==================== DRAWER 2: 3-STEP GUIDED BAG & CHECKOUT DRAWER ("LE PANIER PRÉCIEUX") ==================== -->
   <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 z-50 hidden bg-aubergine/30 backdrop-blur-xs transition-opacity"></div>
-  <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white border-l-2 border-boomgold/55 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
+  <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white border-l border-rosegold/40 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
     
     <!-- Drawer Header -->
-    <div class="px-6 py-4 border-b border-boomgold/35 flex items-center justify-between bg-gradient-to-r from-white via-[#fdf2f8]/60 to-[#fef9ec]/60">
+    <div class="px-6 py-4 border-b border-rosegold/25 flex items-center justify-between bg-gradient-to-r from-white via-[#F7EDF2]/55 to-[#F1ECF7]/55">
       <div>
         <div class="flex items-center gap-2">
-          <h3 class="font-display text-2xl text-aubergine font-bold leading-tight">Le Panier Précieux</h3>
-          <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-[#fef9ec] border border-boomgold/60 text-giltgold font-bold">London UK</span>
+          <h3 class="font-display text-2xl text-aubergine font-semibold leading-tight">Le Panier Précieux</h3>
+          <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-[#EDF4F0] border border-botanicalsage/40 text-botanicalsage font-bold">London UK</span>
         </div>
-        <p class="text-xs text-plumvelvet font-medium">Free UK Tracked Delivery &amp; Velvet Coffret over £120</p>
+        <p class="text-xs text-plumvelvet font-medium">Free UK Tracked Delivery &amp; Velvet Coffret over £65</p>
       </div>
-      <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white border border-boomgold/60 flex items-center justify-center text-aubergine hover:text-rosemajesty font-bold cursor-pointer">
+      <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white border border-rosegold/45 flex items-center justify-center text-aubergine hover:text-rosegold font-bold cursor-pointer">
         ✕
       </button>
     </div>
 
     <!-- Clear 3-Step Visual Stepper: 1. Bag -> 2. Delivery -> 3. Payment -->
-    <div id="checkout-stepper" class="px-6 py-3 bg-white border-b border-boomgold/25">
+    <div id="checkout-stepper" class="px-6 py-3 bg-white border-b border-rosegold/20">
       <div class="flex items-center justify-between text-xs font-semibold">
         <!-- Step 1 -->
         <button type="button" onclick="goToCheckoutStep(1)" id="step-tab-1" class="flex items-center gap-1.5 text-aubergine cursor-pointer">
-          <span id="step-circle-1" class="w-5 h-5 rounded-full bg-rosemajesty text-white text-[11px] font-bold flex items-center justify-center">1</span>
+          <span id="step-circle-1" class="w-5 h-5 rounded-full bg-rosegold text-white text-[11px] font-bold flex items-center justify-center">1</span>
           <span>1. Bag</span>
         </button>
 
-        <div id="step-line-1" class="flex-1 h-[2px] mx-2 bg-pink-100 rounded-full overflow-hidden">
-          <div id="step-fill-1" class="h-full w-0 bg-gradient-to-r from-rosemajesty via-holoamethyst to-boomgold transition-all duration-300"></div>
+        <div id="step-line-1" class="flex-1 h-[2px] mx-2 bg-[#F7EDF2] rounded-full overflow-hidden">
+          <div id="step-fill-1" class="h-full w-0 bg-gradient-to-r from-rosegold via-smokedlavender to-champagnegold transition-all duration-300"></div>
         </div>
 
         <!-- Step 2 -->
         <button type="button" onclick="goToCheckoutStep(2)" id="step-tab-2" class="flex items-center gap-1.5 text-plumvelvet/60 cursor-pointer">
-          <span id="step-circle-2" class="w-5 h-5 rounded-full bg-pink-100 text-plumvelvet text-[11px] font-bold flex items-center justify-center">2</span>
+          <span id="step-circle-2" class="w-5 h-5 rounded-full bg-[#F7EDF2] text-plumvelvet text-[11px] font-bold flex items-center justify-center">2</span>
           <span>2. Delivery</span>
         </button>
 
-        <div id="step-line-2" class="flex-1 h-[2px] mx-2 bg-pink-100 rounded-full overflow-hidden">
-          <div id="step-fill-2" class="h-full w-0 bg-gradient-to-r from-rosemajesty via-holoamethyst to-boomgold transition-all duration-300"></div>
+        <div id="step-line-2" class="flex-1 h-[2px] mx-2 bg-[#F7EDF2] rounded-full overflow-hidden">
+          <div id="step-fill-2" class="h-full w-0 bg-gradient-to-r from-rosegold via-smokedlavender to-champagnegold transition-all duration-300"></div>
         </div>
 
         <!-- Step 3 -->
         <button type="button" onclick="goToCheckoutStep(3)" id="step-tab-3" class="flex items-center gap-1.5 text-plumvelvet/60 cursor-pointer">
-          <span id="step-circle-3" class="w-5 h-5 rounded-full bg-pink-100 text-plumvelvet text-[11px] font-bold flex items-center justify-center">3</span>
+          <span id="step-circle-3" class="w-5 h-5 rounded-full bg-[#F7EDF2] text-plumvelvet text-[11px] font-bold flex items-center justify-center">3</span>
           <span>3. Payment</span>
         </button>
       </div>
@@ -747,13 +630,13 @@
 
     <!-- ==================== STEP 1: BAG, FREE COFFRET + UK DELIVERY BAR & PROMO ==================== -->
     <div id="checkout-view-1" class="flex-1 flex flex-col overflow-hidden bg-white">
-      <!-- Live Free-Gift + Free UK Delivery Progress Bar (£120 Threshold) -->
-      <div class="px-6 py-3 bg-[#fff9fc] border-b border-boomgold/25 shrink-0">
+      <!-- Live Free-Gift + Free UK Delivery Progress Bar (£65 Threshold) -->
+      <div class="px-6 py-3 bg-[#FCF9FB] border-b border-rosegold/20 shrink-0">
         <p id="gift-progress-text" class="text-xs text-aubergine font-medium mb-1.5 text-center">
-          Add £120 more to unlock <span class="text-giltgold font-bold">Complimentary Velvet Coffret + Free UK Tracked Delivery</span>
+          Add £65 more to unlock <span class="text-botanicalsage font-bold">Complimentary Velvet Coffret + Free UK Delivery</span>
         </p>
-        <div class="w-full h-2 rounded-full bg-pink-100/70 overflow-hidden border border-boomgold/40">
-          <div id="gift-progress-bar" class="h-full bg-gradient-to-r from-rosemajesty via-holoamethyst to-boomgold transition-all duration-500 rounded-full" style="width: 0%"></div>
+        <div class="w-full h-2 rounded-full bg-[#F7EDF2] overflow-hidden border border-rosegold/30">
+          <div id="gift-progress-bar" class="h-full bg-gradient-to-r from-rosegold via-smokedlavender to-botanicalsage transition-all duration-500 rounded-full" style="width: 0%"></div>
         </div>
       </div>
 
@@ -763,17 +646,17 @@
       </div>
 
       <!-- Promo Code & Step 1 Summary Footer -->
-      <div id="step-1-footer" class="p-6 border-t border-boomgold/30 bg-[#fff9fc] space-y-4 shrink-0">
+      <div id="step-1-footer" class="p-6 border-t border-rosegold/25 bg-[#FCF9FB] space-y-4 shrink-0">
         <div class="space-y-2">
           <div class="flex items-center justify-between">
             <label for="promo-input" class="text-xs font-semibold text-aubergine">Privilege Code</label>
-            <button type="button" onclick="quickApplyViviamoure()" class="text-[11px] font-bold text-rosemajesty bg-[#fdf2f8] hover:bg-pink-100 px-2.5 py-0.5 rounded-full border border-boomgold/55 cursor-pointer transition-colors">
+            <button type="button" onclick="quickApplyViviamoure()" class="text-[11px] font-bold text-rosegold bg-[#F7EDF2] hover:bg-pink-100/70 px-2.5 py-0.5 rounded-full border border-rosegold/40 cursor-pointer transition-colors">
               Apply VIVIAMOURE15 (15% Off)
             </button>
           </div>
           <div class="flex gap-2">
-            <input type="text" id="promo-input" placeholder="Enter VIVIAMOURE15" class="flex-1 px-3.5 py-2 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-rosemajesty uppercase font-semibold" />
-            <button type="button" onclick="applyPromoCode()" class="btn-porcelain-gold px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">
+            <input type="text" id="promo-input" placeholder="Enter VIVIAMOURE15" class="flex-1 px-3.5 py-2 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-rosegold uppercase font-semibold" />
+            <button type="button" onclick="applyPromoCode()" class="btn-atelier-secondary px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">
               Apply
             </button>
           </div>
@@ -785,69 +668,69 @@
             <span>Subtotal</span>
             <span id="cart-subtotal" class="text-aubergine font-bold">£0.00</span>
           </div>
-          <div id="discount-row" class="hidden justify-between text-rosemajesty font-bold">
+          <div id="discount-row" class="hidden justify-between text-rosegold font-bold">
             <span id="discount-label">Privilege Discount</span>
             <span id="cart-discount">-£0.00</span>
           </div>
           <div class="flex justify-between">
             <span>UK Tracked Courier (London Dispatch)</span>
-            <span id="cart-shipping" class="text-giltgold font-bold">Complimentary</span>
+            <span id="cart-shipping" class="text-botanicalsage font-bold">Complimentary</span>
           </div>
-          <div class="flex justify-between text-base text-aubergine font-bold pt-2 border-t border-boomgold/25">
+          <div class="flex justify-between text-base text-aubergine font-bold pt-2 border-t border-rosegold/20">
             <span>Total (GBP)</span>
-            <span id="cart-total" class="text-rosemajesty font-bold text-xl">£0.00</span>
+            <span id="cart-total" class="text-rosegold font-bold text-xl">£0.00</span>
           </div>
         </div>
 
-        <button type="button" onclick="goToCheckoutStep(2)" id="to-step-2-btn" class="btn-liquid-gold w-full py-3.5 rounded-full font-bold text-sm tracking-wide cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">
+        <button type="button" onclick="goToCheckoutStep(2)" id="to-step-2-btn" class="btn-atelier-primary w-full py-3.5 rounded-full font-semibold text-xs uppercase tracking-[0.14em] cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">
           Proceed to Delivery →
         </button>
       </div>
     </div>
 
-    <!-- ==================== STEP 2: UK & GLOBAL DELIVERY & GOLD-EMBOSSED GIFT NOTE ==================== -->
+    <!-- ==================== STEP 2: UK DELIVERY & ROSE-GOLD GIFT NOTE ==================== -->
     <div id="checkout-view-2" class="hidden flex-1 flex flex-col overflow-hidden bg-white">
       <div class="flex-1 overflow-y-auto p-6 space-y-5">
         <div>
-          <h4 class="text-base font-bold text-aubergine">Delivery Destination &amp; Royal Gift Note</h4>
-          <p class="text-xs text-plumvelvet mt-0.5">Dispatched from Mayfair, London in an insured blush-velvet &amp; gold coffret.</p>
+          <h4 class="text-base font-bold text-aubergine">Delivery Destination &amp; Gift Note</h4>
+          <p class="text-xs text-plumvelvet mt-0.5">Dispatched from London, UK in our signature blush-velvet &amp; lavender gift pouch.</p>
         </div>
 
         <form id="shipping-form" onsubmit="event.preventDefault(); goToCheckoutStep(3);" class="space-y-4">
           <div class="space-y-1.5">
             <label for="ship-name" class="block text-xs font-semibold text-aubergine">Full Name *</label>
-            <input type="text" id="ship-name" required placeholder="e.g., Lady Eleanor Kensington" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty" />
+            <input type="text" id="ship-name" required placeholder="e.g., Clara Kensington" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold" />
           </div>
 
           <div class="space-y-1.5">
             <label for="ship-email" class="block text-xs font-semibold text-aubergine">Email Address *</label>
-            <input type="email" id="ship-email" required placeholder="e.g., eleanor@viviamour.co.uk" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty" />
+            <input type="email" id="ship-email" required placeholder="e.g., clara@viviamour.co.uk" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold" />
           </div>
 
           <div class="space-y-1.5">
             <label for="ship-address" class="block text-xs font-semibold text-aubergine">Delivery Address &amp; Postcode *</label>
-            <input type="text" id="ship-address" required placeholder="e.g., 24 Mount Street, Mayfair, London W1K 2TH" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty" />
+            <input type="text" id="ship-address" required placeholder="e.g., 18 Chiltern Street, Marylebone, London W1U 7QA" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold" />
           </div>
 
-          <!-- Optional Complimentary Gold-Foil Gift Note -->
-          <div class="p-4 rounded-2xl bg-gradient-to-br from-[#fdf2f8]/70 via-[#fef9ec]/75 to-[#f5f0ff]/70 border border-boomgold/55 space-y-2">
+          <!-- Optional Complimentary Rose-Gold Gift Note -->
+          <div class="p-4 rounded-2xl bg-gradient-to-br from-[#F7EDF2]/70 via-white to-[#F1ECF7]/70 border border-rosegold/40 space-y-2">
             <div class="flex items-center justify-between">
               <label for="gift-note" class="text-xs font-bold text-aubergine flex items-center gap-1.5">
-                <span class="text-boomgold">✦</span> <span>24K Gold-Foil Wax-Seal Gift Note</span>
+                <span class="text-rosegold">✦</span> <span>Rose-Gold Foil Cotton Vellum Note</span>
               </label>
-              <span class="text-[10px] font-bold text-giltgold uppercase">Complimentary</span>
+              <span class="text-[10px] font-bold text-botanicalsage uppercase">Complimentary</span>
             </div>
-            <textarea id="gift-note" rows="2" placeholder="Optional: Enter a personal blessing to be embossed in gold foil on cotton vellum..." class="w-full px-3 py-2 rounded-xl bg-white border border-boomgold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty resize-none"></textarea>
+            <textarea id="gift-note" rows="2" placeholder="Optional: Enter a personal message to include inside your parcel..." class="w-full px-3 py-2 rounded-xl bg-white border border-rosegold/35 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold resize-none"></textarea>
           </div>
         </form>
       </div>
 
       <!-- Step 2 Footer -->
-      <div class="p-6 border-t border-boomgold/30 bg-[#fff9fc] flex items-center gap-3 shrink-0">
-        <button type="button" onclick="goToCheckoutStep(1)" class="btn-porcelain-gold px-4 py-3.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
+      <div class="p-6 border-t border-rosegold/25 bg-[#FCF9FB] flex items-center gap-3 shrink-0">
+        <button type="button" onclick="goToCheckoutStep(1)" class="btn-atelier-secondary px-4 py-3.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
           ← Back
         </button>
-        <button type="button" onclick="submitShippingStep()" class="btn-liquid-gold flex-1 py-3.5 rounded-full font-bold text-sm tracking-wide cursor-pointer">
+        <button type="button" onclick="submitShippingStep()" class="btn-atelier-primary flex-1 py-3.5 rounded-full font-semibold text-xs uppercase tracking-[0.14em] cursor-pointer">
           Continue to Payment →
         </button>
       </div>
@@ -858,138 +741,138 @@
       <div class="flex-1 overflow-y-auto p-6 space-y-5">
         <div>
           <h4 class="text-base font-bold text-aubergine">Select Payment Method</h4>
-          <p class="text-xs text-plumvelvet mt-0.5">256-bit SSL encrypted GBP settlement with instant London Salon reservation.</p>
+          <p class="text-xs text-plumvelvet mt-0.5">256-bit SSL encrypted GBP checkout with instant London dispatch reservation.</p>
         </div>
 
         <!-- Payment Method Selector Cards -->
         <div class="space-y-2.5" id="payment-methods-list">
-          <!-- Option 1: Apple Pay / Express Salon -->
-          <label onclick="selectPaymentMethod('apple')" id="pay-card-apple" class="flex items-center justify-between p-3.5 rounded-2xl border-2 border-rosemajesty bg-white cursor-pointer transition-all shadow-2xs">
+          <!-- Option 1: Apple Pay -->
+          <label onclick="selectPaymentMethod('apple')" id="pay-card-apple" class="flex items-center justify-between p-3.5 rounded-2xl border-2 border-rosegold bg-white cursor-pointer transition-all shadow-2xs">
             <div class="flex items-center gap-3">
-              <input type="radio" name="payMethod" value="apple" checked class="accent-[#db2777] w-4 h-4" />
+              <input type="radio" name="payMethod" value="apple" checked class="accent-[#B57284] w-4 h-4" />
               <div>
                 <p class="text-xs font-bold text-aubergine">Apple Pay / Express Checkout</p>
                 <p class="text-[11px] text-plumvelvet">Instant biometric settlement</p>
               </div>
             </div>
-            <span class="px-2.5 py-1 rounded-lg bg-aubergine text-amber-200 text-[11px] font-bold"> Pay</span>
+            <span class="px-2.5 py-1 rounded-lg bg-aubergine text-rosepetal text-[11px] font-bold"> Pay</span>
           </label>
 
           <!-- Option 2: Credit / Debit Card -->
-          <div onclick="selectPaymentMethod('card')" id="pay-card-card" class="p-3.5 rounded-2xl border border-boomgold/55 bg-white cursor-pointer transition-all space-y-3">
+          <div onclick="selectPaymentMethod('card')" id="pay-card-card" class="p-3.5 rounded-2xl border border-rosegold/45 bg-white cursor-pointer transition-all space-y-3">
             <label class="flex items-center justify-between cursor-pointer">
               <div class="flex items-center gap-3">
-                <input type="radio" name="payMethod" value="card" class="accent-[#db2777] w-4 h-4" />
+                <input type="radio" name="payMethod" value="card" class="accent-[#B57284] w-4 h-4" />
                 <div>
                   <p class="text-xs font-bold text-aubergine">Credit / Debit Card</p>
                   <p class="text-[11px] text-plumvelvet">Visa, Mastercard, American Express</p>
                 </div>
               </div>
               <div class="flex items-center gap-1 text-[10px] font-bold text-plumvelvet">
-                <span class="px-1.5 py-0.5 rounded bg-white border border-boomgold/50">VISA</span>
-                <span class="px-1.5 py-0.5 rounded bg-white border border-boomgold/50">AMEX</span>
+                <span class="px-1.5 py-0.5 rounded bg-white border border-rosegold/40">VISA</span>
+                <span class="px-1.5 py-0.5 rounded bg-white border border-rosegold/40">AMEX</span>
               </div>
             </label>
 
             <!-- Clean Card Inputs -->
-            <div id="credit-card-fields" class="hidden pt-2 border-t border-boomgold/25 space-y-2.5" onclick="event.stopPropagation()">
-              <input type="text" id="cc-number" placeholder="Card Number · 4532 •••• •••• 2026" maxlength="19" class="w-full px-3 py-2 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty" />
+            <div id="credit-card-fields" class="hidden pt-2 border-t border-rosegold/20 space-y-2.5" onclick="event.stopPropagation()">
+              <input type="text" id="cc-number" placeholder="Card Number · 4532 •••• •••• 2026" maxlength="19" class="w-full px-3 py-2 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold" />
               <div class="grid grid-cols-2 gap-2.5">
-                <input type="text" id="cc-expiry" placeholder="MM / YY" maxlength="7" class="w-full px-3 py-2 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty" />
-                <input type="text" id="cc-cvc" placeholder="CVC" maxlength="4" class="w-full px-3 py-2 rounded-xl bg-white border border-boomgold/55 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosemajesty" />
+                <input type="text" id="cc-expiry" placeholder="MM / YY" maxlength="7" class="w-full px-3 py-2 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold" />
+                <input type="text" id="cc-cvc" placeholder="CVC" maxlength="4" class="w-full px-3 py-2 rounded-xl bg-white border border-rosegold/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-rosegold" />
               </div>
             </div>
           </div>
 
           <!-- Option 3: Clearpay / Klarna 3 Interest-Free Payments -->
-          <label onclick="selectPaymentMethod('klarna')" id="pay-card-klarna" class="flex items-center justify-between p-3.5 rounded-2xl border border-boomgold/55 bg-white cursor-pointer transition-all">
+          <label onclick="selectPaymentMethod('klarna')" id="pay-card-klarna" class="flex items-center justify-between p-3.5 rounded-2xl border border-rosegold/45 bg-white cursor-pointer transition-all">
             <div class="flex items-center gap-3">
-              <input type="radio" name="payMethod" value="klarna" class="accent-[#db2777] w-4 h-4" />
+              <input type="radio" name="payMethod" value="klarna" class="accent-[#B57284] w-4 h-4" />
               <div>
                 <p class="text-xs font-bold text-aubergine">Clearpay / Klarna 3 Interest-Free Payments</p>
-                <p id="klarna-installment-text" class="text-[11px] text-holoamethyst font-semibold">3 payments of £0.00 · 0% APR</p>
+                <p id="klarna-installment-text" class="text-[11px] text-smokedlavender font-semibold">3 payments of £0.00 · 0% APR</p>
               </div>
             </div>
-            <span class="px-2.5 py-1 rounded-lg bg-[#fce7f3] text-rosemajesty text-[11px] font-bold">Klarna</span>
+            <span class="px-2.5 py-1 rounded-lg bg-[#F7EDF2] text-rosegold text-[11px] font-bold">Klarna</span>
           </label>
         </div>
 
         <!-- Order Summary Box -->
-        <div class="p-4 rounded-2xl bg-[#fff9fc] border border-boomgold/50 space-y-2 text-xs">
+        <div class="p-4 rounded-2xl bg-[#FCF9FB] border border-rosegold/40 space-y-2 text-xs">
           <div class="flex justify-between text-plumvelvet">
             <span>Recipient:</span>
-            <span id="review-recipient" class="text-aubergine font-bold truncate max-w-[200px]">Lady Eleanor Kensington</span>
+            <span id="review-recipient" class="text-aubergine font-bold truncate max-w-[200px]">Clara Kensington</span>
           </div>
           <div class="flex justify-between text-plumvelvet">
-            <span>Salon Coffret:</span>
-            <span id="review-item-count" class="text-aubergine font-semibold">1 Specimen + Velvet Coffret</span>
+            <span>Atelier Coffret:</span>
+            <span id="review-item-count" class="text-aubergine font-semibold">1 Piece + Velvet Pouch</span>
           </div>
-          <div class="flex justify-between text-sm font-bold text-aubergine pt-2 border-t border-boomgold/25">
+          <div class="flex justify-between text-sm font-bold text-aubergine pt-2 border-t border-rosegold/20">
             <span>Total Due Today</span>
-            <span id="review-total-due" class="text-rosemajesty text-lg">£0.00</span>
+            <span id="review-total-due" class="text-rosegold text-lg">£0.00</span>
           </div>
         </div>
 
         <!-- Security Assurance Badge -->
-        <div class="p-3 rounded-2xl bg-[#fef9ec] border border-boomgold/50 flex items-center justify-between text-[11px] text-aubergine font-semibold">
-          <span class="flex items-center gap-1.5"><span class="text-giltgold text-xs">🔒</span> 256-Bit Encrypted Checkout</span>
-          <span class="text-rosemajesty">London Dispatch</span>
+        <div class="p-3 rounded-2xl bg-[#EDF4F0] border border-botanicalsage/35 flex items-center justify-between text-[11px] text-aubergine font-semibold">
+          <span class="flex items-center gap-1.5"><span class="text-botanicalsage text-xs">🔒</span> 256-Bit Encrypted Checkout</span>
+          <span class="text-rosegold">London Dispatch</span>
         </div>
       </div>
 
       <!-- Step 3 Payment CTA Footer -->
-      <div class="p-6 border-t border-boomgold/30 bg-[#fff9fc] flex items-center gap-3 shrink-0">
-        <button type="button" onclick="goToCheckoutStep(2)" class="btn-porcelain-gold px-4 py-3.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
+      <div class="p-6 border-t border-rosegold/25 bg-[#FCF9FB] flex items-center gap-3 shrink-0">
+        <button type="button" onclick="goToCheckoutStep(2)" class="btn-atelier-secondary px-4 py-3.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
           ← Delivery
         </button>
-        <button type="button" onclick="completeGuidedOrder()" id="final-pay-btn" class="btn-liquid-gold flex-1 py-3.5 rounded-full font-bold text-sm tracking-wide cursor-pointer">
+        <button type="button" onclick="completeGuidedOrder()" id="final-pay-btn" class="btn-atelier-primary flex-1 py-3.5 rounded-full font-semibold text-xs uppercase tracking-[0.14em] cursor-pointer">
           Complete Order (£0.00)
         </button>
       </div>
     </div>
 
-    <!-- ==================== STEP 4: ROYAL ORDER CONFIRMATION RECEIPT ==================== -->
+    <!-- ==================== STEP 4: ATELIER ORDER CONFIRMATION RECEIPT ==================== -->
     <div id="checkout-view-4" class="hidden flex-1 flex flex-col justify-between p-6 overflow-y-auto text-center bg-white">
       <div class="my-auto space-y-5">
-        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-[#fdf2f8] to-[#fef9ec] border-2 border-boomgold mx-auto flex items-center justify-center text-2xl text-rosemajesty shadow-[0_10px_28px_rgba(219,39,119,0.25)]">
+        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-[#F7EDF2] to-[#F1ECF7] border border-rosegold mx-auto flex items-center justify-center text-2xl text-rosegold shadow-sm">
           ✦
         </div>
 
         <div class="space-y-1.5">
-          <span class="inline-block px-3 py-1 rounded-full bg-[#fef9ec] border border-boomgold/55 text-[10px] font-bold text-giltgold tracking-wider uppercase">
-            Order Confirmed · Mayfair London Salon
+          <span class="inline-block px-3 py-1 rounded-full bg-[#EDF4F0] border border-botanicalsage/40 text-[10px] font-bold text-botanicalsage tracking-wider uppercase">
+            Order Confirmed · London Atelier
           </span>
-          <h4 class="font-display text-3xl text-aubergine font-bold">Merci, Your Royal Coffret is Reserved</h4>
+          <h4 class="font-display text-3xl text-aubergine font-semibold">Merci, Your Coffret is Reserved</h4>
           <p class="text-xs text-plumvelvet leading-relaxed max-w-xs mx-auto">
-            Our London artisans are sealing your specimens inside your Viviamoure Blush-Velvet &amp; Gold Coffret for Royal Mail Special Delivery dispatch.
+            Our London team is preparing your gemstones inside your blush-velvet &amp; lavender Viviamoure pouch for Royal Mail Tracked dispatch.
           </p>
         </div>
 
-        <div class="p-4 rounded-2xl bg-[#fff9fc] border border-boomgold/55 text-left space-y-2 text-xs">
+        <div class="p-4 rounded-2xl bg-[#FCF9FB] border border-rosegold/40 text-left space-y-2 text-xs">
           <div class="flex justify-between">
             <span class="text-plumvelvet">Order Reference:</span>
-            <span id="receipt-order-id" class="font-bold text-rosemajesty">VIV-UK-2026-8892</span>
+            <span id="receipt-order-id" class="font-bold text-rosegold">VIV-UK-2026-8892</span>
           </div>
           <div class="flex justify-between">
             <span class="text-plumvelvet">Collector:</span>
-            <span id="receipt-recipient" class="font-bold text-aubergine">Lady Eleanor Kensington</span>
+            <span id="receipt-recipient" class="font-bold text-aubergine">Clara Kensington</span>
           </div>
           <div class="flex justify-between">
             <span class="text-plumvelvet">Destination:</span>
-            <span id="receipt-address" class="font-semibold text-aubergine truncate max-w-[190px]">24 Mount Street, London</span>
+            <span id="receipt-address" class="font-semibold text-aubergine truncate max-w-[190px]">18 Chiltern Street, London</span>
           </div>
           <div class="flex justify-between">
             <span class="text-plumvelvet">Settlement:</span>
             <span id="receipt-method" class="font-semibold text-aubergine">Apple Pay Express</span>
           </div>
-          <div class="flex justify-between pt-2 border-t border-boomgold/25">
+          <div class="flex justify-between pt-2 border-t border-rosegold/20">
             <span class="font-bold text-aubergine">Total Settled:</span>
-            <span id="receipt-total" class="font-bold text-rosemajesty text-sm">£0.00</span>
+            <span id="receipt-total" class="font-bold text-rosegold text-sm">£0.00</span>
           </div>
         </div>
       </div>
 
-      <button type="button" onclick="finishAndResetCheckout()" class="btn-liquid-gold w-full py-3.5 rounded-full font-bold text-sm tracking-wide cursor-pointer mt-6">
+      <button type="button" onclick="finishAndResetCheckout()" class="btn-atelier-primary w-full py-3.5 rounded-full font-semibold text-xs uppercase tracking-[0.14em] cursor-pointer mt-6">
         Continue Exploring Maison Viviamoure
       </button>
     </div>
@@ -997,157 +880,151 @@
 
   <!-- ==================== STOREFRONT INTERACTION SCRIPT ==================== -->
   <script>
-    // 1. 6 Investment-Grade Luxury Crystal Specimens (£ GBP Pricing, Rose-Pink, Lavender-Violet & 24K Gold Palette)
+    // 1. 6 Curated Pieces Matched to Your Sourced Lineup (Swap "image" with "images/your-photo.jpg" anytime)
     const crystalsData = [
       {
-        id: "marie-antoinette-rose-goblet-sphere",
-        name: "Marie Antoinette Rose Quartz & 24K Gold Sphere",
-        tagline: "La Reine des Roses",
-        badge: "Only 4 Left",
+        id: "aurore-ethiopian-opal-bracelet",
+        name: "Aurore Ethiopian Opal & 14K Gold Charm Bracelet",
+        tagline: "Lumière d’Opale",
+        badge: "Signature Piece",
         rating: "5.0",
-        reviews: 218,
-        category: "love",
-        categoryLabel: "Love & Magnetism",
-        origin: "Antsirabe, Madagascar",
-        freqSpec: "Heart Chakra · Rose & Gold",
-        price: 148,
-        specs: "72mm Madagascar Rose Sphere · 24K Gold Cradle",
-        palette: ["#f472b6", "#fbcfe8", "#d4af37"],
-        shape: "sphere",
+        reviews: 184,
+        category: "bracelets",
+        categoryLabel: "Crystal Bracelets",
+        origin: "Welo, Ethiopia · Hand-Strung",
+        freqSpec: "8mm Luminous Beads · 14K Gold Medallion",
+        price: 42,
+        specs: "8mm Ethiopian Opal Beads · 14K Gold-Plated Sun Charm",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
         energySpectrum: {
-          "Luminosity": 96,
-          "Prosperity Field": 88,
-          "Heart Coherence": 99,
-          "Aura Shielding": 84
+          "Luminous Calm": 96,
+          "Emotional Harmony": 94,
+          "Heart Openness": 92,
+          "Daily Wearability": 99
         },
-        shortDesc: "Translucent macaron-rose quartz orb suspended in a brushed 24K gold-leaf Rococo pedestal with pastel lavender sheen.",
-        detailDesc: "Hand-turned from high-clarity Madagascar Rose Quartz and elevated on a custom 24K champagne-gold Rococo pedestal accented with soft lavender-pink optical luster. Amplifies unconditional love and romantic magnetism.",
-        oracleMessage: "“Your heart is bathed in golden-rose radiance—step into the spotlight of devotion, beauty, and effortless attraction.”"
+        shortDesc: "Milky-opalescent gemstone beads paired with a delicate 14K gold-plated solar medallion charm on durable stretch silk.",
+        detailDesc: "Hand-selected translucent white-opalescent gemstone beads finished with an engraved 14K gold-vermeil medallion charm. Designed to catch soft daylight with a pearlescent glow.",
+        oracleMessage: "“Soft pearlescent clarity surrounds your path—trust your quiet intuition and welcome gentle new beginnings.”"
       },
       {
-        id: "versailles-lavender-amethyst-crown",
-        name: "Versailles Sovereign Lavender Amethyst Crown",
-        tagline: "Couronne de Lavande",
+        id: "etoile-crackle-rose-quartz-bracelet",
+        name: "Étoile Crackle Rose Quartz & Faceted Quartz Bracelet",
+        tagline: "Douceur & Chance",
         badge: "Bestseller",
-        rating: "5.0",
-        reviews: 264,
-        category: "shield",
-        categoryLabel: "Aura Shield",
-        origin: "Artigas, Uruguay",
-        freqSpec: "Crown Chakra · Royal Violet",
-        price: 225,
-        specs: "640g Royal Lavender Cathedral · 24K Gold Rim",
-        palette: ["#a855f7", "#f3e8ff", "#d4af37"],
-        shape: "geode",
-        energySpectrum: {
-          "Luminosity": 95,
-          "Prosperity Field": 90,
-          "Heart Coherence": 91,
-          "Aura Shielding": 99
-        },
-        shortDesc: "Deep pastel-violet and royal amethyst Uruguayan drusy geode rimmed in hand-burnished 24K champagne gold leaf.",
-        detailDesc: "Excavated from volcanic cavities in Artigas and crowned with hand-burnished 24K champagne gold leaf trim. Creates an impenetrable sanctuary of calm against stress and ambient noise.",
-        oracleMessage: "“Your personal sanctuary is sealed in royal violet and golden light—move untouched through any storm.”"
-      },
-      {
-        id: "empress-morganite-macaron-cluster",
-        name: "Empress Morganite & Rose-Gold Macaron Cluster",
-        tagline: "Douceur de Versailles",
-        badge: "Mayfair Salon",
         rating: "4.99",
-        reviews: 195,
-        category: "love",
-        categoryLabel: "Love & Magnetism",
-        origin: "Governador Valadares, Brazil",
-        freqSpec: "Higher Heart · Pastel Beryl",
-        price: 175,
-        specs: "420g Pastel-Pink Beryl Cluster · Gold Plinth",
-        palette: ["#f9a8d4", "#fce7f3", "#fde68a"],
-        shape: "cluster",
+        reviews: 236,
+        category: "bracelets",
+        categoryLabel: "Crystal Bracelets",
+        origin: "Madagascar · Hand-Strung",
+        freqSpec: "8mm Blush & Crackle Beads · Blossom Charm",
+        price: 36,
+        specs: "Madagascar Rose Quartz & Faceted Clear Quartz",
+        image: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
         energySpectrum: {
-          "Luminosity": 98,
-          "Prosperity Field": 92,
-          "Heart Coherence": 99,
-          "Aura Shielding": 86
+          "Heart Magnetism": 98,
+          "Self-Compassion": 97,
+          "Joy & Lightness": 95,
+          "Daily Wearability": 98
         },
-        shortDesc: "Luminous pastel-pink Morganite beryl crystals intertwined with 24K gold filigree on porcelain alabaster.",
-        detailDesc: "Gem-grade Brazilian pink beryl crystals arranged in a sculptural cluster with champagne gold and lilac accents. Radiates aristocratic grace, magnetic charm, and abundant emotional fulfillment.",
-        oracleMessage: "“Refined elegance is your highest currency—watch doors open effortlessly in your presence.”"
+        shortDesc: "Alternating pastel blush rose quartz, sparkling crackle pink beads, and diamond-cut clear quartz with floral accents.",
+        detailDesc: "Crafted with velvety pastel rose quartz rounds, light-catching crackle rose beads, and faceted crystal spacers to amplify warmth, romance, and everyday good fortune.",
+        oracleMessage: "“Your heart energy is blooming—open yourself to affection, creative inspiration, and serendipitous encounters.”"
       },
       {
-        id: "champagne-citrine-gold-spire",
-        name: "Trianon Champagne Citrine & Rose-Quartz Spire",
-        tagline: "Soleil d’Or",
-        badge: "Collector’s Piece",
+        id: "serenite-white-cats-eye-bracelet",
+        name: "Sérénité White Cat’s Eye & Pastel Aura Bracelet",
+        tagline: "Équilibre Serein",
+        badge: "Calm Favorite",
+        rating: "4.98",
+        reviews: 162,
+        category: "bracelets",
+        categoryLabel: "Crystal Bracelets",
+        origin: "Curated Studio Edition",
+        freqSpec: "8mm Chatoyant Beads · Soothing Sheen",
+        price: 34,
+        specs: "Luminous White Cat’s Eye & Faceted Rondelles",
+        image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
+        energySpectrum: {
+          "Mental Stillness": 98,
+          "Stress Relief": 96,
+          "Focus & Clarity": 91,
+          "Daily Wearability": 99
+        },
+        shortDesc: "Silky chatoyant white cat’s eye beads punctuated by faceted crystal rondelles for calm focus during busy days.",
+        detailDesc: "Smooth luminous cat’s eye beads chosen for their soft optical band of light. A tactile grounding companion designed to ease daily tension and restore poise.",
+        oracleMessage: "“Stillness is your superpower—take a slow breath and let unnecessary noise dissolve around you.”"
+      },
+      {
+        id: "lumiere-gold-wire-quartz-pendant",
+        name: "Lumière 14K Gold Wire-Wrapped Raw Quartz Pendant",
+        tagline: "Pointe de Lumière",
+        badge: "Artisan Wrapped",
         rating: "5.0",
-        reviews: 241,
-        category: "abundance",
-        categoryLabel: "Abundance & Prosperity",
-        origin: "Minas Gerais, Brazil",
-        freqSpec: "Solar Plexus · Champagne Gold",
-        price: 185,
-        specs: "136mm Honey-Champagne Spire · Gilded Plinth",
-        palette: ["#fbbf24", "#fef3c7", "#f472b6"],
-        shape: "spire",
+        reviews: 149,
+        category: "pendants",
+        categoryLabel: "14K Gold Pendants",
+        origin: "Minas Gerais, Brazil · Hand-Wrapped",
+        freqSpec: "Natural Hexagonal Point · 14K Gold Wire",
+        price: 46,
+        specs: "Raw Clear Quartz Point · Hand-Wrapped Gold Wire",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
         energySpectrum: {
-          "Luminosity": 98,
-          "Prosperity Field": 99,
-          "Heart Coherence": 91,
-          "Aura Shielding": 92
+          "Amplification": 99,
+          "Intention Focus": 96,
+          "Aura Clarity": 95,
+          "Layering Versatility": 97
         },
-        shortDesc: "Sun-drenched champagne citrine obelisk framed in 24K gold filigree and blush-rose optical reflections.",
-        detailDesc: "Precision-faceted from natural honey-champagne quartz and mounted on a brushed gold Rococo base. Engineered to magnetize creative prosperity, confidence, and radiant momentum.",
-        oracleMessage: "“A golden tide of abundance surrounds your endeavors—claim your prosperity with royal audacity.”"
+        shortDesc: "Natural six-sided raw clear quartz crystal point delicately hand-wrapped in tarnish-resistant 14K gold wire.",
+        detailDesc: "Each raw hexagonal quartz point retains its organic mineral facets and is individually wrapped by hand in fine 14K gold wire, suspended on a sleek cord or chain.",
+        oracleMessage: "“Your intentions are crystal clear—wear this point close to your heart to amplify every step forward.”"
       },
       {
-        id: "valkyrie-opalescent-moonstone-tower",
-        name: "Aurore Opalescent Moonstone & Lavender Tower",
-        tagline: "Lumière Nacrée",
-        badge: "Limited Drop",
+        id: "celeste-astrological-zodiac-dice",
+        name: "Celeste 12-Sided Astrological Crystal Dice Set (3 pcs)",
+        tagline: "Dés Célestes",
+        badge: "Collector Set",
         rating: "4.99",
-        reviews: 176,
-        category: "intuition",
-        categoryLabel: "Intuition & Serenity",
-        origin: "Ratnapura, Sri Lanka",
-        freqSpec: "Third Eye · Lavender & Pearl",
-        price: 155,
-        specs: "118mm Adularescent Tower · 24K Gold Seam",
-        palette: ["#c084fc", "#fdf2f8", "#fde68a"],
-        shape: "tower",
+        reviews: 128,
+        category: "ritual",
+        categoryLabel: "Dice & Ritual Candles",
+        origin: "Maison Viviamoure Divination",
+        freqSpec: "3 Dodecahedrons · Gold-Inlaid Glyphs",
+        price: 28,
+        specs: "Zodiac Signs, Planetary Symbols & Houses 1–12",
+        image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
         energySpectrum: {
-          "Luminosity": 99,
-          "Prosperity Field": 88,
-          "Heart Coherence": 93,
-          "Aura Shielding": 92
+          "Intuitive Insight": 97,
+          "Journaling Ritual": 98,
+          "Gift Appeal": 96,
+          "Craftsmanship": 95
         },
-        shortDesc: "Porcelain-white moonstone kissed with lavender-pink aura sheen and a delicate 24K gold meridian seam.",
-        detailDesc: "Paired Sri Lankan rainbow moonstone and opalescent aura quartz finished with brushed gold filigree lines. Awakens serene intuition, lucid foresight, and feminine poise.",
-        oracleMessage: "“Through the pearlescent prism of intuition, your next golden chapter is already illuminated.”"
+        shortDesc: "Three milky-white opalescent 12-sided polyhedral dice engraved in rose-gold with zodiac signs, planets, and houses.",
+        detailDesc: "A complete three-die astrological casting set crafted in pearlescent white resin-stone with warm rose-gold inlaid glyphs for daily reflection and tarot spreads.",
+        oracleMessage: "“The stars invite playful curiosity—cast your question with an open heart and trust the pattern revealed.”"
       },
       {
-        id: "hyperion-golden-rutilated-obelisk",
-        name: "Impératrice Golden Rutilated Quartz Obelisk",
-        tagline: "Fils d’Or",
-        badge: "Archive Edition",
+        id: "jardin-botanique-crystal-candles",
+        name: "Jardin Botanique Crystal & Herb Ritual Candle Coffret",
+        tagline: "Bougies Rituelles",
+        badge: "Gift Favorite",
         rating: "5.0",
-        reviews: 152,
-        category: "abundance",
-        categoryLabel: "Abundance & Prosperity",
-        origin: "Bahia, Brazil",
-        freqSpec: "Crown & Solar · 24K Rutile",
-        price: 250,
-        specs: "152mm Optical Golden-Rutile Quartz · Gold Base",
-        palette: ["#fef3c7", "#f9a8d4", "#d4af37"],
-        shape: "obelisk",
+        reviews: 173,
+        category: "ritual",
+        categoryLabel: "Dice & Ritual Candles",
+        origin: "Hand-Poured · Botanical & Mineral",
+        freqSpec: "Set of 4 Intention Tins · Dried Florals",
+        price: 38,
+        specs: "Infused with Amethyst, Rose Quartz, Citrine & Sage",
+        image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
         energySpectrum: {
-          "Luminosity": 99,
-          "Prosperity Field": 99,
-          "Heart Coherence": 90,
-          "Aura Shielding": 95
+          "Sanctuary Ambiance": 99,
+          "Botanical Aroma": 96,
+          "Cleansing Ritual": 95,
+          "Gift Appeal": 99
         },
-        shortDesc: "Water-clear quartz pierced by natural golden rutile needles atop a sculpted 24K champagne-gold plinth.",
-        detailDesc: "Museum-grade Bahia quartz filled with shimmering golden rutile threads, precision-faceted into a tall obelisk with a brushed 24K gold base. Built for peak ambition and rapid manifestation.",
-        oracleMessage: "“Golden filaments of light align your vision with unstoppable momentum—the salon is yours to command.”"
+        shortDesc: "Hand-poured botanical tea-light candles dressed with tumbled crystal chips, dried rosebuds, lavender, and sage.",
+        detailDesc: "Curated four-piece ritual candle set combining soothing botanical herbs and natural crystal chips to accompany meditation, bathing, or evening journaling.",
+        oracleMessage: "“Light a flame and claim your quiet sanctuary—warmth, peace, and renewal are filling your space.”"
       }
     ];
 
@@ -1159,127 +1036,10 @@
     let oracleDeck = [];
     let currentCheckoutStep = 1;
     let selectedPaymentMethod = 'apple';
-    const FREE_GIFT_THRESHOLD = 120;
-    const UK_SHIPPING_FEE = 4.95;
+    const FREE_GIFT_THRESHOLD = 65;
+    const UK_SHIPPING_FEE = 3.95;
 
-    // 2. Bespoke Inline SVG Crystal Artwork Renderer (Rose-Pink, Lavender-Violet & 24K Champagne Gold Sheen)
-    function renderCrystalArtwork(crystal, sizeClass = "w-44 h-44") {
-      const [c1, c2, c3] = crystal.palette;
-      const uid = crystal.id + "-" + Math.random().toString(36).substring(2, 6);
-
-      if (crystal.shape === "sphere") {
-        return `
-          <svg class="${sizeClass} drop-shadow-[0_14px_26px_rgba(219,39,119,0.22)] group-hover:scale-105 transition-transform duration-500" viewBox="0 0 200 200" fill="none">
-            <defs>
-              <radialGradient id="g-${uid}" cx="35%" cy="30%" r="65%">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="38%" stop-color="${c1}"/>
-                <stop offset="76%" stop-color="${c2}"/>
-                <stop offset="100%" stop-color="#e9d5ff"/>
-              </radialGradient>
-            </defs>
-            <circle cx="100" cy="82" r="48" fill="url(#g-${uid})" stroke="#d4af37" stroke-width="1.9"/>
-            <ellipse cx="82" cy="60" rx="15" ry="8" transform="rotate(-28 82 60)" fill="#ffffff" opacity="0.92"/>
-            <ellipse cx="100" cy="82" rx="58" ry="18" transform="rotate(-16 100 82)" stroke="#d4af37" stroke-width="1.1" stroke-dasharray="4 4"/>
-            <path d="M72 132C82 138 118 138 128 132L114 146H86L72 132Z" fill="#fde68a" stroke="#a67617" stroke-width="1.3"/>
-            <circle cx="100" cy="153" r="7" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
-            <path d="M66 174C66 166 80 162 100 162C120 162 134 166 134 174H66Z" fill="#fde68a" stroke="#a67617" stroke-width="1.3"/>
-            <path d="M152 34L154.5 41L161.5 43.5L154.5 46L152 53L149.5 46L142.5 43.5L149.5 41L152 34Z" fill="#d4af37"/>
-          </svg>`;
-      } else if (crystal.shape === "spire") {
-        return `
-          <svg class="${sizeClass} drop-shadow-[0_14px_26px_rgba(212,175,55,0.26)] group-hover:scale-105 transition-transform duration-500" viewBox="0 0 200 200" fill="none">
-            <defs>
-              <linearGradient id="g-${uid}" x1="55" y1="20" x2="145" y2="175" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="38%" stop-color="${c2}"/>
-                <stop offset="76%" stop-color="${c1}"/>
-                <stop offset="100%" stop-color="${c3}"/>
-              </linearGradient>
-            </defs>
-            <polygon points="100,18 134,58 126,162 74,162 66,58" fill="url(#g-${uid})" stroke="#d4af37" stroke-width="1.9"/>
-            <polygon points="100,18 134,58 100,72 66,58" fill="#ffffff" opacity="0.92"/>
-            <line x1="100" y1="18" x2="100" y2="162" stroke="#d4af37" stroke-width="1.5"/>
-            <line x1="66" y1="58" x2="134" y2="58" stroke="#db2777" stroke-width="1.2" stroke-dasharray="3 2"/>
-            <rect x="62" y="162" width="76" height="15" rx="4" fill="#fde68a" stroke="#a67617" stroke-width="1.3"/>
-            <path d="M148 36L150.5 43L157.5 45.5L150.5 48L148 55L145.5 48L138.5 45.5L145.5 43L148 36Z" fill="#9333ea"/>
-          </svg>`;
-      } else if (crystal.shape === "tower") {
-        return `
-          <svg class="${sizeClass} drop-shadow-[0_14px_26px_rgba(147,51,234,0.24)] group-hover:scale-105 transition-transform duration-500" viewBox="0 0 200 200" fill="none">
-            <defs>
-              <linearGradient id="g-${uid}" x1="58" y1="20" x2="142" y2="170" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="40%" stop-color="${c2}"/>
-                <stop offset="72%" stop-color="${c1}"/>
-                <stop offset="100%" stop-color="${c3}"/>
-              </linearGradient>
-            </defs>
-            <polygon points="100,20 132,56 126,160 74,160 68,56" fill="url(#g-${uid})" stroke="#d4af37" stroke-width="1.8"/>
-            <polygon points="100,20 132,56 100,68 68,56" fill="#ffffff" opacity="0.92"/>
-            <path d="M78 96 L122 118 L78 140" stroke="#d4af37" stroke-width="1.5" opacity="0.85" fill="none"/>
-            <line x1="100" y1="20" x2="100" y2="160" stroke="#ffffff" stroke-width="1.5"/>
-            <rect x="62" y="160" width="76" height="16" rx="4" fill="#fde68a" stroke="#a67617" stroke-width="1.3"/>
-            <path d="M148 44L150.5 51L157.5 53.5L150.5 56L148 63L145.5 56L138.5 53.5L145.5 51L148 44Z" fill="#db2777"/>
-          </svg>`;
-      } else if (crystal.shape === "geode") {
-        return `
-          <svg class="${sizeClass} drop-shadow-[0_14px_26px_rgba(147,51,234,0.26)] group-hover:scale-105 transition-transform duration-500" viewBox="0 0 200 200" fill="none">
-            <defs>
-              <linearGradient id="g-${uid}" x1="30" y1="25" x2="170" y2="175" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="${c2}"/>
-                <stop offset="55%" stop-color="${c1}"/>
-                <stop offset="100%" stop-color="#6b21a8"/>
-              </linearGradient>
-            </defs>
-            <path d="M42 156 C32 104, 52 34, 100 26 C148 20, 172 88, 162 150 C152 178, 50 178, 42 156 Z" fill="#fffbeb" stroke="#d4af37" stroke-width="2.8"/>
-            <polygon points="100,38 120,94 100,136 80,94" fill="url(#g-${uid})" stroke="#ffffff" stroke-width="1.4"/>
-            <polygon points="70,62 92,106 76,148 56,112" fill="url(#g-${uid})" stroke="#ffffff" stroke-width="1.2"/>
-            <polygon points="130,60 146,108 126,148 108,106" fill="url(#g-${uid})" stroke="#ffffff" stroke-width="1.2"/>
-            <polygon points="100,88 125,134 100,164 75,134" fill="#f9a8d4" opacity="0.55" stroke="#ffffff" stroke-width="1.1"/>
-            <path d="M148 34L150 40L156 42L150 44L148 50L146 44L140 42L146 40L148 34Z" fill="#d4af37"/>
-          </svg>`;
-      } else if (crystal.shape === "cluster") {
-        return `
-          <svg class="${sizeClass} drop-shadow-[0_14px_26px_rgba(244,114,182,0.26)] group-hover:scale-105 transition-transform duration-500" viewBox="0 0 200 200" fill="none">
-            <defs>
-              <linearGradient id="g-${uid}" x1="40" y1="30" x2="160" y2="170" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="45%" stop-color="${c1}"/>
-                <stop offset="100%" stop-color="${c3}"/>
-              </linearGradient>
-            </defs>
-            <ellipse cx="100" cy="146" rx="62" ry="22" fill="#fffbeb" stroke="#d4af37" stroke-width="2.1"/>
-            <polygon points="100,32 126,62 120,138 80,138 74,62" fill="url(#g-${uid})" stroke="#d4af37" stroke-width="1.6"/>
-            <polygon points="62,66 84,88 82,142 52,138 48,86" fill="url(#g-${uid})" stroke="#ffffff" stroke-width="1.4"/>
-            <polygon points="138,64 154,86 148,140 118,142 116,88" fill="url(#g-${uid})" stroke="#ffffff" stroke-width="1.4"/>
-            <polygon points="100,32 126,62 100,72 74,62" fill="#ffffff" opacity="0.9"/>
-            <path d="M148 36L150.5 43L157.5 45.5L150.5 48L148 55L145.5 48L138.5 45.5L145.5 43L148 36Z" fill="#db2777"/>
-          </svg>`;
-      } else {
-        return `
-          <svg class="${sizeClass} drop-shadow-[0_14px_26px_rgba(212,175,55,0.26)] group-hover:scale-105 transition-transform duration-500" viewBox="0 0 200 200" fill="none">
-            <defs>
-              <linearGradient id="g-${uid}" x1="65" y1="20" x2="135" y2="165" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="50%" stop-color="${c1}"/>
-                <stop offset="100%" stop-color="${c2}"/>
-              </linearGradient>
-            </defs>
-            <polygon points="100,16 128,50 124,160 76,160 72,50" fill="url(#g-${uid})" stroke="#d4af37" stroke-width="1.9"/>
-            <polygon points="100,16 128,50 100,62 72,50" fill="#ffffff" opacity="0.92"/>
-            <!-- 24K Golden Rutile Needles -->
-            <line x1="80" y1="72" x2="118" y2="148" stroke="#d4af37" stroke-width="1.7"/>
-            <line x1="118" y1="68" x2="82" y2="146" stroke="#db2777" stroke-width="1.4"/>
-            <line x1="94" y1="58" x2="108" y2="154" stroke="#a67617" stroke-width="1.3"/>
-            <line x1="76" y1="106" x2="124" y2="106" stroke="#d4af37" stroke-width="1.1" stroke-dasharray="3 2"/>
-            <rect x="64" y="160" width="72" height="16" rx="4" fill="#fde68a" stroke="#a67617" stroke-width="1.3"/>
-            <path d="M148 40L150.5 47L157.5 49.5L150.5 52L148 59L145.5 52L138.5 49.5L145.5 47L148 40Z" fill="#d4af37"/>
-          </svg>`;
-      }
-    }
-
-    // 3. Render 6 Luxury Crystal Specimens
+    // 2. Render Curated Product Grid
     function renderProducts() {
       const grid = document.getElementById('product-grid');
       const filtered = currentFilter === 'all'
@@ -1287,56 +1047,57 @@
         : crystalsData.filter(item => item.category === currentFilter);
 
       grid.innerHTML = filtered.map(crystal => `
-        <article class="rococo-gilt-card rounded-[1.75rem] p-6 flex flex-col justify-between group relative overflow-hidden">
-          <!-- Category & Scarcity Badge -->
-          <div class="flex items-center justify-between text-xs z-10 gap-2">
-            <span class="px-3 py-1 rounded-full bg-[#fdf2f8] border border-rosemajesty/30 text-rosemajesty font-semibold">
+        <article class="atelier-card rounded-[1.5rem] p-5 flex flex-col justify-between group relative overflow-hidden">
+          <!-- Category & Badge -->
+          <div class="flex items-center justify-between text-xs z-10 gap-2 mb-3">
+            <span class="px-3 py-1 rounded-full bg-[#F7EDF2] border border-rosegold/30 text-rosegold font-semibold text-[11px]">
               ${crystal.categoryLabel}
             </span>
-            <span class="px-3 py-1 rounded-full bg-[#fef9ec] border border-boomgold/60 text-giltgold font-bold text-[11px]">
+            <span class="px-3 py-1 rounded-full bg-[#F1ECF7] border border-smokedlavender/30 text-smokedlavender font-semibold text-[11px]">
               ${crystal.badge}
             </span>
           </div>
 
-          <!-- Porcelain Display Stage with Rose-Lavender-Gold Halo -->
-          <div onclick="openProductModal('${crystal.id}')" class="my-5 py-6 rounded-2xl bg-gradient-to-b from-white via-[#fff9fc] to-[#f5f0ff]/60 border border-boomgold/40 flex flex-col items-center justify-center relative cursor-pointer overflow-hidden">
-            <div class="absolute inset-2 rounded-xl border border-dashed border-boomgold/35 pointer-events-none"></div>
-            <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-pink-200/20 to-amber-100/25 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
-            <div class="absolute w-36 h-36 rounded-full blur-2xl opacity-50 group-hover:opacity-80 transition-opacity" style="background: radial-gradient(circle, ${crystal.palette[0]}, transparent 70%);"></div>
-            ${renderCrystalArtwork(crystal)}
-            <span class="mt-3 text-[11px] text-plumvelvet font-semibold tracking-wide group-hover:text-rosemajesty transition-colors">
-              Click to Inspect Specimen Dossier
+          <!-- Editorial Photo Stage -->
+          <div onclick="openProductModal('${crystal.id}')" class="aspect-[4/3] rounded-2xl bg-[#FCF9FB] border border-champagnegold/30 relative cursor-pointer overflow-hidden mb-4">
+            <img
+              src="${crystal.image}"
+              alt="${crystal.name}"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#241822]/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 border border-rosegold/40 text-[10px] text-aubergine font-semibold tracking-wider uppercase opacity-0 group-hover:opacity-100 transition-opacity">
+              Inspect Details
             </span>
           </div>
 
-          <!-- Details, Crisp £ GBP Pricing & Actions -->
-          <div class="space-y-3 z-10">
+          <!-- Details, £ GBP Pricing & Actions -->
+          <div class="space-y-2.5 z-10 flex-1 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between text-xs font-medium">
-                <span class="text-[11px] text-giltgold font-bold">${crystal.freqSpec}</span>
-                <span class="text-holoamethyst font-bold">★ ${crystal.rating} (${crystal.reviews})</span>
+                <span class="text-[11px] text-botanicalsage font-semibold">${crystal.freqSpec}</span>
+                <span class="text-champagnegold font-bold">★ ${crystal.rating} (${crystal.reviews})</span>
               </div>
-              <h3 onclick="openProductModal('${crystal.id}')" class="text-lg text-aubergine font-bold group-hover:text-rosemajesty transition-colors cursor-pointer mt-1.5 leading-snug">
+              <h3 onclick="openProductModal('${crystal.id}')" class="font-display text-xl text-aubergine font-bold group-hover:text-rosegold transition-colors cursor-pointer mt-1 leading-snug">
                 ${crystal.name}
               </h3>
-              <p class="text-xs text-rosemajesty font-semibold mt-0.5">${crystal.tagline}</p>
+              <p class="text-xs italic font-display text-smokedlavender font-semibold">${crystal.tagline}</p>
+              <p class="text-xs text-plumvelvet line-clamp-2 leading-relaxed mt-1.5">
+                ${crystal.shortDesc}
+              </p>
             </div>
 
-            <p class="text-xs text-plumvelvet line-clamp-2 leading-relaxed">
-              ${crystal.shortDesc}
-            </p>
-
-            <div class="pt-4 border-t border-boomgold/30 flex items-center justify-between gap-2.5">
+            <div class="pt-4 mt-2 border-t border-rosegold/20 flex items-center justify-between gap-2">
               <div>
                 <span class="text-2xl text-aubergine font-bold">£${crystal.price}</span>
-                <span class="block text-[10px] text-giltgold font-semibold">24K Gold Leaf · London UK</span>
+                <span class="block text-[10px] text-plumvelvet font-medium">London UK Dispatch</span>
               </div>
 
               <div class="flex items-center gap-2">
-                <button onclick="openProductModal('${crystal.id}')" class="px-3.5 py-2.5 rounded-full btn-porcelain-gold text-xs font-semibold cursor-pointer">
+                <button onclick="openProductModal('${crystal.id}')" class="px-3.5 py-2.5 rounded-full btn-atelier-secondary text-xs font-semibold cursor-pointer">
                   Details
                 </button>
-                <button onclick="addToCart('${crystal.id}')" class="btn-liquid-gold px-4 py-2.5 rounded-full text-xs font-bold cursor-pointer">
+                <button onclick="addToCart('${crystal.id}')" class="btn-atelier-primary px-4 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer">
                   Add to Bag
                 </button>
               </div>
@@ -1346,21 +1107,21 @@
       `).join('');
     }
 
-    // 4. Category / Energy Filter Switching
+    // 3. Category Filter Switching
     function filterCrystals(category) {
       currentFilter = category;
       document.querySelectorAll('.filter-btn').forEach(btn => {
         const isMatch = btn.getAttribute('data-filter') === category;
         if (isMatch) {
-          btn.className = "filter-btn active px-6 py-2.5 rounded-full text-xs font-bold transition-all cursor-pointer btn-liquid-gold";
+          btn.className = "filter-btn active px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer btn-atelier-primary";
         } else {
-          btn.className = "filter-btn px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer btn-porcelain-gold hover:text-rosemajesty";
+          btn.className = "filter-btn px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer btn-atelier-secondary";
         }
       });
       renderProducts();
     }
 
-    // 5. Specimen Dossier Modal ("Details")
+    // 4. Specimen Dossier Modal ("Details")
     function openProductModal(id) {
       const crystal = crystalsData.find(item => item.id === id);
       if (!crystal) return;
@@ -1372,60 +1133,54 @@
         <div class="space-y-1">
           <div class="flex justify-between text-xs font-semibold">
             <span class="text-aubergine">${label}</span>
-            <span class="text-rosemajesty font-bold">${val}%</span>
+            <span class="text-rosegold font-bold">${val}%</span>
           </div>
-          <div class="w-full h-1.5 rounded-full bg-pink-100/70 border border-boomgold/35 overflow-hidden">
-            <div class="h-full rounded-full bg-gradient-to-r from-rosemajesty via-holoamethyst to-boomgold transition-all duration-700" style="width: ${val}%"></div>
+          <div class="w-full h-1.5 rounded-full bg-[#F7EDF2] overflow-hidden">
+            <div class="h-full rounded-full bg-gradient-to-r from-rosegold via-smokedlavender to-botanicalsage transition-all duration-700" style="width: ${val}%"></div>
           </div>
         </div>
       `).join('');
 
       body.innerHTML = `
-        <div class="p-8 bg-gradient-to-b from-white via-[#fff9fc] to-[#f5f0ff]/60 flex flex-col items-center justify-center relative border-b md:border-b-0 md:border-r border-boomgold/40">
-          <div class="absolute inset-4 rounded-2xl border border-dashed border-boomgold/40 pointer-events-none"></div>
-          <div class="absolute w-48 h-48 rounded-full blur-3xl opacity-50" style="background: ${crystal.palette[0]}"></div>
-          ${renderCrystalArtwork(crystal, "w-52 h-52")}
-          <span class="mt-4 px-3.5 py-1 rounded-full bg-[#fef9ec] border border-boomgold/60 text-[11px] text-giltgold font-bold text-center">
+        <div class="p-6 sm:p-8 bg-[#FCF9FB] flex flex-col items-center justify-center relative border-b md:border-b-0 md:border-r border-rosegold/25">
+          <div class="w-full aspect-square rounded-2xl overflow-hidden border border-champagnegold/40 shadow-sm bg-white">
+            <img src="${crystal.image}" alt="${crystal.name}" class="w-full h-full object-cover" />
+          </div>
+          <span class="mt-4 px-3.5 py-1 rounded-full bg-white border border-rosegold/35 text-[11px] text-plumvelvet font-semibold text-center">
             ${crystal.specs}
           </span>
         </div>
         <div class="p-7 sm:p-8 flex flex-col justify-between space-y-5 bg-white">
           <div class="space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <span class="px-3 py-1 rounded-full bg-[#fdf2f8] border border-rosemajesty/35 text-rosemajesty text-xs font-semibold">
+              <span class="px-3 py-1 rounded-full bg-[#F7EDF2] border border-rosegold/30 text-rosegold text-xs font-semibold">
                 ${crystal.categoryLabel}
               </span>
-              <span class="text-xs text-giltgold font-bold">${crystal.freqSpec}</span>
+              <span class="text-xs text-botanicalsage font-semibold">${crystal.origin}</span>
             </div>
-            <h3 class="text-2xl text-aubergine font-bold leading-tight">${crystal.name}</h3>
-            <p class="text-xs text-rosemajesty font-semibold">${crystal.tagline} · ★ ${crystal.rating} (${crystal.reviews} reviews)</p>
+            <h3 class="font-display text-2xl text-aubergine font-bold leading-tight">${crystal.name}</h3>
+            <p class="text-xs italic font-display text-smokedlavender font-semibold text-base">${crystal.tagline} · ★ ${crystal.rating} (${crystal.reviews} reviews)</p>
             <p class="text-xs text-plumvelvet leading-relaxed pt-1">
               ${crystal.detailDesc}
             </p>
 
-            <!-- Energy Spectrum Bars -->
-            <div class="space-y-2.5 p-4 rounded-2xl bg-[#fff9fc] border border-boomgold/45">
+            <!-- Resonance Profile Bars -->
+            <div class="space-y-2.5 p-4 rounded-2xl bg-[#FCF9FB] border border-rosegold/25">
               ${spectrumBars}
             </div>
 
-            <div class="p-3.5 rounded-2xl bg-[#f5f0ff]/75 border border-holoamethyst/30 space-y-1.5 text-xs">
-              <div class="flex justify-between items-center">
-                <span class="text-plumvelvet">Origin Provenance:</span>
-                <span class="text-aubergine font-bold">${crystal.origin}</span>
-              </div>
-              <div class="pt-1 border-t border-boomgold/30">
-                <span class="text-plumvelvet block mb-0.5">Salon Blessing:</span>
-                <p class="text-holoamethyst font-semibold text-xs leading-snug">${crystal.oracleMessage}</p>
-              </div>
+            <div class="p-3.5 rounded-2xl bg-[#F1ECF7]/65 border border-smokedlavender/25 space-y-1 text-xs">
+              <span class="text-[10px] uppercase tracking-wider text-smokedlavender font-bold block">Atelier Intention Note</span>
+              <p class="text-aubergine font-medium text-xs leading-snug italic font-display text-sm">${crystal.oracleMessage}</p>
             </div>
           </div>
 
-          <div class="pt-4 border-t border-boomgold/35 flex items-center justify-between gap-4">
+          <div class="pt-4 border-t border-rosegold/25 flex items-center justify-between gap-4">
             <div>
-              <span class="text-[11px] text-plumvelvet block">London Salon Acquisition</span>
+              <span class="text-[11px] text-plumvelvet block">London Atelier Price</span>
               <span class="text-3xl text-aubergine font-bold">£${crystal.price}</span>
             </div>
-            <button onclick="addToCart('${crystal.id}'); closeProductModal(); openCheckoutDrawer(1);" class="btn-liquid-gold px-6 py-3.5 rounded-full text-xs font-bold cursor-pointer">
+            <button onclick="addToCart('${crystal.id}'); closeProductModal(); openCheckoutDrawer(1);" class="btn-atelier-primary px-6 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer">
               Add to Bag &amp; Checkout
             </button>
           </div>
@@ -1442,68 +1197,68 @@
       modal.classList.remove('flex');
     }
 
-    // 6. Interactive "L'Oracle des Cristaux" (3-Card 24K Gold & Rose-Lavender Tarot Draw)
+    // 5. Interactive "L'Oracle des Cristaux" (3-Card Flip Draw)
     function initOracleCards() {
       const shuffled = [...crystalsData].sort(() => 0.5 - Math.random()).slice(0, 3);
       oracleDeck = shuffled;
 
       const container = document.getElementById('oracle-cards-container');
       const cardTitles = [
-        "I. L’Impératrice Rose",
-        "II. L’Étoile de Lavande",
-        "III. Le Soleil d’Or"
+        "I. La Lumière Rose",
+        "II. Le Jardin de Lavande",
+        "III. L’Étoile d’Or"
       ];
       const cardCodes = ["Arcana I", "Arcana II", "Arcana III"];
 
       container.innerHTML = shuffled.map((crystal, idx) => `
         <div class="perspective-1000 h-[420px] cursor-pointer" onclick="flipOracleCard(${idx})">
           <div id="oracle-card-${idx}" class="preserve-3d relative w-full h-full">
-            <!-- Ornate Porcelain, Rose-Pink & 24K Gold Card Back -->
-            <div class="backface-hidden absolute inset-0 rounded-[1.75rem] rococo-gilt-card p-6 flex flex-col items-center justify-between bg-white hover:border-rosemajesty transition-colors">
-              <div class="w-full flex justify-between text-[11px] text-giltgold font-bold">
+            <!-- Ornate Rose-Gold, Lavender & Porcelain Card Back -->
+            <div class="backface-hidden absolute inset-0 rounded-[1.5rem] atelier-card p-6 flex flex-col items-center justify-between bg-gradient-to-b from-white via-[#FCF9FB] to-[#F7EDF2]/65 hover:border-rosegold transition-colors">
+              <div class="w-full flex justify-between text-[11px] text-champagnegold font-semibold tracking-wider uppercase">
                 <span>${cardCodes[idx]}</span>
-                <span class="text-rosemajesty">Viviamoure</span>
+                <span class="text-rosegold">Viviamoure</span>
               </div>
 
-              <div class="relative w-36 h-40 rounded-full border-2 border-boomgold/85 bg-gradient-to-b from-white via-[#fdf2f8] to-[#f5f0ff] flex items-center justify-center shadow-inner">
-                <div class="absolute inset-2 rounded-full border border-dashed border-rosemajesty/45"></div>
-                <svg class="w-20 h-20" viewBox="0 0 64 64" fill="none">
-                  <path d="M16 42L12 22L24 31L32 16L40 31L52 22L48 42H16Z" fill="url(#oracleGoldCrown)" stroke="#a67617" stroke-width="1.6" stroke-linejoin="round"/>
-                  <rect x="16" y="45" width="32" height="4" rx="2" fill="#db2777"/>
-                  <circle cx="32" cy="11" r="2.6" fill="#9333ea"/>
+              <div class="relative w-32 h-36 rounded-full border border-champagnegold/70 bg-white flex items-center justify-center shadow-2xs">
+                <div class="absolute inset-2 rounded-full border border-dashed border-rosegold/45"></div>
+                <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none">
+                  <path d="M16 42L12 22L24 31L32 16L40 31L52 22L48 42H16Z" fill="url(#oracleRoseGold)" stroke="#8C703C" stroke-width="1.4" stroke-linejoin="round"/>
+                  <rect x="16" y="45" width="32" height="3.5" rx="1.75" fill="#B57284"/>
+                  <circle cx="32" cy="11" r="2.2" fill="#7B6894"/>
                   <defs>
-                    <linearGradient id="oracleGoldCrown" x1="12" y1="16" x2="52" y2="42" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#fef3c7"/>
-                      <stop offset="50%" stop-color="#f9a8d4"/>
-                      <stop offset="100%" stop-color="#d4af37"/>
+                    <linearGradient id="oracleRoseGold" x1="12" y1="16" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#F7EDF2"/>
+                      <stop offset="50%" stop-color="#CFA0AE"/>
+                      <stop offset="100%" stop-color="#D6BE8A"/>
                     </linearGradient>
                   </defs>
                 </svg>
               </div>
 
               <div class="text-center space-y-1">
-                <p class="font-display text-xl text-aubergine font-bold">${cardTitles[idx]}</p>
-                <p class="text-xs text-rosemajesty font-semibold">Tap to Reveal Your Crystal</p>
+                <p class="font-display text-2xl text-aubergine font-semibold">${cardTitles[idx]}</p>
+                <p class="text-[11px] text-rosegold font-semibold uppercase tracking-wider">Tap to Reveal Talisman</p>
               </div>
             </div>
 
-            <!-- Revealed Crystal Archetype & Blessing Face -->
-            <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-[1.75rem] rococo-gilt-card p-6 flex flex-col items-center justify-between bg-white text-center">
+            <!-- Revealed Talisman Face -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-[1.5rem] atelier-card p-6 flex flex-col items-center justify-between bg-white text-center">
               <div class="space-y-1">
-                <span class="text-[11px] text-giltgold font-bold uppercase tracking-wider">${crystal.freqSpec}</span>
-                <h4 class="text-base text-aubergine font-bold leading-snug">${crystal.name}</h4>
+                <span class="text-[10px] text-botanicalsage font-bold uppercase tracking-wider">${crystal.categoryLabel}</span>
+                <h4 class="font-display text-lg text-aubergine font-bold leading-snug">${crystal.name}</h4>
               </div>
 
-              <div class="my-1">
-                ${renderCrystalArtwork(crystal, "w-28 h-28")}
+              <div class="w-24 h-24 rounded-full overflow-hidden border border-champagnegold/50 shadow-xs my-1">
+                <img src="${crystal.image}" alt="${crystal.name}" class="w-full h-full object-cover" />
               </div>
 
-              <p class="text-xs text-plumvelvet font-medium leading-relaxed px-1">
+              <p class="font-display italic text-sm text-plumvelvet font-medium leading-relaxed px-1">
                 ${crystal.oracleMessage}
               </p>
 
-              <button onclick="event.stopPropagation(); claimOracleMatch('${crystal.id}')" class="btn-liquid-gold w-full py-2.5 rounded-full text-xs font-bold cursor-pointer">
-                Add Aligned Crystal · £${crystal.price}
+              <button onclick="event.stopPropagation(); claimOracleMatch('${crystal.id}')" class="btn-atelier-primary w-full py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer">
+                Add Aligned Piece · £${crystal.price}
               </button>
             </div>
           </div>
@@ -1515,7 +1270,7 @@
       const card = document.getElementById(`oracle-card-${index}`);
       if (card && !card.classList.contains('rotate-y-180')) {
         card.classList.add('rotate-y-180');
-        showToast(`Oracle Blessing: ${oracleDeck[index].name}`);
+        showToast(`Oracle Match: ${oracleDeck[index].name}`);
       }
     }
 
@@ -1530,11 +1285,11 @@
       });
       setTimeout(() => {
         initOracleCards();
-        showToast("The gilded oracle deck has been reshuffled");
+        showToast("The oracle deck has been reshuffled");
       }, 400);
     }
 
-    // 7. Clear 3-Step Guided Slide-Out Bag & Checkout Drawer ("Le Panier Précieux")
+    // 6. 3-Step Guided Slide-Out Bag & Checkout Drawer ("Le Panier Précieux")
     function toggleCart(open) {
       const drawer = document.getElementById('cart-drawer');
       const overlay = document.getElementById('cart-overlay');
@@ -1563,7 +1318,7 @@
 
     function goToCheckoutStep(step) {
       if (step > 1 && step < 4 && cart.length === 0) {
-        showToast("Please add at least one specimen to your Coffret Bag first");
+        showToast("Please add at least one piece to your Coffret Bag first");
         return;
       }
 
@@ -1579,7 +1334,7 @@
         const { total } = getCartTotals();
         const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
         document.getElementById('review-recipient').textContent = nameVal;
-        document.getElementById('review-item-count').textContent = `${totalCount} ${totalCount === 1 ? 'Specimen' : 'Specimens'} + Velvet & Gold Coffret`;
+        document.getElementById('review-item-count').textContent = `${totalCount} ${totalCount === 1 ? 'Piece' : 'Pieces'} + Velvet Pouch`;
         document.getElementById('review-total-due').textContent = `£${total.toFixed(2)}`;
         document.getElementById('final-pay-btn').textContent = `Complete Order (£${total.toFixed(2)})`;
         document.getElementById('klarna-installment-text').textContent = `3 payments of £${(total / 3).toFixed(2)} · 0% APR`;
@@ -1609,16 +1364,16 @@
           const tab = document.getElementById(`step-tab-${s}`);
           const circle = document.getElementById(`step-circle-${s}`);
           if (s < step) {
-            tab.className = "flex items-center gap-1.5 text-giltgold font-bold cursor-pointer";
-            circle.className = "w-5 h-5 rounded-full bg-boomgold text-aubergine text-[11px] font-bold flex items-center justify-center";
+            tab.className = "flex items-center gap-1.5 text-botanicalsage font-bold cursor-pointer";
+            circle.className = "w-5 h-5 rounded-full bg-botanicalsage text-white text-[11px] font-bold flex items-center justify-center";
             circle.textContent = "✓";
           } else if (s === step) {
             tab.className = "flex items-center gap-1.5 text-aubergine font-bold cursor-pointer";
-            circle.className = "w-5 h-5 rounded-full bg-rosemajesty text-white text-[11px] font-bold flex items-center justify-center";
+            circle.className = "w-5 h-5 rounded-full bg-rosegold text-white text-[11px] font-bold flex items-center justify-center";
             circle.textContent = s;
           } else {
             tab.className = "flex items-center gap-1.5 text-plumvelvet/60 font-medium cursor-pointer";
-            circle.className = "w-5 h-5 rounded-full bg-pink-100 text-plumvelvet text-[11px] font-bold flex items-center justify-center";
+            circle.className = "w-5 h-5 rounded-full bg-[#F7EDF2] text-plumvelvet text-[11px] font-bold flex items-center justify-center";
             circle.textContent = s;
           }
         }
@@ -1643,12 +1398,12 @@
         const cardEl = document.getElementById(`pay-card-${m}`);
         const radio = cardEl.querySelector('input[type="radio"]');
         if (m === method) {
-          cardEl.classList.remove('border', 'border-boomgold/55');
-          cardEl.classList.add('border-2', 'border-rosemajesty', 'shadow-2xs');
+          cardEl.classList.remove('border', 'border-rosegold/45');
+          cardEl.classList.add('border-2', 'border-rosegold', 'shadow-2xs');
           if (radio) radio.checked = true;
         } else {
-          cardEl.classList.remove('border-2', 'border-rosemajesty', 'shadow-2xs');
-          cardEl.classList.add('border', 'border-boomgold/55');
+          cardEl.classList.remove('border-2', 'border-rosegold', 'shadow-2xs');
+          cardEl.classList.add('border', 'border-rosegold/45');
           if (radio) radio.checked = false;
         }
       });
@@ -1716,7 +1471,7 @@
       }
 
       updateCartUI();
-      showToast(`Added “${crystal.name}” to Le Coffret Bag`);
+      showToast(`Added “${crystal.name}” to Le Coffret`);
     }
 
     function updateQty(crystalId, delta) {
@@ -1746,16 +1501,16 @@
       if (input === 'VIVIAMOURE15' || input === 'VIVIAMOUR15') {
         discountRate = 0.15;
         activePromoCode = `${input} (15% Off)`;
-        statusEl.textContent = `✓ Code ${input} applied — 15% salon privilege unlocked!`;
-        statusEl.classList.remove('hidden', 'text-rosemajesty');
-        statusEl.classList.add('text-giltgold');
+        statusEl.textContent = `✓ Code ${input} applied — 15% atelier privilege unlocked!`;
+        statusEl.classList.remove('hidden', 'text-rosegold');
+        statusEl.classList.add('text-botanicalsage');
         updateCartUI();
       } else {
         discountRate = 0;
         activePromoCode = '';
         statusEl.textContent = "Invalid code — click “Apply VIVIAMOURE15 (15% Off)” above.";
-        statusEl.classList.remove('hidden', 'text-giltgold');
-        statusEl.classList.add('text-rosemajesty');
+        statusEl.classList.remove('hidden', 'text-botanicalsage');
+        statusEl.classList.add('text-rosegold');
         updateCartUI();
       }
     }
@@ -1779,32 +1534,31 @@
       const { subtotal, discount, shipping, total } = getCartTotals();
       const qualifyingAmount = Math.max(0, subtotal - discount);
 
-      // Viviamoure Velvet Coffret + Free UK Tracked Delivery Progress Bar (£120 Threshold)
       if (qualifyingAmount >= FREE_GIFT_THRESHOLD) {
-        giftText.innerHTML = `Unlocked: <span class="text-giltgold font-bold">Complimentary Velvet Coffret + Free UK Tracked Delivery</span>!`;
+        giftText.innerHTML = `Unlocked: <span class="text-botanicalsage font-bold">Complimentary Velvet Coffret + Free UK Tracked Delivery</span>!`;
         giftBar.style.width = "100%";
       } else {
         const remaining = FREE_GIFT_THRESHOLD - qualifyingAmount;
         const pct = Math.min(100, Math.round((qualifyingAmount / FREE_GIFT_THRESHOLD) * 100));
-        giftText.innerHTML = `Add <span class="text-rosemajesty font-bold">£${remaining.toFixed(0)}</span> more for <span class="text-giltgold font-bold">Velvet Coffret + Free UK Delivery</span>`;
+        giftText.innerHTML = `Add <span class="text-rosegold font-bold">£${remaining.toFixed(0)}</span> more for <span class="text-botanicalsage font-bold">Velvet Coffret + Free UK Delivery</span>`;
         giftBar.style.width = `${pct}%`;
       }
 
       if (cart.length === 0) {
         container.innerHTML = `
           <div class="h-full flex flex-col items-center justify-center text-center py-14 space-y-4">
-            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#fdf2f8] to-[#fef9ec] border border-boomgold/70 flex items-center justify-center text-xl text-rosemajesty shadow-xs">✦</div>
-            <p class="text-lg text-aubergine font-bold">Le Coffret Bag is Empty</p>
-            <p class="text-xs text-plumvelvet max-w-xs leading-relaxed">Explore La Collection Royale or draw an arcana card from L’Oracle des Cristaux.</p>
-            <button onclick="toggleCart(false)" class="btn-porcelain-gold px-6 py-2.5 rounded-full text-xs font-bold cursor-pointer">
-              Explore La Collection Royale
+            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#F7EDF2] to-[#F1ECF7] border border-rosegold/45 flex items-center justify-center text-xl text-rosegold">✦</div>
+            <p class="font-display text-2xl text-aubergine font-semibold">Le Coffret is Empty</p>
+            <p class="text-xs text-plumvelvet max-w-xs leading-relaxed">Explore our demi-fine crystal bracelets, 14K gold pendants, or draw a daily oracle card.</p>
+            <button onclick="toggleCart(false)" class="btn-atelier-secondary px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer">
+              Explore La Collection
             </button>
           </div>
         `;
         subtotalEl.textContent = "£0.00";
         discountRow.classList.add('hidden');
         discountRow.classList.remove('flex');
-        shippingEl.textContent = "Complimentary over £120";
+        shippingEl.textContent = "Complimentary over £65";
         totalEl.textContent = "£0.00";
         toStep2Btn.disabled = true;
         return;
@@ -1812,22 +1566,22 @@
 
       toStep2Btn.disabled = false;
       container.innerHTML = cart.map(item => `
-        <div class="rococo-gilt-card rounded-2xl p-4 flex items-center gap-4 bg-white">
-          <div class="w-16 h-16 rounded-xl bg-gradient-to-b from-white to-[#fdf2f8] flex items-center justify-center shrink-0 border border-boomgold/45">
-            ${renderCrystalArtwork(item, "w-12 h-12")}
+        <div class="atelier-card rounded-2xl p-3.5 flex items-center gap-3.5 bg-white">
+          <div class="w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-champagnegold/40">
+            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover" />
           </div>
           <div class="flex-1 min-w-0">
-            <h4 class="text-sm text-aubergine font-bold truncate">${item.name}</h4>
-            <p class="text-xs text-giltgold font-semibold">£${item.price} each</p>
-            <div class="flex items-center gap-2.5 mt-2">
-              <button onclick="updateQty('${item.id}', -1)" class="w-6 h-6 rounded-full bg-white border border-boomgold/60 text-xs text-aubergine font-bold hover:text-rosemajesty flex items-center justify-center cursor-pointer">-</button>
+            <h4 class="font-display text-base text-aubergine font-bold truncate">${item.name}</h4>
+            <p class="text-xs text-rosegold font-semibold">£${item.price} each</p>
+            <div class="flex items-center gap-2.5 mt-1.5">
+              <button onclick="updateQty('${item.id}', -1)" class="w-6 h-6 rounded-full bg-white border border-rosegold/45 text-xs text-aubergine font-bold hover:text-rosegold flex items-center justify-center cursor-pointer">-</button>
               <span class="text-xs font-bold text-aubergine w-4 text-center">${item.qty}</span>
-              <button onclick="updateQty('${item.id}', 1)" class="w-6 h-6 rounded-full bg-white border border-boomgold/60 text-xs text-aubergine font-bold hover:text-rosemajesty flex items-center justify-center cursor-pointer">+</button>
+              <button onclick="updateQty('${item.id}', 1)" class="w-6 h-6 rounded-full bg-white border border-rosegold/45 text-xs text-aubergine font-bold hover:text-rosegold flex items-center justify-center cursor-pointer">+</button>
             </div>
           </div>
           <div class="text-right space-y-2">
             <p class="text-base text-aubergine font-bold">£${item.price * item.qty}</p>
-            <button onclick="removeFromCart('${item.id}')" class="text-xs text-plumvelvet hover:text-rosemajesty font-medium transition-colors cursor-pointer">
+            <button onclick="removeFromCart('${item.id}')" class="text-[11px] text-plumvelvet hover:text-rosegold font-medium transition-colors cursor-pointer">
               Remove
             </button>
           </div>
@@ -1844,11 +1598,11 @@
         discountRow.classList.add('hidden');
         discountRow.classList.remove('flex');
       }
-      shippingEl.textContent = shipping === 0 ? "Complimentary (Royal Mail Insured)" : `£${shipping.toFixed(2)}`;
+      shippingEl.textContent = shipping === 0 ? "Complimentary (Royal Mail Tracked)" : `£${shipping.toFixed(2)}`;
       totalEl.textContent = `£${total.toFixed(2)}`;
     }
 
-    // 8. Mobile Menu, Newsletter & Toast Notifications
+    // 7. Mobile Menu, Newsletter & Toast Notifications
     function toggleMobileMenu() {
       const menu = document.getElementById('mobile-menu');
       menu.classList.toggle('hidden');
@@ -1866,7 +1620,7 @@
     function showToast(message) {
       const container = document.getElementById('toast-container');
       const toast = document.createElement('div');
-      toast.className = "rococo-gilt-card px-5 py-3 rounded-2xl text-xs text-aubergine font-semibold bg-white shadow-lg transition-all duration-300 transform translate-y-2 opacity-0";
+      toast.className = "atelier-card px-5 py-3 rounded-2xl text-xs text-aubergine font-semibold bg-white shadow-lg transition-all duration-300 transform translate-y-2 opacity-0";
       toast.textContent = message;
       container.appendChild(toast);
 
@@ -1880,60 +1634,8 @@
       }, 3200);
     }
 
-    // 9. Ambient Rose-Pink, Pastel Lavender & 24K Gold Stardust Canvas
-    function initStardustCanvas() {
-      const canvas = document.getElementById('stardust-canvas');
-      const ctx = canvas.getContext('2d');
-      let width, height, particles;
-
-      const colors = ['#f472b6', '#db2777', '#c084fc', '#9333ea', '#d4af37', '#fbbf24'];
-
-      function resize() {
-        width = canvas.width = window.innerWidth;
-        height = canvas.height = window.innerHeight;
-        const count = Math.min(64, Math.floor((width * height) / 20000));
-        particles = Array.from({ length: count }, () => ({
-          x: Math.random() * width,
-          y: Math.random() * height,
-          r: Math.random() * 2.8 + 1.1,
-          vx: (Math.random() - 0.5) * 0.22,
-          vy: -Math.random() * 0.28 - 0.08,
-          alpha: Math.random() * 0.45 + 0.18,
-          pulse: Math.random() * 0.014 + 0.005,
-          color: colors[Math.floor(Math.random() * colors.length)]
-        }));
-      }
-
-      function animate() {
-        ctx.clearRect(0, 0, width, height);
-        for (const p of particles) {
-          p.x += p.vx;
-          p.y += p.vy;
-          p.alpha += p.pulse;
-          if (p.alpha > 0.68 || p.alpha < 0.15) p.pulse *= -1;
-
-          if (p.y < -12) p.y = height + 12;
-          if (p.x < -12) p.x = width + 12;
-          if (p.x > width + 12) p.x = -12;
-
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = p.color;
-          ctx.globalAlpha = Math.max(0, Math.min(1, p.alpha));
-          ctx.fill();
-        }
-        ctx.globalAlpha = 1;
-        requestAnimationFrame(animate);
-      }
-
-      window.addEventListener('resize', resize);
-      resize();
-      animate();
-    }
-
     // Initialize Maison Viviamoure
     window.addEventListener('DOMContentLoaded', () => {
-      initStardustCanvas();
       renderProducts();
       initOracleCards();
       updateCartUI();
