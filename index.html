@@ -17,21 +17,16 @@
         extend: {
           colors: {
             porcelain: '#FFFFFF',
-            ivorysilk: '#FBFDFC',
-            blushmist: '#F7EDF2',
-            lavendermist: '#F1ECF7',
-            sagemist: '#E6F2EC',
-            celadonmist: '#DDF0E7',
-            aubergine: '#1F1B22',
-            plumvelvet: '#534955',
-            rosegold: '#B57284',
-            rosepetal: '#CFA0AE',
-            smokedlavender: '#7B6894',
-            botanicalsage: '#366854',
-            emeraldvelvet: '#285745',
-            celadongreen: '#6E9E89',
-            champagnegold: '#A88A52',
-            antiquegold: '#8C703C',
+            roseivory: '#FDF8FA',
+            blushmist: '#F9EAF0',
+            petalmist: '#F4DCE6',
+            velvetrose: '#B4697E',
+            deepblush: '#984F65',
+            rosepetal: '#D8A2B2',
+            champagnegold: '#AD8E54',
+            antiquegold: '#8E713C',
+            aubergine: '#26171E',
+            plumvelvet: '#604954',
           },
           fontFamily: {
             display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
@@ -43,8 +38,8 @@
           },
           keyframes: {
             pulseSoft: {
-              '0%, 100%': { opacity: '0.6', transform: 'scale(1)' },
-              '50%': { opacity: '0.9', transform: 'scale(1.03)' },
+              '0%, 100%': { opacity: '0.62', transform: 'scale(1)' },
+              '50%': { opacity: '0.92', transform: 'scale(1.03)' },
             },
             shimmerSweep: {
               '0%': { transform: 'translateX(-140%) skewX(-20deg)' },
@@ -57,10 +52,10 @@
   </script>
 
   <style>
-    /* Tactile Cotton Paper & 35mm Film Grain + Crisp Porcelain White Canvas */
+    /* Tactile Cotton Paper & 35mm Film Grain + Crisp Porcelain White & Blush Rose Canvas */
     body {
-      background-color: #FBFDFC;
-      color: #1F1B22;
+      background-color: #FDF8FA;
+      color: #26171E;
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
@@ -76,72 +71,72 @@
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
     }
 
-    /* Airy Porcelain White Canvas with Botanical Sage, Celadon, Rose-Gold & Smoked Lavender Washes */
-    .parisian-gallery-bg {
-      background-color: #FBFDFC;
+    /* Airy Porcelain White Canvas with Parisian Blush-Rose & Champagne-Gold Washes */
+    .parisian-rose-bg {
+      background-color: #FDF8FA;
       background-image:
-        radial-gradient(circle at 12% 8%, rgba(230, 242, 236, 0.95) 0%, transparent 44%),
-        radial-gradient(circle at 86% 10%, rgba(247, 237, 242, 0.9) 0%, transparent 44%),
-        radial-gradient(circle at 50% 28%, rgba(241, 236, 247, 0.85) 0%, transparent 46%),
-        radial-gradient(circle at 84% 58%, rgba(221, 240, 231, 0.88) 0%, transparent 46%),
-        radial-gradient(circle at 16% 78%, rgba(247, 237, 242, 0.82) 0%, transparent 46%);
+        radial-gradient(circle at 12% 8%, rgba(249, 234, 240, 0.96) 0%, transparent 45%),
+        radial-gradient(circle at 88% 12%, rgba(244, 220, 230, 0.85) 0%, transparent 44%),
+        radial-gradient(circle at 50% 28%, rgba(252, 245, 235, 0.8) 0%, transparent 46%),
+        radial-gradient(circle at 84% 62%, rgba(249, 234, 240, 0.92) 0%, transparent 46%),
+        radial-gradient(circle at 16% 78%, rgba(244, 220, 230, 0.84) 0%, transparent 46%);
     }
 
-    /* Double-Hairline Botanical Sage, Rose-Gold & 18K Champagne Gold Filigree Gallery Card */
+    /* Double-Hairline Dusty Rose & 18K Champagne Gold Filigree Gallery Card */
     .atelier-card {
       position: relative;
       background: rgba(255, 255, 255, 0.97);
-      border: 1px solid rgba(54, 104, 84, 0.36);
+      border: 1px solid rgba(180, 105, 126, 0.36);
       box-shadow:
-        0 12px 32px -10px rgba(54, 104, 84, 0.12),
-        0 4px 16px -4px rgba(181, 114, 132, 0.08),
+        0 12px 32px -10px rgba(180, 105, 126, 0.14),
+        0 4px 16px -4px rgba(173, 142, 84, 0.08),
         inset 0 0 0 4px #FFFFFF,
-        inset 0 0 0 5px rgba(168, 138, 82, 0.28);
+        inset 0 0 0 5px rgba(173, 142, 84, 0.28);
       transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .atelier-card:hover {
       background: #FFFFFF;
-      border-color: #366854;
+      border-color: #B4697E;
       transform: translateY(-3px);
       box-shadow:
-        0 20px 44px -10px rgba(54, 104, 84, 0.2),
-        0 8px 24px -4px rgba(181, 114, 132, 0.14),
+        0 20px 44px -10px rgba(180, 105, 126, 0.24),
+        0 8px 24px -4px rgba(173, 142, 84, 0.14),
         inset 0 0 0 4px #FFFFFF,
-        inset 0 0 0 5px rgba(181, 114, 132, 0.42);
+        inset 0 0 0 5px rgba(180, 105, 126, 0.42);
     }
 
-    /* Floating Porcelain-White Navigation Bar with Sage & Rose-Gold Trim */
+    /* Floating Porcelain-White Navigation Bar with Blush Rose Trim */
     .atelier-nav {
       background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(54, 104, 84, 0.25);
+      border-bottom: 1px solid rgba(180, 105, 126, 0.26);
     }
 
-    /* Botanical Emerald x Rose-Gold x Smoked Lavender x Brushed 18K Gold Headline Accent */
-    .text-rose-lavender-gold {
-      background: linear-gradient(125deg, #366854 0%, #B57284 42%, #7B6894 74%, #A88A52 100%);
+    /* Velvet Rose x Brushed 18K Champagne Gold Headline Accent */
+    .text-rose-gold-foil {
+      background: linear-gradient(125deg, #B4697E 0%, #984F65 48%, #AD8E54 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
-    /* Primary CTA Button: Deep Botanical Emerald-Velvet with Brushed Champagne Gold Trim */
+    /* Primary CTA Button: Deep Velvet Rose-Burgundy with Brushed Champagne Gold Border */
     .btn-atelier-primary {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(135deg, #244739 0%, #366854 55%, #284B3D 100%);
-      color: #FAF6F0;
-      border: 1px solid rgba(168, 138, 82, 0.72);
-      box-shadow: 0 10px 24px -6px rgba(36, 71, 57, 0.3);
+      background: linear-gradient(135deg, #8F495E 0%, #B4697E 55%, #984F65 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(173, 142, 84, 0.75);
+      box-shadow: 0 10px 24px -6px rgba(152, 79, 101, 0.34);
       transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .btn-atelier-primary:hover:not(:disabled) {
       transform: translateY(-1.5px);
-      background: linear-gradient(135deg, #366854 0%, #8F5366 55%, #6A5682 100%);
+      background: linear-gradient(135deg, #7B3B4F 0%, #A3586E 55%, #8E713C 100%);
       color: #FFFFFF;
-      border-color: #A88A52;
-      box-shadow: 0 14px 30px -6px rgba(54, 104, 84, 0.34);
+      border-color: #AD8E54;
+      box-shadow: 0 14px 30px -6px rgba(152, 79, 101, 0.42);
     }
     .btn-atelier-primary::after {
       content: '';
@@ -150,33 +145,33 @@
       left: 0;
       width: 40%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
       animation: shimmerSweep 4s infinite;
     }
 
-    /* Secondary CTA Button: Crisp Porcelain White with Botanical Sage & Rose-Gold Hairline */
+    /* Secondary CTA Button: Crisp Porcelain White with Velvet Rose Hairline */
     .btn-atelier-secondary {
       background: #FFFFFF;
-      border: 1px solid rgba(54, 104, 84, 0.42);
-      color: #1F1B22;
+      border: 1px solid rgba(180, 105, 126, 0.45);
+      color: #26171E;
       transition: all 0.25s ease;
     }
     .btn-atelier-secondary:hover {
-      background: #E6F2EC;
-      border-color: #366854;
-      color: #285745;
+      background: #F9EAF0;
+      border-color: #B4697E;
+      color: #984F65;
     }
 
     /* Parisian Gallery Arch Frame */
     .arch-niche {
       border-radius: 9999px 9999px 18px 18px;
-      background: linear-gradient(180deg, #FFFFFF 0%, #FBFDFC 58%, #E6F2EC 100%);
-      border: 1px solid rgba(168, 138, 82, 0.6);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDF8FA 58%, #F9EAF0 100%);
+      border: 1px solid rgba(173, 142, 84, 0.6);
       box-shadow:
-        0 24px 54px -14px rgba(54, 104, 84, 0.22),
-        0 10px 28px -8px rgba(181, 114, 132, 0.14),
+        0 24px 54px -14px rgba(180, 105, 126, 0.24),
+        0 10px 28px -8px rgba(173, 142, 84, 0.14),
         inset 0 0 0 7px #FFFFFF,
-        inset 0 0 0 8px rgba(54, 104, 84, 0.32);
+        inset 0 0 0 8px rgba(180, 105, 126, 0.32);
     }
 
     /* 3D Tarot Card Flip */
@@ -199,51 +194,51 @@
       width: 6px;
     }
     ::-webkit-scrollbar-track {
-      background: #FBFDFC;
+      background: #FDF8FA;
     }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #6E9E89, #CFA0AE, #7B6894, #A88A52);
+      background: linear-gradient(180deg, #D8A2B2, #B4697E, #AD8E54);
       border-radius: 9999px;
     }
   </style>
 </head>
-<body class="parisian-gallery-bg min-h-screen relative selection:bg-botanicalsage selection:text-white">
+<body class="parisian-rose-bg min-h-screen relative selection:bg-velvetrose selection:text-white">
 
   <!-- Tactile 35mm Film & Cotton Paper Micro-Grain Overlay -->
   <div class="film-grain-overlay"></div>
 
-  <!-- Soft Botanical Sage, Celadon, Rose-Gold & Smoked Lavender Aurora Halos -->
-  <div class="fixed top-[-8%] left-[-6%] w-[540px] h-[540px] rounded-full bg-[#E6F2EC] blur-[130px] pointer-events-none animate-pulse-soft z-0"></div>
-  <div class="fixed top-[18%] right-[-8%] w-[500px] h-[500px] rounded-full bg-[#F7EDF2] blur-[135px] pointer-events-none animate-pulse-soft z-0"></div>
-  <div class="fixed bottom-[-10%] left-[26%] w-[560px] h-[560px] rounded-full bg-[#DDF0E7]/85 blur-[140px] pointer-events-none animate-pulse-soft z-0"></div>
+  <!-- Soft Blush-Rose & Warm Champagne Aurora Halos -->
+  <div class="fixed top-[-8%] left-[-6%] w-[540px] h-[540px] rounded-full bg-[#F9EAF0] blur-[130px] pointer-events-none animate-pulse-soft z-0"></div>
+  <div class="fixed top-[18%] right-[-8%] w-[500px] h-[500px] rounded-full bg-[#F4DCE6]/85 blur-[135px] pointer-events-none animate-pulse-soft z-0"></div>
+  <div class="fixed bottom-[-10%] left-[26%] w-[560px] h-[560px] rounded-full bg-[#F9EAF0]/90 blur-[140px] pointer-events-none animate-pulse-soft z-0"></div>
 
   <!-- Toast Notification Container -->
   <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 pointer-events-none"></div>
 
-  <!-- ==================== 1. TOP SAGE, ROSE-GOLD & LAVENDER ANNOUNCEMENT BAR ==================== -->
-  <div class="fixed top-0 inset-x-0 z-50 bg-gradient-to-r from-[#E6F2EC] via-[#FFFFFF] to-[#F7EDF2] border-b border-botanicalsage/25 text-aubergine py-2 px-4 text-center">
+  <!-- ==================== 1. TOP BLUSH-ROSE & CHAMPAGNE ANNOUNCEMENT BAR ==================== -->
+  <div class="fixed top-0 inset-x-0 z-50 bg-gradient-to-r from-[#F9EAF0] via-[#FFFFFF] to-[#F9EAF0] border-b border-velvetrose/25 text-aubergine py-2 px-4 text-center">
     <p class="text-[11px] sm:text-xs font-medium tracking-wide text-aubergine truncate">
-      Complimentary UK Tracked Delivery &amp; Velvet Coffret on Orders Over £65 · Code:
-      <span class="text-botanicalsage font-bold bg-white px-2.5 py-0.5 rounded-full border border-champagnegold/55 mx-1">VIVIAMOURE15</span>
+      Complimentary UK Tracked Delivery &amp; Blush-Velvet Coffret on Orders Over £65 · Code:
+      <span class="text-deepblush font-bold bg-white px-2.5 py-0.5 rounded-full border border-champagnegold/55 mx-1">VIVIAMOURE15</span>
       for 15% Off · Dispatched from London, UK
     </p>
   </div>
 
-  <!-- ==================== 2. FLOATING PORCELAIN & BOTANICAL SAGE HEADER ==================== -->
+  <!-- ==================== 2. FLOATING PORCELAIN & BLUSH-ROSE HEADER ==================== -->
   <header class="fixed top-[33px] inset-x-0 z-40 atelier-nav transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
       <!-- Brand Emblem: MAISON VIVIAMOURE -->
       <a href="#" class="flex items-center gap-3.5 group">
-        <div class="w-11 h-11 rounded-full bg-gradient-to-br from-white via-[#E6F2EC] to-[#F7EDF2] border border-champagnegold/80 flex items-center justify-center relative shadow-xs group-hover:border-botanicalsage transition-all">
+        <div class="w-11 h-11 rounded-full bg-gradient-to-br from-white via-[#F9EAF0] to-[#F4DCE6] border border-champagnegold/80 flex items-center justify-center relative shadow-xs group-hover:border-velvetrose transition-all">
           <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none">
-            <path d="M7 22L5 11L11.5 16L16 8L20.5 16L27 11L25 22H7Z" fill="url(#viviamoureSageGoldCrown)" stroke="#8C703C" stroke-width="1.1" stroke-linejoin="round"/>
-            <rect x="7" y="24" width="18" height="2" rx="1" fill="#366854"/>
-            <circle cx="16" cy="5.2" r="1.6" fill="#B57284"/>
+            <path d="M7 22L5 11L11.5 16L16 8L20.5 16L27 11L25 22H7Z" fill="url(#viviamoureBlushGoldCrown)" stroke="#8E713C" stroke-width="1.1" stroke-linejoin="round"/>
+            <rect x="7" y="24" width="18" height="2" rx="1" fill="#B4697E"/>
+            <circle cx="16" cy="5.2" r="1.6" fill="#AD8E54"/>
             <defs>
-              <linearGradient id="viviamoureSageGoldCrown" x1="5" y1="8" x2="27" y2="22" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#E6F2EC"/>
-                <stop offset="50%" stop-color="#CFA0AE"/>
-                <stop offset="100%" stop-color="#D6BE8A"/>
+              <linearGradient id="viviamoureBlushGoldCrown" x1="5" y1="8" x2="27" y2="22" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F9EAF0"/>
+                <stop offset="50%" stop-color="#D8A2B2"/>
+                <stop offset="100%" stop-color="#DEC692"/>
               </linearGradient>
             </defs>
           </svg>
@@ -252,7 +247,7 @@
           <span class="font-display text-xl sm:text-2xl tracking-[0.06em] font-semibold text-aubergine leading-none block">
             MAISON VIVIAMOURE
           </span>
-          <span class="text-[10px] tracking-[0.2em] text-botanicalsage font-semibold uppercase block mt-1">
+          <span class="text-[10px] tracking-[0.2em] text-velvetrose font-semibold uppercase block mt-1">
             Demi-Fine Crystal Joaillerie · Paris &amp; London
           </span>
         </div>
@@ -260,24 +255,24 @@
 
       <!-- Navigation Links -->
       <nav class="hidden lg:flex items-center gap-9 text-xs tracking-[0.12em] uppercase text-plumvelvet font-semibold">
-        <a href="#collection" class="hover:text-botanicalsage transition-colors py-2">La Collection</a>
-        <a href="#oracle" class="hover:text-rosegold transition-colors py-2">L’Oracle des Cristaux</a>
-        <a href="#provenance" class="hover:text-smokedlavender transition-colors py-2">Savoir-Faire</a>
+        <a href="#collection" class="hover:text-deepblush transition-colors py-2">La Collection</a>
+        <a href="#oracle" class="hover:text-velvetrose transition-colors py-2">L’Oracle des Cristaux</a>
+        <a href="#provenance" class="hover:text-antiquegold transition-colors py-2">Savoir-Faire</a>
       </nav>
 
       <!-- Interactive Le Coffret Bag Button -->
       <div class="flex items-center gap-3">
         <button onclick="openCheckoutDrawer(1)" class="btn-atelier-primary relative flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase cursor-pointer" aria-label="Open Le Coffret Bag">
-          <svg class="w-4 h-4 text-[#C6E3D5]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 text-pink-100" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z" />
           </svg>
           <span>Le Coffret</span>
-          <span id="cart-badge" class="min-w-[20px] h-5 px-1.5 rounded-full bg-rosegold text-white text-[11px] font-bold flex items-center justify-center">
+          <span id="cart-badge" class="min-w-[20px] h-5 px-1.5 rounded-full bg-white text-deepblush text-[11px] font-bold flex items-center justify-center">
             0
           </span>
         </button>
 
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-full btn-atelier-secondary text-botanicalsage" aria-label="Toggle Menu">
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-full btn-atelier-secondary text-velvetrose" aria-label="Toggle Menu">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
           </svg>
@@ -286,32 +281,32 @@
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden lg:hidden px-6 pb-5 pt-3 border-t border-botanicalsage/20 bg-white/98 backdrop-blur-xl space-y-3 text-xs tracking-wider uppercase font-semibold">
-      <a href="#collection" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-botanicalsage">La Collection</a>
-      <a href="#oracle" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-rosegold">L’Oracle des Cristaux</a>
-      <a href="#provenance" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-smokedlavender">Savoir-Faire</a>
+    <div id="mobile-menu" class="hidden lg:hidden px-6 pb-5 pt-3 border-t border-velvetrose/20 bg-white/98 backdrop-blur-xl space-y-3 text-xs tracking-wider uppercase font-semibold">
+      <a href="#collection" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-deepblush">La Collection</a>
+      <a href="#oracle" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-velvetrose">L’Oracle des Cristaux</a>
+      <a href="#provenance" onclick="toggleMobileMenu()" class="block py-2 text-aubergine hover:text-antiquegold">Savoir-Faire</a>
     </div>
   </header>
 
-  <!-- ==================== 3. EDITORIAL HERO SECTION (PORCELAIN WHITE, SAGE GREEN, ROSE-GOLD & LAVENDER) ==================== -->
+  <!-- ==================== 3. EDITORIAL HERO SECTION (PORCELAIN WHITE, BLUSH ROSE & 18K CHAMPAGNE GOLD) ==================== -->
   <section class="relative pt-36 pb-20 sm:pt-44 sm:pb-24 px-4 sm:px-8 max-w-7xl mx-auto z-10">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
       
       <!-- Left Column: Editorial Story & CTAs -->
       <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-botanicalsage/40 shadow-2xs">
-          <span class="w-1.5 h-1.5 rounded-full bg-botanicalsage"></span>
-          <span class="text-[11px] text-botanicalsage font-semibold tracking-[0.18em] uppercase">
-            Botanical &amp; Mineral Atelier · London &amp; Paris
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-velvetrose/40 shadow-2xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-velvetrose"></span>
+          <span class="text-[11px] text-deepblush font-semibold tracking-[0.18em] uppercase">
+            Parisian Rose Atelier · Curated &amp; Dispatched in London
           </span>
         </div>
 
         <h1 class="font-display text-4xl sm:text-6xl lg:text-[64px] font-semibold leading-[1.08] tracking-tight text-aubergine">
-          Tactile Crystal Talismans in <span class="italic font-normal text-rose-lavender-gold">Sage, Rose, Lavender &amp; Gold</span>
+          Tactile Crystal Talismans in <span class="italic font-normal text-rose-gold-foil">Blush Rose &amp; 18K Gold</span>
         </h1>
 
         <p class="text-sm sm:text-base text-plumvelvet max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
-          Hand-strung Ethiopian opal bracelets, crackle rose quartz, 14K gold wire-wrapped raw quartz points, and astrological divination dice—curated for serene daily ritual and housed in our signature sage-silk and blush-velvet London coffret.
+          Hand-strung crackle rose quartz, luminous Ethiopian opal bracelets, 14K gold wire-wrapped raw quartz points, and astrological divination dice—curated for quiet daily ritual and housed in our signature blush-velvet London coffret.
         </p>
 
         <!-- Dual CTAs -->
@@ -320,24 +315,24 @@
             Explore La Collection
           </a>
           <a href="#oracle" class="btn-atelier-secondary w-full sm:w-auto px-8 py-4 rounded-full font-semibold text-xs tracking-[0.14em] uppercase flex items-center justify-center gap-2">
-            <span class="text-botanicalsage">✦</span> <span>Consult Crystal Oracle</span>
+            <span class="text-velvetrose">✦</span> <span>Consult Crystal Oracle</span>
           </a>
         </div>
 
         <!-- 3 Refined Atelier Pillars -->
-        <div class="pt-7 border-t border-botanicalsage/25 max-w-xl mx-auto lg:mx-0">
+        <div class="pt-7 border-t border-velvetrose/25 max-w-xl mx-auto lg:mx-0">
           <div class="grid grid-cols-3 gap-4">
-            <div class="p-3.5 rounded-xl bg-white/95 border border-botanicalsage/30 text-center lg:text-left">
+            <div class="p-3.5 rounded-xl bg-white/95 border border-velvetrose/30 text-center lg:text-left">
               <p class="font-display text-lg font-bold text-aubergine">14K Gold &amp; Natural</p>
-              <p class="text-[11px] text-botanicalsage font-medium mt-0.5">Hand-Selected Gem Beads</p>
+              <p class="text-[11px] text-velvetrose font-medium mt-0.5">Hand-Selected Gem Beads</p>
             </div>
-            <div class="p-3.5 rounded-xl bg-white/95 border border-rosegold/30 text-center lg:text-left">
+            <div class="p-3.5 rounded-xl bg-white/95 border border-champagnegold/35 text-center lg:text-left">
               <p class="font-display text-lg font-bold text-aubergine">Velvet Coffret</p>
-              <p class="text-[11px] text-rosegold font-medium mt-0.5">Complimentary Over £65</p>
+              <p class="text-[11px] text-antiquegold font-medium mt-0.5">Complimentary Over £65</p>
             </div>
-            <div class="p-3.5 rounded-xl bg-white/95 border border-smokedlavender/30 text-center lg:text-left">
+            <div class="p-3.5 rounded-xl bg-white/95 border border-velvetrose/30 text-center lg:text-left">
               <p class="font-display text-lg font-bold text-aubergine">London Dispatch</p>
-              <p class="text-[11px] text-smokedlavender font-medium mt-0.5">Royal Mail Tracked UK</p>
+              <p class="text-[11px] text-deepblush font-medium mt-0.5">Royal Mail Tracked UK</p>
             </div>
           </div>
         </div>
@@ -347,17 +342,17 @@
       <div class="lg:col-span-5 flex items-center justify-center relative">
         <div class="relative w-[320px] h-[410px] sm:w-[385px] sm:h-[485px] flex items-center justify-center">
           
-          <!-- Top-Left Botanical Sage Pill -->
-          <div class="absolute -left-3 sm:-left-6 top-12 z-30 px-4 py-2 rounded-full bg-white/95 border border-botanicalsage/45 shadow-sm">
-            <span class="text-[10px] font-semibold text-botanicalsage tracking-[0.14em] uppercase block">
-              ✦ Botanical Sage &amp; 14K Gold
+          <!-- Top-Left Blush Rose Pill -->
+          <div class="absolute -left-3 sm:-left-6 top-12 z-30 px-4 py-2 rounded-full bg-white/95 border border-velvetrose/45 shadow-sm">
+            <span class="text-[10px] font-semibold text-deepblush tracking-[0.14em] uppercase block">
+              ✦ Blush Rose &amp; 14K Gold
             </span>
           </div>
 
-          <!-- Bottom-Right Rose & Lavender Pill -->
-          <div class="absolute -right-3 sm:-right-6 bottom-14 z-30 px-4 py-2 rounded-full bg-white/95 border border-rosegold/45 shadow-sm">
-            <span class="text-[10px] font-semibold text-rosegold tracking-[0.14em] uppercase block">
-              ◈ Sage · Rose · Lavender · Gold
+          <!-- Bottom-Right Champagne Gold Pill -->
+          <div class="absolute -right-3 sm:-right-6 bottom-14 z-30 px-4 py-2 rounded-full bg-white/95 border border-champagnegold/50 shadow-sm">
+            <span class="text-[10px] font-semibold text-antiquegold tracking-[0.14em] uppercase block">
+              ◈ Porcelain · Rose · 18K Gold
             </span>
           </div>
 
@@ -365,14 +360,14 @@
           <div class="arch-niche w-full h-full p-5 flex flex-col items-center justify-between relative overflow-hidden">
             <div class="w-full h-full rounded-t-full rounded-b-xl overflow-hidden relative bg-white border border-champagnegold/35">
               <img
-                src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85"
-                alt="Maison Viviamoure Natural Crystal Bracelet & Gold Charms"
+                src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=85"
+                alt="Maison Viviamoure Rose Quartz Crystal Bracelet & Gold Charms"
                 class="w-full h-full object-cover object-center scale-105 hover:scale-110 transition-transform duration-700"
               />
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1F1B22]/45 via-transparent to-[#E6F2EC]/25"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-[#26171E]/45 via-transparent to-[#F9EAF0]/25"></div>
               <div class="absolute bottom-4 inset-x-4 text-center text-white">
-                <p class="font-display italic text-xl tracking-wide">Jardin de Cristaux · London</p>
-                <p class="text-[10px] uppercase tracking-[0.2em] text-emerald-100 mt-0.5">Natural Gemstones &amp; Ritual Objects</p>
+                <p class="font-display italic text-xl tracking-wide">Salon Rose · London</p>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-rose-100 mt-0.5">Natural Gemstones &amp; Ritual Objects</p>
               </div>
             </div>
           </div>
@@ -381,26 +376,26 @@
     </div>
   </section>
 
-  <!-- ==================== SAGE GREEN, ROSE-GOLD & LAVENDER HAIRLINE DIVIDER ==================== -->
+  <!-- ==================== BLUSH-ROSE & CHAMPAGNE GOLD HAIRLINE DIVIDER ==================== -->
   <div class="max-w-5xl mx-auto px-6 py-2 flex items-center justify-center gap-4 relative z-10">
-    <div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-botanicalsage/60 to-champagnegold/70"></div>
-    <span class="text-[11px] tracking-[0.22em] text-botanicalsage font-semibold uppercase px-4 py-1 rounded-full bg-white border border-botanicalsage/35">
+    <div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-velvetrose/60 to-champagnegold/70"></div>
+    <span class="text-[11px] tracking-[0.22em] text-deepblush font-semibold uppercase px-4 py-1 rounded-full bg-white border border-velvetrose/35">
       ✦ La Collection Demi-Fine ✦
     </span>
-    <div class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-rosegold/55 to-smokedlavender/60"></div>
+    <div class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-velvetrose/60 to-champagnegold/70"></div>
   </div>
 
   <!-- ==================== 4. CURATED COLLECTION (YOUR SOURCED LINEUP) ==================== -->
   <section id="collection" class="relative py-16 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto z-10">
     <div class="text-center max-w-2xl mx-auto space-y-3 mb-12">
-      <p class="text-[11px] tracking-[0.22em] text-botanicalsage uppercase font-semibold">
+      <p class="text-[11px] tracking-[0.22em] text-velvetrose uppercase font-semibold">
         Curated Selection · Dispatched from London, UK
       </p>
       <h2 class="font-display text-3xl sm:text-5xl font-semibold text-aubergine">
-        Crystal Bracelets, Pendants &amp; <span class="italic font-normal text-rose-lavender-gold">Ritual Objects</span>
+        Crystal Bracelets, Pendants &amp; <span class="italic font-normal text-rose-gold-foil">Ritual Objects</span>
       </h2>
       <p class="text-sm text-plumvelvet">
-        Each piece is cleansed, paired with a cotton-vellum meaning card, and presented in a sage-silk &amp; blush-velvet pouch. Spend £65 or more for complimentary UK tracked delivery &amp; our keepsake gift coffret.
+        Each piece is cleansed, paired with a cotton-vellum meaning card, and presented in a blush-velvet pouch. Spend £65 or more for complimentary UK tracked delivery &amp; our keepsake gift coffret.
       </p>
     </div>
 
@@ -429,18 +424,18 @@
   <!-- ==================== 5. INTERACTIVE "L'ORACLE DES CRISTAUX" ==================== -->
   <section id="oracle" class="relative py-20 px-4 sm:px-8 max-w-6xl mx-auto z-10">
     <div class="atelier-card rounded-[2rem] p-8 sm:p-14 relative overflow-hidden bg-white">
-      <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#E6F2EC] blur-3xl pointer-events-none"></div>
-      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-[#F7EDF2] blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#F9EAF0] blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-[#F4DCE6]/80 blur-3xl pointer-events-none"></div>
 
       <div class="text-center max-w-2xl mx-auto space-y-3 mb-12 relative z-10">
-        <span class="inline-block px-4 py-1 rounded-full bg-gradient-to-r from-[#E6F2EC] via-white to-[#F7EDF2] border border-botanicalsage/40 text-[11px] text-botanicalsage font-semibold tracking-[0.18em] uppercase">
+        <span class="inline-block px-4 py-1 rounded-full bg-gradient-to-r from-[#F9EAF0] via-white to-[#F9EAF0] border border-velvetrose/40 text-[11px] text-deepblush font-semibold tracking-[0.18em] uppercase">
           L’Oracle des Cristaux · Daily Intention Draw
         </span>
         <h2 class="font-display text-3xl sm:text-5xl font-semibold text-aubergine">
-          Consult The <span class="italic font-normal text-rose-lavender-gold">Atelier Crystal Oracle</span>
+          Consult The <span class="italic font-normal text-rose-gold-foil">Atelier Crystal Oracle</span>
         </h2>
         <p class="text-sm text-plumvelvet leading-relaxed">
-          Pause for a breath, hold your current intention in mind, and select one of the three botanical sage, rose-gold &amp; lavender cards below to reveal your aligned daily talisman.
+          Pause for a breath, hold your current intention in mind, and select one of the three blush-rose &amp; 18K gold cards below to reveal your aligned daily talisman.
         </p>
       </div>
 
@@ -462,27 +457,27 @@
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
       <!-- Left Editorial Provenance -->
       <div class="lg:col-span-6 space-y-6">
-        <p class="text-[11px] tracking-[0.22em] text-botanicalsage uppercase font-semibold">
+        <p class="text-[11px] tracking-[0.22em] text-velvetrose uppercase font-semibold">
           Savoir-Faire · London &amp; Paris
         </p>
         <h2 class="font-display text-3xl sm:text-5xl font-semibold text-aubergine leading-tight">
-          Thoughtful Gemstones.<br/><span class="italic font-normal text-rose-lavender-gold">Elevated Daily Ritual.</span>
+          Thoughtful Gemstones.<br/><span class="italic font-normal text-rose-gold-foil">Elevated Daily Ritual.</span>
         </h2>
         <p class="text-sm text-plumvelvet leading-relaxed">
-          Every bracelet, wire-wrapped quartz point, astrological die, and botanical tea-light candle is inspected by hand in our London studio. We pair natural mineral beauty with sage-emerald, rose-gold, and lavender-silk presentation so every parcel feels like a personal gift.
+          Every bracelet, wire-wrapped quartz point, astrological die, and botanical tea-light candle is inspected by hand in our London studio. We pair natural mineral beauty with blush-rose silk and champagne-gold presentation so every parcel feels like a personal gift.
         </p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
           <div class="atelier-card p-5 rounded-2xl space-y-2">
-            <div class="text-xs text-botanicalsage font-bold uppercase tracking-wider flex items-center gap-2">
+            <div class="text-xs text-deepblush font-bold uppercase tracking-wider flex items-center gap-2">
               <span>✦</span> <span>14K Gold &amp; Natural Stone</span>
             </div>
             <p class="text-xs text-plumvelvet leading-relaxed">
-              Selected for natural translucency, chatoyancy, and soothing botanical mineral hues.
+              Selected for natural translucency, chatoyancy, and soothing blush-pastel mineral hues.
             </p>
           </div>
           <div class="atelier-card p-5 rounded-2xl space-y-2">
-            <div class="text-xs text-rosegold font-bold uppercase tracking-wider flex items-center gap-2">
+            <div class="text-xs text-antiquegold font-bold uppercase tracking-wider flex items-center gap-2">
               <span>◈</span> <span>Gift-Ready Velvet Coffret</span>
             </div>
             <p class="text-xs text-plumvelvet leading-relaxed">
@@ -494,30 +489,30 @@
 
       <!-- Right Care & Cleansing Guide -->
       <div class="lg:col-span-6 atelier-card rounded-3xl p-8 sm:p-10 space-y-6 bg-white">
-        <div class="flex items-center justify-between border-b border-botanicalsage/25 pb-4">
+        <div class="flex items-center justify-between border-b border-velvetrose/25 pb-4">
           <h3 class="font-display text-2xl sm:text-3xl text-aubergine font-semibold">Crystal Care &amp; Ritual</h3>
-          <span class="text-xs text-botanicalsage font-semibold bg-[#E6F2EC] border border-botanicalsage/35 px-3.5 py-1 rounded-full">
+          <span class="text-xs text-deepblush font-semibold bg-[#F9EAF0] border border-velvetrose/35 px-3.5 py-1 rounded-full">
             Atelier Guide
           </span>
         </div>
 
         <ul class="space-y-5 text-sm">
           <li class="flex items-start gap-4">
-            <span class="w-8 h-8 rounded-full bg-[#E6F2EC] border border-botanicalsage/40 text-botanicalsage flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">01</span>
+            <span class="w-8 h-8 rounded-full bg-[#F9EAF0] border border-velvetrose/40 text-deepblush flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">01</span>
             <div>
               <p class="text-aubergine font-bold">Gentle Moonlight &amp; Selenite Cleansing</p>
-              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Rest your opals, rose quartz, and cat’s eye beads beside a windowsill overnight to refresh their natural luminosity.</p>
+              <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Rest your rose quartz, opals, and cat’s eye beads beside a windowsill overnight to refresh their natural luminosity.</p>
             </div>
           </li>
           <li class="flex items-start gap-4">
-            <span class="w-8 h-8 rounded-full bg-[#F7EDF2] border border-rosegold/40 text-rosegold flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">02</span>
+            <span class="w-8 h-8 rounded-full bg-[#F9EAF0] border border-champagnegold/45 text-antiquegold flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">02</span>
             <div>
               <p class="text-aubergine font-bold">Preserve 14K Gold Vermeil Detailing</p>
               <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Remove bracelets before bathing or applying perfume, and polish gold charms gently with the included micro-suede cloth.</p>
             </div>
           </li>
           <li class="flex items-start gap-4">
-            <span class="w-8 h-8 rounded-full bg-[#F1ECF7] border border-smokedlavender/40 text-smokedlavender flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">03</span>
+            <span class="w-8 h-8 rounded-full bg-[#F9EAF0] border border-velvetrose/40 text-deepblush flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">03</span>
             <div>
               <p class="text-aubergine font-bold">Botanical Candle &amp; Zodiac Dice Intention</p>
               <p class="text-xs text-plumvelvet mt-1 leading-relaxed">Light a crystal-infused herb tea light for 20 minutes while rolling your 12-sided zodiac dice for reflective journaling.</p>
@@ -528,36 +523,36 @@
     </div>
   </section>
 
-  <!-- ==================== 7. PORCELAIN & BOTANICAL SAGE FOOTER ==================== -->
-  <footer class="relative border-t border-botanicalsage/25 bg-white pt-16 pb-12 px-4 sm:px-8 z-10 mt-12">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-botanicalsage/20">
+  <!-- ==================== 7. PORCELAIN & BLUSH-ROSE FOOTER ==================== -->
+  <footer class="relative border-t border-velvetrose/25 bg-white pt-16 pb-12 px-4 sm:px-8 z-10 mt-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-velvetrose/20">
       <div class="md:col-span-5 space-y-4">
         <div>
           <span class="font-display text-2xl font-semibold tracking-wide text-aubergine block">MAISON VIVIAMOURE</span>
-          <span class="text-[10px] tracking-[0.2em] text-botanicalsage font-semibold uppercase">Demi-Fine Crystal Joaillerie · London, UK</span>
+          <span class="text-[10px] tracking-[0.2em] text-velvetrose font-semibold uppercase">Demi-Fine Crystal Joaillerie · London, UK</span>
         </div>
         <p class="text-xs text-plumvelvet leading-relaxed max-w-sm">
           Tactile crystal bracelets, 14K gold wire-wrapped pendants, astrological dice, and botanical ritual candles curated for modern serenity and thoughtful gifting.
         </p>
         <p class="text-xs text-aubergine font-medium">
-          Welcome Privilege: <span class="bg-[#E6F2EC] px-2.5 py-0.5 rounded-full border border-botanicalsage/45 text-botanicalsage font-bold">VIVIAMOURE15</span> (15% Off)
+          Welcome Privilege: <span class="bg-[#F9EAF0] px-2.5 py-0.5 rounded-full border border-velvetrose/45 text-deepblush font-bold">VIVIAMOURE15</span> (15% Off)
         </p>
       </div>
 
       <div class="md:col-span-3 space-y-3 text-xs">
-        <p class="text-xs text-botanicalsage font-bold uppercase tracking-wider">Navigation</p>
+        <p class="text-xs text-deepblush font-bold uppercase tracking-wider">Navigation</p>
         <ul class="space-y-2.5 text-plumvelvet font-medium">
-          <li><a href="#collection" class="hover:text-botanicalsage transition-colors">La Collection Demi-Fine</a></li>
-          <li><a href="#oracle" class="hover:text-rosegold transition-colors">L’Oracle des Cristaux</a></li>
-          <li><a href="#provenance" class="hover:text-smokedlavender transition-colors">Savoir-Faire &amp; Care</a></li>
+          <li><a href="#collection" class="hover:text-deepblush transition-colors">La Collection Demi-Fine</a></li>
+          <li><a href="#oracle" class="hover:text-velvetrose transition-colors">L’Oracle des Cristaux</a></li>
+          <li><a href="#provenance" class="hover:text-antiquegold transition-colors">Savoir-Faire &amp; Care</a></li>
         </ul>
       </div>
 
       <div class="md:col-span-4 space-y-3">
-        <p class="text-xs text-rosegold font-bold uppercase tracking-wider">Join Le Cercle Viviamoure</p>
+        <p class="text-xs text-deepblush font-bold uppercase tracking-wider">Join Le Cercle Viviamoure</p>
         <p class="text-xs text-plumvelvet">Receive early access to small-batch London restocks and 15% off your first order.</p>
         <form onsubmit="handleSubscribe(event)" class="flex gap-2 pt-1">
-          <input type="email" id="subscribe-email" required placeholder="Enter your email address..." class="flex-1 px-4 py-2.5 rounded-full bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-botanicalsage" />
+          <input type="email" id="subscribe-email" required placeholder="Enter your email address..." class="flex-1 px-4 py-2.5 rounded-full bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-velvetrose" />
           <button type="submit" class="btn-atelier-primary px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer shrink-0">
             Join
           </button>
@@ -574,7 +569,7 @@
   <!-- ==================== MODAL 1: SPECIMEN DOSSIER MODAL ("DETAILS") ==================== -->
   <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-aubergine/35 backdrop-blur-md">
     <div class="atelier-card max-w-2xl w-full rounded-[2rem] overflow-hidden relative bg-white shadow-2xl">
-      <button onclick="closeProductModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-botanicalsage/50 flex items-center justify-center text-aubergine hover:text-botanicalsage font-bold z-20 cursor-pointer" aria-label="Close Details Modal">
+      <button onclick="closeProductModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-velvetrose/50 flex items-center justify-center text-aubergine hover:text-deepblush font-bold z-20 cursor-pointer" aria-label="Close Details Modal">
         ✕
       </button>
       <div id="modal-body" class="grid grid-cols-1 md:grid-cols-2">
@@ -585,48 +580,48 @@
 
   <!-- ==================== DRAWER 2: 3-STEP GUIDED BAG & CHECKOUT DRAWER ("LE PANIER PRÉCIEUX") ==================== -->
   <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 z-50 hidden bg-aubergine/30 backdrop-blur-xs transition-opacity"></div>
-  <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white border-l border-botanicalsage/40 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
+  <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white border-l border-velvetrose/40 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
     
     <!-- Drawer Header -->
-    <div class="px-6 py-4 border-b border-botanicalsage/25 flex items-center justify-between bg-gradient-to-r from-white via-[#E6F2EC]/55 to-[#F7EDF2]/55">
+    <div class="px-6 py-4 border-b border-velvetrose/25 flex items-center justify-between bg-gradient-to-r from-white via-[#F9EAF0]/65 to-white">
       <div>
         <div class="flex items-center gap-2">
           <h3 class="font-display text-2xl text-aubergine font-semibold leading-tight">Le Panier Précieux</h3>
-          <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-[#E6F2EC] border border-botanicalsage/40 text-botanicalsage font-bold">London UK</span>
+          <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-[#F9EAF0] border border-velvetrose/40 text-deepblush font-bold">London UK</span>
         </div>
         <p class="text-xs text-plumvelvet font-medium">Free UK Tracked Delivery &amp; Velvet Coffret over £65</p>
       </div>
-      <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white border border-botanicalsage/45 flex items-center justify-center text-aubergine hover:text-botanicalsage font-bold cursor-pointer">
+      <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white border border-velvetrose/45 flex items-center justify-center text-aubergine hover:text-deepblush font-bold cursor-pointer">
         ✕
       </button>
     </div>
 
     <!-- Clear 3-Step Visual Stepper: 1. Bag -> 2. Delivery -> 3. Payment -->
-    <div id="checkout-stepper" class="px-6 py-3 bg-white border-b border-botanicalsage/20">
+    <div id="checkout-stepper" class="px-6 py-3 bg-white border-b border-velvetrose/20">
       <div class="flex items-center justify-between text-xs font-semibold">
         <!-- Step 1 -->
         <button type="button" onclick="goToCheckoutStep(1)" id="step-tab-1" class="flex items-center gap-1.5 text-aubergine cursor-pointer">
-          <span id="step-circle-1" class="w-5 h-5 rounded-full bg-botanicalsage text-white text-[11px] font-bold flex items-center justify-center">1</span>
+          <span id="step-circle-1" class="w-5 h-5 rounded-full bg-velvetrose text-white text-[11px] font-bold flex items-center justify-center">1</span>
           <span>1. Bag</span>
         </button>
 
-        <div id="step-line-1" class="flex-1 h-[2px] mx-2 bg-[#E6F2EC] rounded-full overflow-hidden">
-          <div id="step-fill-1" class="h-full w-0 bg-gradient-to-r from-botanicalsage via-rosegold to-champagnegold transition-all duration-300"></div>
+        <div id="step-line-1" class="flex-1 h-[2px] mx-2 bg-[#F9EAF0] rounded-full overflow-hidden">
+          <div id="step-fill-1" class="h-full w-0 bg-gradient-to-r from-velvetrose via-deepblush to-champagnegold transition-all duration-300"></div>
         </div>
 
         <!-- Step 2 -->
         <button type="button" onclick="goToCheckoutStep(2)" id="step-tab-2" class="flex items-center gap-1.5 text-plumvelvet/60 cursor-pointer">
-          <span id="step-circle-2" class="w-5 h-5 rounded-full bg-[#E6F2EC] text-plumvelvet text-[11px] font-bold flex items-center justify-center">2</span>
+          <span id="step-circle-2" class="w-5 h-5 rounded-full bg-[#F9EAF0] text-plumvelvet text-[11px] font-bold flex items-center justify-center">2</span>
           <span>2. Delivery</span>
         </button>
 
-        <div id="step-line-2" class="flex-1 h-[2px] mx-2 bg-[#E6F2EC] rounded-full overflow-hidden">
-          <div id="step-fill-2" class="h-full w-0 bg-gradient-to-r from-botanicalsage via-rosegold to-champagnegold transition-all duration-300"></div>
+        <div id="step-line-2" class="flex-1 h-[2px] mx-2 bg-[#F9EAF0] rounded-full overflow-hidden">
+          <div id="step-fill-2" class="h-full w-0 bg-gradient-to-r from-velvetrose via-deepblush to-champagnegold transition-all duration-300"></div>
         </div>
 
         <!-- Step 3 -->
         <button type="button" onclick="goToCheckoutStep(3)" id="step-tab-3" class="flex items-center gap-1.5 text-plumvelvet/60 cursor-pointer">
-          <span id="step-circle-3" class="w-5 h-5 rounded-full bg-[#E6F2EC] text-plumvelvet text-[11px] font-bold flex items-center justify-center">3</span>
+          <span id="step-circle-3" class="w-5 h-5 rounded-full bg-[#F9EAF0] text-plumvelvet text-[11px] font-bold flex items-center justify-center">3</span>
           <span>3. Payment</span>
         </button>
       </div>
@@ -635,12 +630,12 @@
     <!-- ==================== STEP 1: BAG, FREE COFFRET + UK DELIVERY BAR & PROMO ==================== -->
     <div id="checkout-view-1" class="flex-1 flex flex-col overflow-hidden bg-white">
       <!-- Live Free-Gift + Free UK Delivery Progress Bar (£65 Threshold) -->
-      <div class="px-6 py-3 bg-[#FBFDFC] border-b border-botanicalsage/20 shrink-0">
+      <div class="px-6 py-3 bg-[#FDF8FA] border-b border-velvetrose/20 shrink-0">
         <p id="gift-progress-text" class="text-xs text-aubergine font-medium mb-1.5 text-center">
-          Add £65 more to unlock <span class="text-botanicalsage font-bold">Complimentary Velvet Coffret + Free UK Delivery</span>
+          Add £65 more to unlock <span class="text-deepblush font-bold">Complimentary Velvet Coffret + Free UK Delivery</span>
         </p>
-        <div class="w-full h-2 rounded-full bg-[#E6F2EC] overflow-hidden border border-botanicalsage/30">
-          <div id="gift-progress-bar" class="h-full bg-gradient-to-r from-botanicalsage via-rosegold to-smokedlavender transition-all duration-500 rounded-full" style="width: 0%"></div>
+        <div class="w-full h-2 rounded-full bg-[#F9EAF0] overflow-hidden border border-velvetrose/30">
+          <div id="gift-progress-bar" class="h-full bg-gradient-to-r from-velvetrose via-deepblush to-champagnegold transition-all duration-500 rounded-full" style="width: 0%"></div>
         </div>
       </div>
 
@@ -650,16 +645,16 @@
       </div>
 
       <!-- Promo Code & Step 1 Summary Footer -->
-      <div id="step-1-footer" class="p-6 border-t border-botanicalsage/25 bg-[#FBFDFC] space-y-4 shrink-0">
+      <div id="step-1-footer" class="p-6 border-t border-velvetrose/25 bg-[#FDF8FA] space-y-4 shrink-0">
         <div class="space-y-2">
           <div class="flex items-center justify-between">
             <label for="promo-input" class="text-xs font-semibold text-aubergine">Privilege Code</label>
-            <button type="button" onclick="quickApplyViviamoure()" class="text-[11px] font-bold text-botanicalsage bg-[#E6F2EC] hover:bg-emerald-100/70 px-2.5 py-0.5 rounded-full border border-botanicalsage/40 cursor-pointer transition-colors">
+            <button type="button" onclick="quickApplyViviamoure()" class="text-[11px] font-bold text-deepblush bg-[#F9EAF0] hover:bg-pink-100/80 px-2.5 py-0.5 rounded-full border border-velvetrose/40 cursor-pointer transition-colors">
               Apply VIVIAMOURE15 (15% Off)
             </button>
           </div>
           <div class="flex gap-2">
-            <input type="text" id="promo-input" placeholder="Enter VIVIAMOURE15" class="flex-1 px-3.5 py-2 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-botanicalsage uppercase font-semibold" />
+            <input type="text" id="promo-input" placeholder="Enter VIVIAMOURE15" class="flex-1 px-3.5 py-2 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/50 focus:outline-none focus:border-velvetrose uppercase font-semibold" />
             <button type="button" onclick="applyPromoCode()" class="btn-atelier-secondary px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">
               Apply
             </button>
@@ -672,17 +667,17 @@
             <span>Subtotal</span>
             <span id="cart-subtotal" class="text-aubergine font-bold">£0.00</span>
           </div>
-          <div id="discount-row" class="hidden justify-between text-rosegold font-bold">
+          <div id="discount-row" class="hidden justify-between text-deepblush font-bold">
             <span id="discount-label">Privilege Discount</span>
             <span id="cart-discount">-£0.00</span>
           </div>
           <div class="flex justify-between">
             <span>UK Tracked Courier (London Dispatch)</span>
-            <span id="cart-shipping" class="text-botanicalsage font-bold">Complimentary</span>
+            <span id="cart-shipping" class="text-antiquegold font-bold">Complimentary</span>
           </div>
-          <div class="flex justify-between text-base text-aubergine font-bold pt-2 border-t border-botanicalsage/20">
+          <div class="flex justify-between text-base text-aubergine font-bold pt-2 border-t border-velvetrose/20">
             <span>Total (GBP)</span>
-            <span id="cart-total" class="text-botanicalsage font-bold text-xl">£0.00</span>
+            <span id="cart-total" class="text-deepblush font-bold text-xl">£0.00</span>
           </div>
         </div>
 
@@ -692,45 +687,45 @@
       </div>
     </div>
 
-    <!-- ==================== STEP 2: UK DELIVERY & SAGE-GOLD GIFT NOTE ==================== -->
+    <!-- ==================== STEP 2: UK DELIVERY & BLUSH-GOLD GIFT NOTE ==================== -->
     <div id="checkout-view-2" class="hidden flex-1 flex flex-col overflow-hidden bg-white">
       <div class="flex-1 overflow-y-auto p-6 space-y-5">
         <div>
           <h4 class="text-base font-bold text-aubergine">Delivery Destination &amp; Gift Note</h4>
-          <p class="text-xs text-plumvelvet mt-0.5">Dispatched from London, UK in our signature sage-silk &amp; blush-velvet gift pouch.</p>
+          <p class="text-xs text-plumvelvet mt-0.5">Dispatched from London, UK in our signature blush-velvet &amp; gold gift pouch.</p>
         </div>
 
         <form id="shipping-form" onsubmit="event.preventDefault(); goToCheckoutStep(3);" class="space-y-4">
           <div class="space-y-1.5">
             <label for="ship-name" class="block text-xs font-semibold text-aubergine">Full Name *</label>
-            <input type="text" id="ship-name" required placeholder="e.g., Clara Kensington" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage" />
+            <input type="text" id="ship-name" required placeholder="e.g., Clara Kensington" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose" />
           </div>
 
           <div class="space-y-1.5">
             <label for="ship-email" class="block text-xs font-semibold text-aubergine">Email Address *</label>
-            <input type="email" id="ship-email" required placeholder="e.g., clara@viviamour.co.uk" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage" />
+            <input type="email" id="ship-email" required placeholder="e.g., clara@viviamour.co.uk" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose" />
           </div>
 
           <div class="space-y-1.5">
             <label for="ship-address" class="block text-xs font-semibold text-aubergine">Delivery Address &amp; Postcode *</label>
-            <input type="text" id="ship-address" required placeholder="e.g., 18 Chiltern Street, Marylebone, London W1U 7QA" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage" />
+            <input type="text" id="ship-address" required placeholder="e.g., 18 Chiltern Street, Marylebone, London W1U 7QA" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose" />
           </div>
 
-          <!-- Optional Complimentary Gold-Foil Gift Note -->
-          <div class="p-4 rounded-2xl bg-gradient-to-br from-[#E6F2EC]/75 via-white to-[#F7EDF2]/70 border border-botanicalsage/40 space-y-2">
+          <!-- Optional Complimentary Rose-Gold Gift Note -->
+          <div class="p-4 rounded-2xl bg-gradient-to-br from-[#F9EAF0]/80 via-white to-[#F4DCE6]/60 border border-velvetrose/40 space-y-2">
             <div class="flex items-center justify-between">
               <label for="gift-note" class="text-xs font-bold text-aubergine flex items-center gap-1.5">
-                <span class="text-botanicalsage">✦</span> <span>18K Gold-Foil Cotton Vellum Note</span>
+                <span class="text-deepblush">✦</span> <span>Rose-Gold Foil Cotton Vellum Note</span>
               </label>
-              <span class="text-[10px] font-bold text-botanicalsage uppercase">Complimentary</span>
+              <span class="text-[10px] font-bold text-antiquegold uppercase">Complimentary</span>
             </div>
-            <textarea id="gift-note" rows="2" placeholder="Optional: Enter a personal message to include inside your parcel..." class="w-full px-3 py-2 rounded-xl bg-white border border-botanicalsage/35 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage resize-none"></textarea>
+            <textarea id="gift-note" rows="2" placeholder="Optional: Enter a personal message to include inside your parcel..." class="w-full px-3 py-2 rounded-xl bg-white border border-velvetrose/35 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose resize-none"></textarea>
           </div>
         </form>
       </div>
 
       <!-- Step 2 Footer -->
-      <div class="p-6 border-t border-botanicalsage/25 bg-[#FBFDFC] flex items-center gap-3 shrink-0">
+      <div class="p-6 border-t border-velvetrose/25 bg-[#FDF8FA] flex items-center gap-3 shrink-0">
         <button type="button" onclick="goToCheckoutStep(1)" class="btn-atelier-secondary px-4 py-3.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
           ← Back
         </button>
@@ -751,58 +746,58 @@
         <!-- Payment Method Selector Cards -->
         <div class="space-y-2.5" id="payment-methods-list">
           <!-- Option 1: Apple Pay -->
-          <label onclick="selectPaymentMethod('apple')" id="pay-card-apple" class="flex items-center justify-between p-3.5 rounded-2xl border-2 border-botanicalsage bg-white cursor-pointer transition-all shadow-2xs">
+          <label onclick="selectPaymentMethod('apple')" id="pay-card-apple" class="flex items-center justify-between p-3.5 rounded-2xl border-2 border-velvetrose bg-white cursor-pointer transition-all shadow-2xs">
             <div class="flex items-center gap-3">
-              <input type="radio" name="payMethod" value="apple" checked class="accent-[#366854] w-4 h-4" />
+              <input type="radio" name="payMethod" value="apple" checked class="accent-[#B4697E] w-4 h-4" />
               <div>
                 <p class="text-xs font-bold text-aubergine">Apple Pay / Express Checkout</p>
                 <p class="text-[11px] text-plumvelvet">Instant biometric settlement</p>
               </div>
             </div>
-            <span class="px-2.5 py-1 rounded-lg bg-[#244739] text-[#DDF0E7] text-[11px] font-bold"> Pay</span>
+            <span class="px-2.5 py-1 rounded-lg bg-[#984F65] text-white text-[11px] font-bold"> Pay</span>
           </label>
 
           <!-- Option 2: Credit / Debit Card -->
-          <div onclick="selectPaymentMethod('card')" id="pay-card-card" class="p-3.5 rounded-2xl border border-botanicalsage/45 bg-white cursor-pointer transition-all space-y-3">
+          <div onclick="selectPaymentMethod('card')" id="pay-card-card" class="p-3.5 rounded-2xl border border-velvetrose/45 bg-white cursor-pointer transition-all space-y-3">
             <label class="flex items-center justify-between cursor-pointer">
               <div class="flex items-center gap-3">
-                <input type="radio" name="payMethod" value="card" class="accent-[#366854] w-4 h-4" />
+                <input type="radio" name="payMethod" value="card" class="accent-[#B4697E] w-4 h-4" />
                 <div>
                   <p class="text-xs font-bold text-aubergine">Credit / Debit Card</p>
                   <p class="text-[11px] text-plumvelvet">Visa, Mastercard, American Express</p>
                 </div>
               </div>
               <div class="flex items-center gap-1 text-[10px] font-bold text-plumvelvet">
-                <span class="px-1.5 py-0.5 rounded bg-white border border-botanicalsage/40">VISA</span>
-                <span class="px-1.5 py-0.5 rounded bg-white border border-botanicalsage/40">AMEX</span>
+                <span class="px-1.5 py-0.5 rounded bg-white border border-velvetrose/40">VISA</span>
+                <span class="px-1.5 py-0.5 rounded bg-white border border-velvetrose/40">AMEX</span>
               </div>
             </label>
 
             <!-- Clean Card Inputs -->
-            <div id="credit-card-fields" class="hidden pt-2 border-t border-botanicalsage/20 space-y-2.5" onclick="event.stopPropagation()">
-              <input type="text" id="cc-number" placeholder="Card Number · 4532 •••• •••• 2026" maxlength="19" class="w-full px-3 py-2 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage" />
+            <div id="credit-card-fields" class="hidden pt-2 border-t border-velvetrose/20 space-y-2.5" onclick="event.stopPropagation()">
+              <input type="text" id="cc-number" placeholder="Card Number · 4532 •••• •••• 2026" maxlength="19" class="w-full px-3 py-2 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose" />
               <div class="grid grid-cols-2 gap-2.5">
-                <input type="text" id="cc-expiry" placeholder="MM / YY" maxlength="7" class="w-full px-3 py-2 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage" />
-                <input type="text" id="cc-cvc" placeholder="CVC" maxlength="4" class="w-full px-3 py-2 rounded-xl bg-white border border-botanicalsage/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-botanicalsage" />
+                <input type="text" id="cc-expiry" placeholder="MM / YY" maxlength="7" class="w-full px-3 py-2 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose" />
+                <input type="text" id="cc-cvc" placeholder="CVC" maxlength="4" class="w-full px-3 py-2 rounded-xl bg-white border border-velvetrose/45 text-xs text-aubergine placeholder:text-plumvelvet/45 focus:outline-none focus:border-velvetrose" />
               </div>
             </div>
           </div>
 
           <!-- Option 3: Clearpay / Klarna 3 Interest-Free Payments -->
-          <label onclick="selectPaymentMethod('klarna')" id="pay-card-klarna" class="flex items-center justify-between p-3.5 rounded-2xl border border-botanicalsage/45 bg-white cursor-pointer transition-all">
+          <label onclick="selectPaymentMethod('klarna')" id="pay-card-klarna" class="flex items-center justify-between p-3.5 rounded-2xl border border-velvetrose/45 bg-white cursor-pointer transition-all">
             <div class="flex items-center gap-3">
-              <input type="radio" name="payMethod" value="klarna" class="accent-[#366854] w-4 h-4" />
+              <input type="radio" name="payMethod" value="klarna" class="accent-[#B4697E] w-4 h-4" />
               <div>
                 <p class="text-xs font-bold text-aubergine">Clearpay / Klarna 3 Interest-Free Payments</p>
-                <p id="klarna-installment-text" class="text-[11px] text-botanicalsage font-semibold">3 payments of £0.00 · 0% APR</p>
+                <p id="klarna-installment-text" class="text-[11px] text-deepblush font-semibold">3 payments of £0.00 · 0% APR</p>
               </div>
             </div>
-            <span class="px-2.5 py-1 rounded-lg bg-[#E6F2EC] text-botanicalsage text-[11px] font-bold">Clearpay</span>
+            <span class="px-2.5 py-1 rounded-lg bg-[#F9EAF0] text-deepblush text-[11px] font-bold">Klarna</span>
           </label>
         </div>
 
         <!-- Order Summary Box -->
-        <div class="p-4 rounded-2xl bg-[#FBFDFC] border border-botanicalsage/40 space-y-2 text-xs">
+        <div class="p-4 rounded-2xl bg-[#FDF8FA] border border-velvetrose/40 space-y-2 text-xs">
           <div class="flex justify-between text-plumvelvet">
             <span>Recipient:</span>
             <span id="review-recipient" class="text-aubergine font-bold truncate max-w-[200px]">Clara Kensington</span>
@@ -811,21 +806,21 @@
             <span>Atelier Coffret:</span>
             <span id="review-item-count" class="text-aubergine font-semibold">1 Piece + Velvet Pouch</span>
           </div>
-          <div class="flex justify-between text-sm font-bold text-aubergine pt-2 border-t border-botanicalsage/20">
+          <div class="flex justify-between text-sm font-bold text-aubergine pt-2 border-t border-velvetrose/20">
             <span>Total Due Today</span>
-            <span id="review-total-due" class="text-botanicalsage text-lg">£0.00</span>
+            <span id="review-total-due" class="text-deepblush text-lg">£0.00</span>
           </div>
         </div>
 
         <!-- Security Assurance Badge -->
-        <div class="p-3 rounded-2xl bg-[#E6F2EC] border border-botanicalsage/35 flex items-center justify-between text-[11px] text-aubergine font-semibold">
-          <span class="flex items-center gap-1.5"><span class="text-botanicalsage text-xs">🔒</span> 256-Bit Encrypted Checkout</span>
-          <span class="text-rosegold">London Dispatch</span>
+        <div class="p-3 rounded-2xl bg-[#F9EAF0] border border-velvetrose/35 flex items-center justify-between text-[11px] text-aubergine font-semibold">
+          <span class="flex items-center gap-1.5"><span class="text-deepblush text-xs">🔒</span> 256-Bit Encrypted Checkout</span>
+          <span class="text-antiquegold">London Dispatch</span>
         </div>
       </div>
 
       <!-- Step 3 Payment CTA Footer -->
-      <div class="p-6 border-t border-botanicalsage/25 bg-[#FBFDFC] flex items-center gap-3 shrink-0">
+      <div class="p-6 border-t border-velvetrose/25 bg-[#FDF8FA] flex items-center gap-3 shrink-0">
         <button type="button" onclick="goToCheckoutStep(2)" class="btn-atelier-secondary px-4 py-3.5 rounded-full text-xs font-bold cursor-pointer shrink-0">
           ← Delivery
         </button>
@@ -838,24 +833,24 @@
     <!-- ==================== STEP 4: ATELIER ORDER CONFIRMATION RECEIPT ==================== -->
     <div id="checkout-view-4" class="hidden flex-1 flex flex-col justify-between p-6 overflow-y-auto text-center bg-white">
       <div class="my-auto space-y-5">
-        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-[#E6F2EC] to-[#F7EDF2] border border-botanicalsage mx-auto flex items-center justify-center text-2xl text-botanicalsage shadow-sm">
+        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-[#F9EAF0] to-[#F4DCE6] border border-velvetrose mx-auto flex items-center justify-center text-2xl text-deepblush shadow-sm">
           ✦
         </div>
 
         <div class="space-y-1.5">
-          <span class="inline-block px-3 py-1 rounded-full bg-[#E6F2EC] border border-botanicalsage/40 text-[10px] font-bold text-botanicalsage tracking-wider uppercase">
+          <span class="inline-block px-3 py-1 rounded-full bg-[#F9EAF0] border border-velvetrose/40 text-[10px] font-bold text-deepblush tracking-wider uppercase">
             Order Confirmed · London Atelier
           </span>
           <h4 class="font-display text-3xl text-aubergine font-semibold">Merci, Your Coffret is Reserved</h4>
           <p class="text-xs text-plumvelvet leading-relaxed max-w-xs mx-auto">
-            Our London team is preparing your gemstones inside your sage-silk &amp; blush-velvet Viviamoure pouch for Royal Mail Tracked dispatch.
+            Our London team is preparing your gemstones inside your signature blush-velvet Viviamoure pouch for Royal Mail Tracked dispatch.
           </p>
         </div>
 
-        <div class="p-4 rounded-2xl bg-[#FBFDFC] border border-botanicalsage/40 text-left space-y-2 text-xs">
+        <div class="p-4 rounded-2xl bg-[#FDF8FA] border border-velvetrose/40 text-left space-y-2 text-xs">
           <div class="flex justify-between">
             <span class="text-plumvelvet">Order Reference:</span>
-            <span id="receipt-order-id" class="font-bold text-botanicalsage">VIV-UK-2026-8892</span>
+            <span id="receipt-order-id" class="font-bold text-deepblush">VIV-UK-2026-8892</span>
           </div>
           <div class="flex justify-between">
             <span class="text-plumvelvet">Collector:</span>
@@ -869,9 +864,9 @@
             <span class="text-plumvelvet">Settlement:</span>
             <span id="receipt-method" class="font-semibold text-aubergine">Apple Pay Express</span>
           </div>
-          <div class="flex justify-between pt-2 border-t border-botanicalsage/20">
+          <div class="flex justify-between pt-2 border-t border-velvetrose/20">
             <span class="font-bold text-aubergine">Total Settled:</span>
-            <span id="receipt-total" class="font-bold text-botanicalsage text-sm">£0.00</span>
+            <span id="receipt-total" class="font-bold text-deepblush text-sm">£0.00</span>
           </div>
         </div>
       </div>
@@ -886,30 +881,6 @@
   <script>
     // 1. 6 Curated Pieces Matched to Your Sourced Lineup (Swap "image" with "images/your-photo.jpg" anytime)
     const crystalsData = [
-      {
-        id: "aurore-ethiopian-opal-bracelet",
-        name: "Aurore Ethiopian Opal & 14K Gold Charm Bracelet",
-        tagline: "Lumière d’Opale",
-        badge: "Signature Piece",
-        rating: "5.0",
-        reviews: 184,
-        category: "bracelets",
-        categoryLabel: "Crystal Bracelets",
-        origin: "Welo, Ethiopia · Hand-Strung",
-        freqSpec: "8mm Luminous Beads · 14K Gold Medallion",
-        price: 42,
-        specs: "8mm Ethiopian Opal Beads · 14K Gold-Plated Sun Charm",
-        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
-        energySpectrum: {
-          "Luminous Calm": 96,
-          "Emotional Harmony": 94,
-          "Heart Openness": 92,
-          "Daily Wearability": 99
-        },
-        shortDesc: "Milky-opalescent gemstone beads paired with a delicate 14K gold-plated solar medallion charm on durable stretch silk.",
-        detailDesc: "Hand-selected translucent white-opalescent gemstone beads finished with an engraved 14K gold-vermeil medallion charm. Designed to catch soft daylight with a pearlescent glow.",
-        oracleMessage: "“Soft pearlescent clarity surrounds your path—trust your quiet intuition and welcome gentle new beginnings.”"
-      },
       {
         id: "etoile-crackle-rose-quartz-bracelet",
         name: "Étoile Crackle Rose Quartz & Faceted Quartz Bracelet",
@@ -933,6 +904,30 @@
         shortDesc: "Alternating pastel blush rose quartz, sparkling crackle pink beads, and diamond-cut clear quartz with floral accents.",
         detailDesc: "Crafted with velvety pastel rose quartz rounds, light-catching crackle rose beads, and faceted crystal spacers to amplify warmth, romance, and everyday good fortune.",
         oracleMessage: "“Your heart energy is blooming—open yourself to affection, creative inspiration, and serendipitous encounters.”"
+      },
+      {
+        id: "aurore-ethiopian-opal-bracelet",
+        name: "Aurore Ethiopian Opal & 14K Gold Charm Bracelet",
+        tagline: "Lumière d’Opale",
+        badge: "Signature Piece",
+        rating: "5.0",
+        reviews: 184,
+        category: "bracelets",
+        categoryLabel: "Crystal Bracelets",
+        origin: "Welo, Ethiopia · Hand-Strung",
+        freqSpec: "8mm Luminous Beads · 14K Gold Medallion",
+        price: 42,
+        specs: "8mm Ethiopian Opal Beads · 14K Gold-Plated Sun Charm",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
+        energySpectrum: {
+          "Luminous Calm": 96,
+          "Emotional Harmony": 94,
+          "Heart Openness": 92,
+          "Daily Wearability": 99
+        },
+        shortDesc: "Milky-opalescent gemstone beads paired with a delicate 14K gold-plated solar medallion charm on durable stretch silk.",
+        detailDesc: "Hand-selected translucent white-opalescent gemstone beads finished with an engraved 14K gold-vermeil medallion charm. Designed to catch soft daylight with a pearlescent glow.",
+        oracleMessage: "“Soft pearlescent clarity surrounds your path—trust your quiet intuition and welcome gentle new beginnings.”"
       },
       {
         id: "serenite-white-cats-eye-bracelet",
@@ -992,7 +987,7 @@
         category: "ritual",
         categoryLabel: "Dice & Ritual Candles",
         origin: "Maison Viviamoure Divination",
-        freqSpec: "3 Dodecahedrons · Gold-Inlaid Glyphs",
+        freqSpec: "3 Dodecahedrons · Rose-Gold Glyphs",
         price: 28,
         specs: "Zodiac Signs, Planetary Symbols & Houses 1–12",
         image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
@@ -1016,9 +1011,9 @@
         category: "ritual",
         categoryLabel: "Dice & Ritual Candles",
         origin: "Hand-Poured · Botanical & Mineral",
-        freqSpec: "Set of 4 Intention Tins · Dried Florals",
+        freqSpec: "Set of 4 Intention Tins · Dried Rosebuds",
         price: 38,
-        specs: "Infused with Amethyst, Rose Quartz, Citrine & Sage",
+        specs: "Infused with Rose Quartz, Amethyst, Citrine & Sage",
         image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=85", // PHOTO_PLACEHOLDER
         energySpectrum: {
           "Sanctuary Ambiance": 99,
@@ -1054,23 +1049,23 @@
         <article class="atelier-card rounded-[1.5rem] p-5 flex flex-col justify-between group relative overflow-hidden">
           <!-- Category & Badge -->
           <div class="flex items-center justify-between text-xs z-10 gap-2 mb-3">
-            <span class="px-3 py-1 rounded-full bg-[#E6F2EC] border border-botanicalsage/30 text-botanicalsage font-semibold text-[11px]">
+            <span class="px-3 py-1 rounded-full bg-[#F9EAF0] border border-velvetrose/30 text-deepblush font-semibold text-[11px]">
               ${crystal.categoryLabel}
             </span>
-            <span class="px-3 py-1 rounded-full bg-[#F7EDF2] border border-rosegold/30 text-rosegold font-semibold text-[11px]">
+            <span class="px-3 py-1 rounded-full bg-white border border-champagnegold/40 text-antiquegold font-semibold text-[11px]">
               ${crystal.badge}
             </span>
           </div>
 
           <!-- Editorial Photo Stage -->
-          <div onclick="openProductModal('${crystal.id}')" class="aspect-[4/3] rounded-2xl bg-[#FBFDFC] border border-champagnegold/30 relative cursor-pointer overflow-hidden mb-4">
+          <div onclick="openProductModal('${crystal.id}')" class="aspect-[4/3] rounded-2xl bg-[#FDF8FA] border border-champagnegold/30 relative cursor-pointer overflow-hidden mb-4">
             <img
               src="${crystal.image}"
               alt="${crystal.name}"
               class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
             />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#1F1B22]/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-            <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 border border-botanicalsage/40 text-[10px] text-aubergine font-semibold tracking-wider uppercase opacity-0 group-hover:opacity-100 transition-opacity">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#26171E]/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 border border-velvetrose/40 text-[10px] text-aubergine font-semibold tracking-wider uppercase opacity-0 group-hover:opacity-100 transition-opacity">
               Inspect Details
             </span>
           </div>
@@ -1079,19 +1074,19 @@
           <div class="space-y-2.5 z-10 flex-1 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between text-xs font-medium">
-                <span class="text-[11px] text-botanicalsage font-semibold">${crystal.freqSpec}</span>
+                <span class="text-[11px] text-velvetrose font-semibold">${crystal.freqSpec}</span>
                 <span class="text-champagnegold font-bold">★ ${crystal.rating} (${crystal.reviews})</span>
               </div>
-              <h3 onclick="openProductModal('${crystal.id}')" class="font-display text-xl text-aubergine font-bold group-hover:text-botanicalsage transition-colors cursor-pointer mt-1 leading-snug">
+              <h3 onclick="openProductModal('${crystal.id}')" class="font-display text-xl text-aubergine font-bold group-hover:text-deepblush transition-colors cursor-pointer mt-1 leading-snug">
                 ${crystal.name}
               </h3>
-              <p class="text-xs italic font-display text-rosegold font-semibold">${crystal.tagline}</p>
+              <p class="text-xs italic font-display text-velvetrose font-semibold">${crystal.tagline}</p>
               <p class="text-xs text-plumvelvet line-clamp-2 leading-relaxed mt-1.5">
                 ${crystal.shortDesc}
               </p>
             </div>
 
-            <div class="pt-4 mt-2 border-t border-botanicalsage/20 flex items-center justify-between gap-2">
+            <div class="pt-4 mt-2 border-t border-velvetrose/20 flex items-center justify-between gap-2">
               <div>
                 <span class="text-2xl text-aubergine font-bold">£${crystal.price}</span>
                 <span class="block text-[10px] text-plumvelvet font-medium">London UK Dispatch</span>
@@ -1137,49 +1132,49 @@
         <div class="space-y-1">
           <div class="flex justify-between text-xs font-semibold">
             <span class="text-aubergine">${label}</span>
-            <span class="text-botanicalsage font-bold">${val}%</span>
+            <span class="text-deepblush font-bold">${val}%</span>
           </div>
-          <div class="w-full h-1.5 rounded-full bg-[#E6F2EC] overflow-hidden">
-            <div class="h-full rounded-full bg-gradient-to-r from-botanicalsage via-rosegold to-smokedlavender transition-all duration-700" style="width: ${val}%"></div>
+          <div class="w-full h-1.5 rounded-full bg-[#F9EAF0] overflow-hidden">
+            <div class="h-full rounded-full bg-gradient-to-r from-velvetrose via-deepblush to-champagnegold transition-all duration-700" style="width: ${val}%"></div>
           </div>
         </div>
       `).join('');
 
       body.innerHTML = `
-        <div class="p-6 sm:p-8 bg-[#FBFDFC] flex flex-col items-center justify-center relative border-b md:border-b-0 md:border-r border-botanicalsage/25">
+        <div class="p-6 sm:p-8 bg-[#FDF8FA] flex flex-col items-center justify-center relative border-b md:border-b-0 md:border-r border-velvetrose/25">
           <div class="w-full aspect-square rounded-2xl overflow-hidden border border-champagnegold/40 shadow-sm bg-white">
             <img src="${crystal.image}" alt="${crystal.name}" class="w-full h-full object-cover" />
           </div>
-          <span class="mt-4 px-3.5 py-1 rounded-full bg-white border border-botanicalsage/35 text-[11px] text-plumvelvet font-semibold text-center">
+          <span class="mt-4 px-3.5 py-1 rounded-full bg-white border border-velvetrose/35 text-[11px] text-plumvelvet font-semibold text-center">
             ${crystal.specs}
           </span>
         </div>
         <div class="p-7 sm:p-8 flex flex-col justify-between space-y-5 bg-white">
           <div class="space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <span class="px-3 py-1 rounded-full bg-[#E6F2EC] border border-botanicalsage/30 text-botanicalsage text-xs font-semibold">
+              <span class="px-3 py-1 rounded-full bg-[#F9EAF0] border border-velvetrose/30 text-deepblush text-xs font-semibold">
                 ${crystal.categoryLabel}
               </span>
-              <span class="text-xs text-rosegold font-semibold">${crystal.origin}</span>
+              <span class="text-xs text-antiquegold font-semibold">${crystal.origin}</span>
             </div>
             <h3 class="font-display text-2xl text-aubergine font-bold leading-tight">${crystal.name}</h3>
-            <p class="text-xs italic font-display text-smokedlavender font-semibold text-base">${crystal.tagline} · ★ ${crystal.rating} (${crystal.reviews} reviews)</p>
+            <p class="text-xs italic font-display text-velvetrose font-semibold text-base">${crystal.tagline} · ★ ${crystal.rating} (${crystal.reviews} reviews)</p>
             <p class="text-xs text-plumvelvet leading-relaxed pt-1">
               ${crystal.detailDesc}
             </p>
 
             <!-- Resonance Profile Bars -->
-            <div class="space-y-2.5 p-4 rounded-2xl bg-[#FBFDFC] border border-botanicalsage/25">
+            <div class="space-y-2.5 p-4 rounded-2xl bg-[#FDF8FA] border border-velvetrose/25">
               ${spectrumBars}
             </div>
 
-            <div class="p-3.5 rounded-2xl bg-[#F7EDF2]/65 border border-rosegold/25 space-y-1 text-xs">
-              <span class="text-[10px] uppercase tracking-wider text-rosegold font-bold block">Atelier Intention Note</span>
+            <div class="p-3.5 rounded-2xl bg-[#F9EAF0]/65 border border-velvetrose/25 space-y-1 text-xs">
+              <span class="text-[10px] uppercase tracking-wider text-deepblush font-bold block">Atelier Intention Note</span>
               <p class="text-aubergine font-medium text-xs leading-snug italic font-display text-sm">${crystal.oracleMessage}</p>
             </div>
           </div>
 
-          <div class="pt-4 border-t border-botanicalsage/25 flex items-center justify-between gap-4">
+          <div class="pt-4 border-t border-velvetrose/25 flex items-center justify-between gap-4">
             <div>
               <span class="text-[11px] text-plumvelvet block">London Atelier Price</span>
               <span class="text-3xl text-aubergine font-bold">£${crystal.price}</span>
@@ -1208,33 +1203,33 @@
 
       const container = document.getElementById('oracle-cards-container');
       const cardTitles = [
-        "I. Le Jardin Émeraude",
-        "II. La Lumière Rose",
-        "III. L’Étoile de Lavande"
+        "I. La Rose de Paris",
+        "II. L’Aurore Nacrée",
+        "III. L’Étoile d’Or"
       ];
       const cardCodes = ["Arcana I", "Arcana II", "Arcana III"];
 
       container.innerHTML = shuffled.map((crystal, idx) => `
         <div class="perspective-1000 h-[420px] cursor-pointer" onclick="flipOracleCard(${idx})">
           <div id="oracle-card-${idx}" class="preserve-3d relative w-full h-full">
-            <!-- Ornate Botanical Sage, Rose-Gold & Porcelain Card Back -->
-            <div class="backface-hidden absolute inset-0 rounded-[1.5rem] atelier-card p-6 flex flex-col items-center justify-between bg-gradient-to-b from-white via-[#FBFDFC] to-[#E6F2EC]/70 hover:border-botanicalsage transition-colors">
+            <!-- Ornate Blush-Rose, 18K Gold & Porcelain Card Back -->
+            <div class="backface-hidden absolute inset-0 rounded-[1.5rem] atelier-card p-6 flex flex-col items-center justify-between bg-gradient-to-b from-white via-[#FDF8FA] to-[#F9EAF0]/75 hover:border-velvetrose transition-colors">
               <div class="w-full flex justify-between text-[11px] text-champagnegold font-semibold tracking-wider uppercase">
                 <span>${cardCodes[idx]}</span>
-                <span class="text-botanicalsage">Viviamoure</span>
+                <span class="text-deepblush">Viviamoure</span>
               </div>
 
               <div class="relative w-32 h-36 rounded-full border border-champagnegold/75 bg-white flex items-center justify-center shadow-2xs">
-                <div class="absolute inset-2 rounded-full border border-dashed border-botanicalsage/45"></div>
+                <div class="absolute inset-2 rounded-full border border-dashed border-velvetrose/45"></div>
                 <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none">
-                  <path d="M16 42L12 22L24 31L32 16L40 31L52 22L48 42H16Z" fill="url(#oracleSageGold)" stroke="#8C703C" stroke-width="1.4" stroke-linejoin="round"/>
-                  <rect x="16" y="45" width="32" height="3.5" rx="1.75" fill="#366854"/>
-                  <circle cx="32" cy="11" r="2.2" fill="#B57284"/>
+                  <path d="M16 42L12 22L24 31L32 16L40 31L52 22L48 42H16Z" fill="url(#oracleBlushGold)" stroke="#8E713C" stroke-width="1.4" stroke-linejoin="round"/>
+                  <rect x="16" y="45" width="32" height="3.5" rx="1.75" fill="#B4697E"/>
+                  <circle cx="32" cy="11" r="2.2" fill="#AD8E54"/>
                   <defs>
-                    <linearGradient id="oracleSageGold" x1="12" y1="16" x2="52" y2="42" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#E6F2EC"/>
-                      <stop offset="50%" stop-color="#CFA0AE"/>
-                      <stop offset="100%" stop-color="#D6BE8A"/>
+                    <linearGradient id="oracleBlushGold" x1="12" y1="16" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#F9EAF0"/>
+                      <stop offset="50%" stop-color="#D8A2B2"/>
+                      <stop offset="100%" stop-color="#DEC692"/>
                     </linearGradient>
                   </defs>
                 </svg>
@@ -1242,14 +1237,14 @@
 
               <div class="text-center space-y-1">
                 <p class="font-display text-2xl text-aubergine font-semibold">${cardTitles[idx]}</p>
-                <p class="text-[11px] text-botanicalsage font-semibold uppercase tracking-wider">Tap to Reveal Talisman</p>
+                <p class="text-[11px] text-deepblush font-semibold uppercase tracking-wider">Tap to Reveal Talisman</p>
               </div>
             </div>
 
             <!-- Revealed Talisman Face -->
             <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-[1.5rem] atelier-card p-6 flex flex-col items-center justify-between bg-white text-center">
               <div class="space-y-1">
-                <span class="text-[10px] text-botanicalsage font-bold uppercase tracking-wider">${crystal.categoryLabel}</span>
+                <span class="text-[10px] text-velvetrose font-bold uppercase tracking-wider">${crystal.categoryLabel}</span>
                 <h4 class="font-display text-lg text-aubergine font-bold leading-snug">${crystal.name}</h4>
               </div>
 
@@ -1368,16 +1363,16 @@
           const tab = document.getElementById(`step-tab-${s}`);
           const circle = document.getElementById(`step-circle-${s}`);
           if (s < step) {
-            tab.className = "flex items-center gap-1.5 text-botanicalsage font-bold cursor-pointer";
-            circle.className = "w-5 h-5 rounded-full bg-botanicalsage text-white text-[11px] font-bold flex items-center justify-center";
+            tab.className = "flex items-center gap-1.5 text-deepblush font-bold cursor-pointer";
+            circle.className = "w-5 h-5 rounded-full bg-velvetrose text-white text-[11px] font-bold flex items-center justify-center";
             circle.textContent = "✓";
           } else if (s === step) {
             tab.className = "flex items-center gap-1.5 text-aubergine font-bold cursor-pointer";
-            circle.className = "w-5 h-5 rounded-full bg-botanicalsage text-white text-[11px] font-bold flex items-center justify-center";
+            circle.className = "w-5 h-5 rounded-full bg-velvetrose text-white text-[11px] font-bold flex items-center justify-center";
             circle.textContent = s;
           } else {
             tab.className = "flex items-center gap-1.5 text-plumvelvet/60 font-medium cursor-pointer";
-            circle.className = "w-5 h-5 rounded-full bg-[#E6F2EC] text-plumvelvet text-[11px] font-bold flex items-center justify-center";
+            circle.className = "w-5 h-5 rounded-full bg-[#F9EAF0] text-plumvelvet text-[11px] font-bold flex items-center justify-center";
             circle.textContent = s;
           }
         }
@@ -1402,12 +1397,12 @@
         const cardEl = document.getElementById(`pay-card-${m}`);
         const radio = cardEl.querySelector('input[type="radio"]');
         if (m === method) {
-          cardEl.classList.remove('border', 'border-botanicalsage/45');
-          cardEl.classList.add('border-2', 'border-botanicalsage', 'shadow-2xs');
+          cardEl.classList.remove('border', 'border-velvetrose/45');
+          cardEl.classList.add('border-2', 'border-velvetrose', 'shadow-2xs');
           if (radio) radio.checked = true;
         } else {
-          cardEl.classList.remove('border-2', 'border-botanicalsage', 'shadow-2xs');
-          cardEl.classList.add('border', 'border-botanicalsage/45');
+          cardEl.classList.remove('border-2', 'border-velvetrose', 'shadow-2xs');
+          cardEl.classList.add('border', 'border-velvetrose/45');
           if (radio) radio.checked = false;
         }
       });
@@ -1506,15 +1501,15 @@
         discountRate = 0.15;
         activePromoCode = `${input} (15% Off)`;
         statusEl.textContent = `✓ Code ${input} applied — 15% atelier privilege unlocked!`;
-        statusEl.classList.remove('hidden', 'text-rosegold');
-        statusEl.classList.add('text-botanicalsage');
+        statusEl.classList.remove('hidden', 'text-velvetrose');
+        statusEl.classList.add('text-antiquegold');
         updateCartUI();
       } else {
         discountRate = 0;
         activePromoCode = '';
         statusEl.textContent = "Invalid code — click “Apply VIVIAMOURE15 (15% Off)” above.";
-        statusEl.classList.remove('hidden', 'text-botanicalsage');
-        statusEl.classList.add('text-rosegold');
+        statusEl.classList.remove('hidden', 'text-antiquegold');
+        statusEl.classList.add('text-velvetrose');
         updateCartUI();
       }
     }
@@ -1539,19 +1534,19 @@
       const qualifyingAmount = Math.max(0, subtotal - discount);
 
       if (qualifyingAmount >= FREE_GIFT_THRESHOLD) {
-        giftText.innerHTML = `Unlocked: <span class="text-botanicalsage font-bold">Complimentary Velvet Coffret + Free UK Tracked Delivery</span>!`;
+        giftText.innerHTML = `Unlocked: <span class="text-deepblush font-bold">Complimentary Velvet Coffret + Free UK Tracked Delivery</span>!`;
         giftBar.style.width = "100%";
       } else {
         const remaining = FREE_GIFT_THRESHOLD - qualifyingAmount;
         const pct = Math.min(100, Math.round((qualifyingAmount / FREE_GIFT_THRESHOLD) * 100));
-        giftText.innerHTML = `Add <span class="text-rosegold font-bold">£${remaining.toFixed(0)}</span> more for <span class="text-botanicalsage font-bold">Velvet Coffret + Free UK Delivery</span>`;
+        giftText.innerHTML = `Add <span class="text-deepblush font-bold">£${remaining.toFixed(0)}</span> more for <span class="text-antiquegold font-bold">Velvet Coffret + Free UK Delivery</span>`;
         giftBar.style.width = `${pct}%`;
       }
 
       if (cart.length === 0) {
         container.innerHTML = `
           <div class="h-full flex flex-col items-center justify-center text-center py-14 space-y-4">
-            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#E6F2EC] to-[#F7EDF2] border border-botanicalsage/45 flex items-center justify-center text-xl text-botanicalsage">✦</div>
+            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#F9EAF0] to-[#F4DCE6] border border-velvetrose/45 flex items-center justify-center text-xl text-deepblush">✦</div>
             <p class="font-display text-2xl text-aubergine font-semibold">Le Coffret is Empty</p>
             <p class="text-xs text-plumvelvet max-w-xs leading-relaxed">Explore our demi-fine crystal bracelets, 14K gold pendants, or draw a daily oracle card.</p>
             <button onclick="toggleCart(false)" class="btn-atelier-secondary px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer">
@@ -1576,16 +1571,16 @@
           </div>
           <div class="flex-1 min-w-0">
             <h4 class="font-display text-base text-aubergine font-bold truncate">${item.name}</h4>
-            <p class="text-xs text-botanicalsage font-semibold">£${item.price} each</p>
+            <p class="text-xs text-deepblush font-semibold">£${item.price} each</p>
             <div class="flex items-center gap-2.5 mt-1.5">
-              <button onclick="updateQty('${item.id}', -1)" class="w-6 h-6 rounded-full bg-white border border-botanicalsage/45 text-xs text-aubergine font-bold hover:text-botanicalsage flex items-center justify-center cursor-pointer">-</button>
+              <button onclick="updateQty('${item.id}', -1)" class="w-6 h-6 rounded-full bg-white border border-velvetrose/45 text-xs text-aubergine font-bold hover:text-deepblush flex items-center justify-center cursor-pointer">-</button>
               <span class="text-xs font-bold text-aubergine w-4 text-center">${item.qty}</span>
-              <button onclick="updateQty('${item.id}', 1)" class="w-6 h-6 rounded-full bg-white border border-botanicalsage/45 text-xs text-aubergine font-bold hover:text-botanicalsage flex items-center justify-center cursor-pointer">+</button>
+              <button onclick="updateQty('${item.id}', 1)" class="w-6 h-6 rounded-full bg-white border border-velvetrose/45 text-xs text-aubergine font-bold hover:text-deepblush flex items-center justify-center cursor-pointer">+</button>
             </div>
           </div>
           <div class="text-right space-y-2">
             <p class="text-base text-aubergine font-bold">£${item.price * item.qty}</p>
-            <button onclick="removeFromCart('${item.id}')" class="text-[11px] text-plumvelvet hover:text-rosegold font-medium transition-colors cursor-pointer">
+            <button onclick="removeFromCart('${item.id}')" class="text-[11px] text-plumvelvet hover:text-deepblush font-medium transition-colors cursor-pointer">
               Remove
             </button>
           </div>
